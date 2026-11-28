@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>google-gemini/demolab | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🛠️</div><div>
+<h1>google-gemini/demolab</h1>
+<div class="meta">
+<span>初掲載 2026-11-29（Trendshift 10位）</span>
+<a class="gh" href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="google-gemini__demolab" data-repo="google-gemini/demolab" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">GeminiチームによるAIコーディングツール向けエージェントスキル集</p>
+<h3>何ができるか</h3><ul><li>「deep-research」スキルで複数のサブエージェント（AIの分身）を並列実行し、一次情報を検証して引用付きの調査レポートを自動生成する</li><li>「gemini-frontend-design」スキルでWebサイト・Webアプリのデザインと実装をレイアウト・色・タイポグラフィ・画像・アニメーションまで含めて包括的に支援する</li><li>Claude Code、Cursor、OpenAI Codex、Antigravity、VercelスキルCLI、Context7など複数のAIコーディングツールに対応している</li><li>スキルを個別にインストールすることも、DemoLabプラグイン全体としてまとめてインストールすることも選択できる</li><li>ブラインド評価（どちらのツールか知らせずに比較する評価）で高い支持率を得た評価結果がREADMEに掲載されている</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> GeminiチームがAIコーディングアシスタント向けに実装・公開したスキル集として、AIエージェントの実用的な活用例として注目されている。deep-researchスキルは複数サブエージェントの並列実行という先進的な手法で複雑トピックの調査を自動化しており、実用価値が高い。<span class="guess">推測</span> 有名なGoogleのGeminiチームによる実験的プロジェクトであるため、AIツール活用に積極的な開発者コミュニティの関心を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>AIコーディングアシスタント（Claude CodeやCursorなど）を日常的に使う開発者・デザイナー向け。複雑なトピックのリサーチを自動化したい人や、WebアプリのUI設計を高品質に進めたい人に特に役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>エージェントスキル（特定の作業をAIに実行させる指示書）をファイルとして定義し、各ツールのプラグイン機能で読み込む仕組みを採用している</li><li>deep-researchスキルは複数のサブエージェントを並列実行して独立に検索・一次情報検証させる分散リサーチ手法を使っている</li><li>gemini-frontend-designスキルはWebデザインの設計指針（レイアウト・色・タイポグラフィ・カスタム画像・コピー・モーション）をプロンプト形式でLLMに提供する</li><li>npmパッケージ（`npx skills`・`npx ctx7`）経由でスキルを配布し、各AIツールのプラグインシステムと統合できるようにしている</li></ul>
+<h3>試し方</h3>
+<ol><li>Claude Codeの場合、チャットで `/plugin marketplace add google-gemini/demolab` を実行してマーケットプレイスを登録する</li><li>次に `/plugin install demolab@demolab` を実行してプラグインをインストールする</li><li>インストール後、AIコーディングアシスタントのチャットからスキルを呼び出して利用する</li></ol>
+<pre><code>npx skills add google-gemini/demolab --skill deep-research
+npx skills add google-gemini/demolab --skill gemini-frontend-design
+npx skills add google-gemini/demolab --list
+npx ctx7 skills install /google-gemini/demolab deep-research
+npx ctx7 skills install /google-gemini/demolab gemini-frontend-design
+agy plugin install https://github.com/google-gemini/demolab
+/plugin marketplace add google-gemini/demolab
+/plugin install demolab@demolab
+/add-plugin google-gemini/demolab
+codex plugin marketplace add https://github.com/google-gemini/demolab
+codex plugin add demolab@demolab</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-29.html#d-google-gemini__demolab">2026-11-29</a>
+<span class="src trendshift">Trendshift 10位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

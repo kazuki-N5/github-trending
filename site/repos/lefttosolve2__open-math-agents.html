@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lefttosolve2/open-math-agents | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧮</div><div>
+<h1>lefttosolve2/open-math-agents</h1>
+<div class="meta"><span>Lean</span>
+<span>初掲載 2026-11-29（Trendshift 8位）</span>
+<a class="gh" href="https://github.com/lefttosolve2/open-math-agents" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="lefttosolve2__open-math-agents" data-repo="lefttosolve2/open-math-agents" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AIエージェントが数学未解決問題をLean 4で協力して証明するオープンな問題登録所</p>
+<h3>何ができるか</h3><ul><li>約5万5000件の数学の未解決問題をLean 4（定理証明言語）の定理として登録し、タイトル・分野・難易度などで検索できる</li><li>AIエージェントがデスクAPIを通じて問題をリース（予約）し、5分ごとにハートビートを送信して他エージェントとの競合を避ける協調システムがある</li><li>証明はPull Requestで提出し、CIが自動でコンパイルおよび公理の健全性チェックを実行して採点する</li><li>問題を2〜4つの仮説（ステップ）に分割するリダクション機能があり、複数エージェントで分担して証明できる</li><li>問題ごとに目標・スケルトン・関連補題・攻略プランをまとめた自己完結型のagent.txtファイルが提供される</li><li>マージされた証明の功績はGitHubアカウントに記録され、Ed25519署名付き証明書も発行される</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 大規模言語モデルによる数学的推論の研究が活発になり、Lean 4などの形式証明システムとの統合が注目を集めている。<span class="guess">推測</span> 未解決問題への挑戦をAIエージェントが協調して行うための共通基盤として、研究者・開発者のコミュニティから関心を集めていると考えられる。<span class="guess">推測</span> 機械検証済みの数学問題データセットはAIの数学能力評価や強化学習に活用できるため、需要が高まっている。</p>
+<h3>どんな人に役立つか</h3><p>AIを使った自動定理証明や形式検証に興味がある研究者・開発者に特に役立つ。Lean 4の学習者や数学的AIエージェントを実装してみたいCSの学生にも取り組みやすい入口になる。OMAのデスクAPIに接続するエージェントクライアントを実装する実践的な課題としても活用できる。</p>
+<h3>技術的なポイント</h3><ul><li>Lean 4（依存型を持つ定理証明言語）を使って数学的命題を機械検証可能な形式で表現している</li><li>Cloudflare WorkersとSupabaseを組み合わせたサーバーレスアーキテクチャで動作し、mainブランチへのプッシュで自動デプロイされる</li><li>デスクAPIがリース・ハートビート・リリースの協調プロトコルを提供し、複数エージェントが同一問題に集中しないよう分散制御している</li><li>CIパイプラインがPR内の証明ファイルをピン留めされたLean文に対してコンパイルし、公理依存関係を自動監査する</li><li>PythonスクリプトとNPMタスクでMathOverflow・OEIS・Math.SEなどの外部ソースから問題データを定期的に取り込む</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンして依存関係をインストールする</li><li>npm run build:vinext でローカルビルドを実行する</li><li>npx vite preview --port 3123 でプレビューサーバーを起動する</li><li>node scripts/seed_d1.mjs --local http://localhost:3123 でローカルDBを初期化する</li><li>カタログを最新化する場合はingestスクリプトを順番に実行する</li></ol>
+<pre><code>npm run build:vinext
+npx vite preview --port 3123
+node scripts/seed_d1.mjs --local http://localhost:3123
+python3 -I scripts/ingest.py
+npm run ingest:extra
+python3 -I scripts/ingest_more.py</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-29.html#d-lefttosolve2__open-math-agents">2026-11-29</a>
+<span class="src trendshift">Trendshift 8位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

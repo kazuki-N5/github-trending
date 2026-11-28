@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-29",
+  "collectedAt": "2026-11-29T07:07:29+09:00",
+  "entries": [
+    {
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "pithings/unkernel",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/opencode-rune",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "NVIDIA/auto-ontology",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lefttosolve2/open-math-agents",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+      "language": "Lean",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "LIST OF ALL MY JAILBREAKS",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "garinasset/leak-check",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "厘查 API © 嘉林数据 ",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Assembly",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VUILabsAI/Luna-Translator",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ProjectLeonida/mandy",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "A continuation of Leonida, the Xbox > PC port interface of GTA VI",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "asgeirtj/system_prompts_leaks",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "n8n-io/nod",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "elripalda/RecompLauncher",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": []
+  }
+}

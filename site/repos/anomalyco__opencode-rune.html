@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anomalyco/opencode-rune | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">⌨️</div><div>
+<h1>anomalyco/opencode-rune</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-11-29（Trendshift 6位）</span>
+<a class="gh" href="https://github.com/anomalyco/opencode-rune" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="anomalyco__opencode-rune" data-repo="anomalyco/opencode-rune" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">OpenCodeをRustで再実装したデスクトップクライアント（元より10〜100倍高速）</p>
+<h3>何ができるか</h3><ul><li>macOS・Windows・Linuxでネイティブ動作し、同じアプリがWebGPU経由でブラウザ上でも動く</li><li>カスタムGPUテキストレンダリングにより高速かつ軽量な表示を実現する</li><li>ネイティブのターミナルタブ（Ghostty-VT）とコード・差分ビューを搭載している</li><li>ローカル音声入力と63言語・右横書き（RTL）対応の多言語サポートを提供する</li><li>Luauプラグインのホットリロードにより、開発時の反復を素早く行える</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> OpenCodeのRust製書き直しとして、元実装より10〜100倍高速・軽量を謳っている点が注目されている。GPUを活用したレンダリングやクロスプラットフォーム対応、ブラウザ動作まで視野に入れた設計が差別化要因となっている。</p>
+<h3>どんな人に役立つか</h3><p>高速なAIコードエディタを求めるRustおよびGPU技術に興味のある開発者向け。OpenCodeをmacOS・Windows・Linuxでより軽快に使いたいユーザーや、組み込み可能なRuneセッションクレートを自分のアプリに統合したい開発者にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>Runeエンジン（Rust製の独自UIエンジン）をコアに採用し、パフォーマンスを最大化している</li><li>WebGPU（ブラウザやネイティブで動くGPU API）によるカスタムGPUテキストレンダリングを実装している</li><li>CEF（Chromium Embedded Framework）サイドカーによる遅延ロード式ブラウザペインを搭載する</li><li>リリースビルドにファットLTO（リンク時最適化）とPGO（プロファイルガイド最適化）を適用して実行速度を高めている</li><li>Luauプラグインシステム（Roblox由来のLua方言）によるホットリロード対応のプラグインアーキテクチャを持つ</li></ul>
+<h3>試し方</h3>
+<ol><li>Rustツールチェーン（cargo）をインストールする</li><li>リポジトリをクローンする</li><li>高速な開発反復にはdev-fast.shスクリプトを使う（Luauプラグインのホットリロードが有効になる）</li><li>または直接cargoで実行する（リリースビルドはLTO・PGOのため非常に時間がかかると記載あり）</li></ol>
+<pre><code>cargo run -p opencode-desktop -- --live
+scripts/dev-fast.sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-29.html#d-anomalyco__opencode-rune">2026-11-29</a>
+<span class="src trendshift">Trendshift 6位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

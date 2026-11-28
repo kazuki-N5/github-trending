@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProjectLeonida/mandy | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>ProjectLeonida/mandy</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-11-29（Trendshift 16位）</span>
+<a class="gh" href="https://github.com/ProjectLeonida/mandy" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="projectleonida__mandy" data-repo="ProjectLeonida/mandy" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">GTA VI（Xbox Series版）をWindowsでネイティブ動作させる静的再コンパイルプロジェクト</p>
+<h3>何ができるか</h3><ul><li>Xbox Series版GTA VIのゲームバイナリをWindows用に静的再コンパイル（元のコードをPC向けコードに変換する手法）して実行する</li><li>Direct3D 12ランタイムでワールドをプレイ可能な状態で起動でき、RTX 4060 TiとRyzen 5 7600Xで約12〜13fpsを達成している</li><li>全26,503件のRDNA2シェーダー（AMDのGPU向けプログラム）をSPIR-V（Vulkan用の中間シェーダー形式）に変換する</li><li>モデル、テクスチャ辞書、オーディオバンクなどのゲームアセットを抽出・エクスポートする</li><li>Windows・Linux（Wine/Proton経由）・macOS（Apple Silicon）の複数プラットフォームに対応する</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> GTA VIはXbox向けにリリースされており、公式PC版を待てない開発者やリバースエンジニアリング愛好者から注目を集めている。静的再コンパイルはエミュレーションとは異なり、ゲームコードをPCネイティブのコードに直接変換するため、技術的な挑戦として関心が高い。NotRexedによるLeonidaプロジェクトの継続版として、コミュニティ主導で開発が進められている点も注目されている。</p>
+<h3>どんな人に役立つか</h3><p>自前のXbox版GTA VIを所有しており、PC上で動作させたい上級ユーザーや研究者向け。ゲームバイナリの解析、グラフィックスAPIの移植、シェーダー変換といった低レベル技術に興味を持つエンジニアにも適している。</p>
+<h3>技術的なポイント</h3><ul><li>静的再コンパイル技術を用いてXboxバイナリをPCネイティブコードに変換し、仮想マシンなしで実行する</li><li>LLVM 21以上（コンパイラ基盤フレームワーク）のAMDGPUターゲットを使ってシェーダーをSPIR-Vに変換するトランスレーターを実装している</li><li>Direct3D 12（Windows向けグラフィックスAPI）とVulkan（クロスプラットフォームグラフィックスAPI）の両方に対応するランタイムを持つ</li><li>Python 3.12以上と.NET 8 SDKを組み合わせたビルドシステムを採用し、フルビルドには約400GBの空きスペースが必要</li><li>レイトレーシング（光の反射・屈折をリアルに再現する描画技術）の実装も進行中</li></ul>
+<h3>試し方</h3>
+<ol><li>Python 3.12以上、.NET 8 SDK、Vulkan SDK、LLVM 21以上（AMDGPUターゲット付き）、Visual Studio 2022（C++ツール付き）をインストールする</li><li>サブモジュールを含めてリポジトリをクローンする</li><li>自分のXbox版GTA VIのコピーからゲームファイルを用意する（リポジトリにゲーム本体は含まれていない）</li><li>WindowsではBuild.batを、Linux・macOSではBuild.shを実行してビルドする</li></ol>
+<pre><code>Build.bat
+./Build.sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-29.html#d-projectleonida__mandy">2026-11-29</a>
+<span class="src trendshift">Trendshift 16位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

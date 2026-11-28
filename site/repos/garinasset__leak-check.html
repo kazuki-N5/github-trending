@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>garinasset/leak-check | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>garinasset/leak-check</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-11-29（Trendshift 13位）</span>
+<a class="gh" href="https://github.com/garinasset/leak-check" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="garinasset__leak-check" data-repo="garinasset/leak-check" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">個人情報がインターネット上の漏洩データに含まれているか確認できるAPIサービス（厘查 API © 嘉林数据）</p>
+<h3>何ができるか</h3><ul><li>氏名・電話番号・住所・メールアドレス・QQ・微博など多様な個人識別情報の漏洩を照会できる</li><li>クエリ（検索履歴）を記録しない設計で、利用者のプライバシーを保護している</li><li>任意のデータベースを使用可能で、デフォルトはSQLiteを採用している</li><li>bashインストールスクリプトにより開発環境を素早く構築できる</li><li>プロジェクトディレクトリを削除するだけで完全にアンインストールできる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 中国国内で個人情報漏洩の問題が深刻化する中、自分のデータが流出しているか手軽に確認するニーズが高まっている。<span class="guess">推測</span> 「クエリ記録なし・追加情報提供なし」というプライバシー重視の方針と、オープンソースで透明性が高い点が注目を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>自分の個人情報がデータ漏洩の被害を受けていないか確認したいユーザー向け。セキュリティ研究者や個人情報保護に関心を持つ開発者が自己調査ツールとして活用できる。</p>
+<h3>技術的なポイント</h3><ul><li>SQLite（軽量なファイル型リレーショナルデータベース）を使ってローカルで漏洩データベースを管理する</li><li>sourceテーブルとpersonテーブルを外部キー（FOREIGN KEY）で紐づけたリレーショナルなDB設計を採用している</li><li>bashインストールスクリプトで依存関係のセットアップを自動化し、すぐに開発を始められる</li></ul>
+<h3>試し方</h3>
+<ol><li>インストールスクリプトをcurlで取得・実行して開発環境を構築する</li><li>プロジェクトディレクトリに移動してSQLiteでデータベースファイルを開く</li><li>SQLのCREATE TABLE文でsourceテーブルとpersonテーブルを作成し、漏洩データを投入する</li></ol>
+<pre><code>curl -LsSf https://raw.githubusercontent.com/garinasset/leak-check/refs/heads/main/install.sh | bash
+cd leak-check
+sqlite3 ./db/leak-check.db</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-29.html#d-garinasset__leak-check">2026-11-29</a>
+<span class="src trendshift">Trendshift 13位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

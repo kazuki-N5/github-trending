@@ -1,0 +1,41 @@
+{
+  "repo": "google-gemini/demolab",
+  "language": "",
+  "readme": true,
+  "oneLiner": "GeminiチームによるAIコーディングツール向けエージェントスキル集",
+  "features": [
+    "「deep-research」スキルで複数のサブエージェント（AIの分身）を並列実行し、一次情報を検証して引用付きの調査レポートを自動生成する",
+    "「gemini-frontend-design」スキルでWebサイト・Webアプリのデザインと実装をレイアウト・色・タイポグラフィ・画像・アニメーションまで含めて包括的に支援する",
+    "Claude Code、Cursor、OpenAI Codex、Antigravity、VercelスキルCLI、Context7など複数のAIコーディングツールに対応している",
+    "スキルを個別にインストールすることも、DemoLabプラグイン全体としてまとめてインストールすることも選択できる",
+    "ブラインド評価（どちらのツールか知らせずに比較する評価）で高い支持率を得た評価結果がREADMEに掲載されている"
+  ],
+  "why": "推測: GeminiチームがAIコーディングアシスタント向けに実装・公開したスキル集として、AIエージェントの実用的な活用例として注目されている。deep-researchスキルは複数サブエージェントの並列実行という先進的な手法で複雑トピックの調査を自動化しており、実用価値が高い。推測: 有名なGoogleのGeminiチームによる実験的プロジェクトであるため、AIツール活用に積極的な開発者コミュニティの関心を集めていると考えられる。",
+  "whoFor": "AIコーディングアシスタント（Claude CodeやCursorなど）を日常的に使う開発者・デザイナー向け。複雑なトピックのリサーチを自動化したい人や、WebアプリのUI設計を高品質に進めたい人に特に役立つ。",
+  "tech": [
+    "エージェントスキル（特定の作業をAIに実行させる指示書）をファイルとして定義し、各ツールのプラグイン機能で読み込む仕組みを採用している",
+    "deep-researchスキルは複数のサブエージェントを並列実行して独立に検索・一次情報検証させる分散リサーチ手法を使っている",
+    "gemini-frontend-designスキルはWebデザインの設計指針（レイアウト・色・タイポグラフィ・カスタム画像・コピー・モーション）をプロンプト形式でLLMに提供する",
+    "npmパッケージ（`npx skills`・`npx ctx7`）経由でスキルを配布し、各AIツールのプラグインシステムと統合できるようにしている"
+  ],
+  "tryIt": {
+    "steps": [
+      "Claude Codeの場合、チャットで `/plugin marketplace add google-gemini/demolab` を実行してマーケットプレイスを登録する",
+      "次に `/plugin install demolab@demolab` を実行してプラグインをインストールする",
+      "インストール後、AIコーディングアシスタントのチャットからスキルを呼び出して利用する"
+    ],
+    "commands": [
+      "npx skills add google-gemini/demolab --skill deep-research",
+      "npx skills add google-gemini/demolab --skill gemini-frontend-design",
+      "npx skills add google-gemini/demolab --list",
+      "npx ctx7 skills install /google-gemini/demolab deep-research",
+      "npx ctx7 skills install /google-gemini/demolab gemini-frontend-design",
+      "agy plugin install https://github.com/google-gemini/demolab",
+      "/plugin marketplace add google-gemini/demolab",
+      "/plugin install demolab@demolab",
+      "/add-plugin google-gemini/demolab",
+      "codex plugin marketplace add https://github.com/google-gemini/demolab",
+      "codex plugin add demolab@demolab"
+    ]
+  }
+}
