@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gelenmedya/rustyfiles | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>gelenmedya/rustyfiles</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-11-30（Trendshift 8位）</span>
+<a class="gh" href="https://github.com/gelenmedya/rustyfiles" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="gelenmedya__rustyfiles" data-repo="gelenmedya/rustyfiles" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">フリーズしない高速Windowsファイルマネージャー（Rust製）</p>
+<h3>何ができるか</h3><ul><li>UIスレッドとは別スレッドでディスクI/Oを処理するため、ファイル一覧表示中もUIがフリーズしない</li><li>10万ファイルのフォルダを約281msで開け、Windowsエクスプローラーの約2.3秒と比べて大幅に高速</li><li>タブ・デュアルペイン・プレビューペイン・カラータグ・ネットワーク共有・FTPに対応したブラウジングUI</li><li>ZIP・7z・RAR・tar・ISOをフォルダとして開いて操作でき、ZIP/7z/tarは直接編集も可能</li><li>Spaceキーで起動するQuick Look風プレビュー機能「DirectLook」を搭載</li><li>同一ネットワーク内のデバイス間で暗号化ファイル転送を行う「Ferry」機能を内蔵</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Windowsエクスプローラーの「ディスクアクセス中にフリーズする」という長年の問題をRustの非同期処理で根本的に解決しようとしている点が独自性として際立つ。作者自身が日常的に使用しており、実用性を重視した開発姿勢がうかがえる。テレメトリなし・MITライセンス・49言語対応という点も、個人ユーザーや開発者から支持を集める要因になり得る。</p>
+<h3>どんな人に役立つか</h3><p>Windowsエクスプローラーの動作が遅い・フリーズすることに不満を持つWindowsユーザーや、タブやデュアルペインなど高機能なファイル管理を求めるパワーユーザーに向いている。macOSユーザー向けのベータ版も提供されている。</p>
+<h3>技術的なポイント</h3><ul><li>RustとGPUIフレームワークを使ってゼロからUIを構築している</li><li>コードは複数のRustクレートに分割されたモジュラーアーキテクチャを採用</li><li>ディスク一覧取得・サムネイル生成・コピー処理をUIスレッドとは独立した非同期タスクで実行</li><li>アーカイブ（ZIP・7z・RAR・tar・ISO）をバーチャルフォルダとしてマウントして操作できる</li><li>アプリ内に組み込みのベンチマーク機能があり、ユーザー自身で速度を計測・検証できる</li></ul>
+<h3>試し方</h3>
+<ol><li>Windowsの場合: GitHubリリースページからインストーラーをダウンロードして実行（コード署名未対応のためWindows警告が出る場合あり）</li><li>Scoopを使う場合: 下記コマンドでインストール可能</li><li>macOSの場合: リリースページからDMGをダウンロード（ベータ版）</li><li>ソースからビルドする場合: リポジトリをクローンしてCargo環境を用意</li></ol>
+<pre><code>scoop install rustyfiles</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-30.html#d-gelenmedya__rustyfiles">2026-11-30</a>
+<span class="src trendshift">Trendshift 8位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

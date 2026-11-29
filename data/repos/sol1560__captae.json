@@ -1,0 +1,39 @@
+{
+  "repo": "sol1560/Captae",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "macOS・Windows・Linux向けローカルメディアダウンローダー＆ライブラリ管理ツール",
+  "features": [
+    "YouTube、Bilibili、X、TikTokなど多数のサイトからyt-dlpを使って動画をダウンロードできる",
+    "M3U8ストリームや直リンク、プレイリスト、特定時間範囲のダウンロード、ライブ録画に対応",
+    "ブラウザ拡張機能がWebページにダウンロードボタンを追加し、ログイン済みコンテンツにも対応",
+    "faster-whisperによるローカル音声文字起こし機能で音声データを外部送信せずに字幕生成が可能",
+    "MCPサーバーを通じてClaude DesktopなどのAIアシスタントからダウンロードや検索操作を実行できる",
+    "タイトル・タグ・字幕テキストで検索できるライブラリ機能と、フォーマット変換・トリミング・字幕焼き込みを提供"
+  ],
+  "why": "推測: yt-dlp・ffmpeg・aria2などの実績あるCLIツールをGUIで統合管理できる点が、コマンドライン不慣れなユーザーにも価値を提供する。AIアシスタント向けMCPサーバー対応により、AI駆動のワークフローへの統合が容易な点も他のダウンローダーにない差別化要因として注目される。",
+  "whoFor": "動画コンテンツのローカル保存・整理を必要とする一般ユーザーや、AIアシスタントとメディア管理を連携させたいエンジニアに適している。ログイン必須コンテンツのダウンロードやバッチ処理、字幕付きライブラリ管理が必要な場面でも活用できる。",
+  "tech": [
+    "Rustで実装されたコアライブラリ（captae-core）とCLI（captae-cli）を持つCargoワークスペース構成",
+    "デスクトップアプリのフロントエンドはTypeScriptで実装（apps/desktopディレクトリ）",
+    "yt-dlp・ffmpeg・aria2・denoをバンドルし依存関係を自己完結型にパッケージ化",
+    "MCPサーバー機能はstdio経由で動作しClaude Code・Cursor・Claude Desktopなどに対応",
+    "faster-whisperによるローカル推論で音声文字起こしを行いプライバシーを保護"
+  ],
+  "tryIt": {
+    "steps": [
+      "macOS (Apple Silicon, 12以降): .dmgをインストールしCaptaeをApplicationsにドラッグ",
+      "Windows (10/11, x64): -setup.exeを実行（SmartScreenの警告が出た場合は許可する）",
+      "Linux (x86_64): aptで.debをインストールするか.AppImageを直接実行",
+      "ブラウザ拡張: Chromiumブラウザの開発者モードでextensionフォルダを読み込む",
+      "Claude CodeへのMCP接続: claude mcp add captae -- <path>/captae mcp --stdio を実行"
+    ],
+    "commands": [
+      "cd apps/desktop && npm ci",
+      "cargo test -p captae-core",
+      "cargo test -p captae-desktop",
+      "cd apps/desktop && npx tsc --noEmit -p .",
+      "cargo run -p captae-cli -- mcp --stdio"
+    ]
+  }
+}

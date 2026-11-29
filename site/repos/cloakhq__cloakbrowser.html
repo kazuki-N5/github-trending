@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CloakHQ/CloakBrowser | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>CloakHQ/CloakBrowser</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-11-30（Trendshift 5位）</span>
+<a class="gh" href="https://github.com/CloakHQ/CloakBrowser" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="cloakhq__cloakbrowser" data-repo="CloakHQ/CloakBrowser" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">あらゆるBot検知をパスするステルスChromium（Playwright互換）</p>
+<h3>何ができるか</h3><ul><li>ChromiumのC++ソースコードに直接87箇所のパッチを適用し、Canvas・WebGL・音声・フォント・GPU・画面など多岐にわたる指紋情報を改変します。</li><li>PlaywrightおよびPuppeteerのドロップイン置き換えとして動作し、Python・Node.js・.NETで利用できます。</li><li>`humanize=True`を指定すると、ベジェ曲線マウス動作・文字ごとのタイピング・スクロールパターンなど人間らしい操作を再現します。</li><li>プロキシのIPに合わせてタイムゾーンやロケールを自動設定する`geoip=True`オプションと、WebRTC IPスプーフィングに対応しています。</li><li>永続プロファイル・Chrome拡張機能の読み込み・`cloakserve`によるCDPサーバーモード・Docker対応など、実運用向けの機能を備えます。</li><li>reCAPTCHA v3・Cloudflare Turnstile・FingerprintJSなど50以上の検知サービスのテスト通過実績をREADMEで公開しています。</li></ul>
+<h3>なぜ注目されているか</h3><p>JavaScriptインジェクションや起動フラグではなくChromiumのC++ソースに直接パッチを当てる方式は、既存のステルスブラウザと比べて検知されにくく、reCAPTCHA v3（スコア0.9）やCloudflare Turnstile・FingerprintJSなど多数のテストに合格しています。既存のPlaywright/Puppeteerコードをほぼ変更せずに利用できるドロップイン設計が実用的な移行コストの低さにつながっています。</p>
+<h3>どんな人に役立つか</h3><p>WebスクレイピングやブラウザオートメーションでBot検知を回避したい開発者を主な対象としています。PlaywrightやPuppeteerを使ったプロジェクトで検知問題に直面しているエンジニア、またはCI・Dockerを使った自動化パイプラインを構築したい方にも適しています。</p>
+<h3>技術的なポイント</h3><ul><li>Chromium 156をベースにC++ソースへ87個のパッチを適用（バージョン0.7.3時点）</li><li>Canvas・WebGL・AudioContext・フォント・GPU・画面解像度・WebRTC・ネットワークタイミング・自動化シグナルを指紋改変対象とする</li><li>バイナリダウンロード時にEd25519署名で整合性を検証し、GPG・Sigstore・Cosignによる検証オプションも提供</li><li>Linux x86_64/arm64・macOS arm64/x86_64・Windows x86_64をサポート</li><li>ライセンスキー制（無料は1同時セッション）で、環境変数`CLOAKBROWSER_LICENSE_KEY`によるCI/Docker対応が可能</li></ul>
+<h3>試し方</h3>
+<ol><li>pip install cloakbrowser でPythonパッケージをインストールする（初回起動時に約200MBのバイナリが自動ダウンロードされる）</li><li>cloakbrowser login を実行してライセンスキーを登録するか、環境変数 CLOAKBROWSER_LICENSE_KEY にキーをセットする</li><li>Pythonコードで from cloakbrowser import launch を使ってブラウザを起動し、Playwrightと同様に操作する</li></ol>
+<pre><code>pip install cloakbrowser
+pip install cloakbrowser[geoip]
+cloakbrowser login
+cloakbrowser install
+npm install cloakbrowser playwright-core</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-30.html#d-cloakhq__cloakbrowser">2026-11-30</a>
+<span class="src trendshift">Trendshift 5位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

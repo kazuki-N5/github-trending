@@ -1,0 +1,39 @@
+{
+  "repo": "benoitpetit/xsh",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "APIキー不要、ブラウザCookieで動くTwitter/X CLIツール",
+  "features": [
+    "ブラウザのCookieを使ってAPIキーやデベロッパーアカウントなしでTwitter/Xに認証できる。",
+    "ツイート投稿・削除・いいね・リツイート・ブックマーク・DMなど幅広いコマンドを提供する。",
+    "JSON・YAML・コンパクト形式での出力に対応しており、スクリプトやAIエージェントとの連携が容易である。",
+    "Claude DesktopやCursorなどのMCPクライアント向けにMCPサーバーとして起動できる。",
+    "uTLSフィンガープリンティングによりボット検出を回避し、安定したAPIアクセスを実現する。",
+    "スケジュール投稿・トレンド確認・求人検索・メディアダウンロードなど多彩な機能を備える。"
+  ],
+  "why": "APIキーもデベロッパー申請も不要で、ブラウザの認証情報だけでTwitter/Xを完全にCLI操作できる点が独自の価値である。MCP対応によりClaudeなどのAIエージェントから直接SNS操作が可能となり、LLMとSNS連携のユースケースを広げる。推測: 公式APIの有料化・制限強化を受けて、エンジニアの間でこうしたCookie認証アプローチへの需要が高まっていると考えられる。",
+  "whoFor": "CLIやスクリプトからTwitter/Xを自動操作したい開発者やエンジニアに最適である。公式APIのレート制限や審査プロセスを避けたいパワーユーザーにも有用である。ClaudeやCursorなどのAIツールとSNSを連携させたいLLMアプリケーション開発者にも活用できる。",
+  "tech": [
+    "Go 1.24+で実装されており、CGO_ENABLED=0でLinux・Windows・macOS向けポータブルバイナリをビルドする。",
+    "GraphQL操作IDをX.comの認証済みWebバンドルから動的に取得・キャッシュし、失効時は自動リトライと隔離を行う。",
+    "uTLSによるTLSフィンガープリンティングでボット検出を回避し、デフォルト1.5秒のリクエスト遅延を設定する。",
+    "認証情報は環境変数→選択アカウント→デフォルトアカウント→ブラウザ抽出の順に解決され、0600権限で保存される。",
+    "Cobraフレームワーク製CLIで、cmd/・core/・models/・display/・utils/・browser/のパッケージ構成を持つ。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Go 1.24以上をインストールする。",
+      "go install コマンドまたはcurlスクリプトでxshをインストールする。",
+      "xsh auth login を実行し、ブラウザのCookieから認証情報を取得する。",
+      "xsh feed や xsh search などのコマンドでTwitter/Xを操作する。"
+    ],
+    "commands": [
+      "go install github.com/benoitpetit/xsh@latest",
+      "xsh auth login",
+      "xsh feed",
+      "xsh search \"golang\"",
+      "xsh tweet post \"text\"",
+      "xsh mcp"
+    ]
+  }
+}

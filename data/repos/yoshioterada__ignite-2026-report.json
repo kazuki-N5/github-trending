@@ -1,0 +1,26 @@
+{
+  "repo": "yoshioterada/Ignite-2026-Report",
+  "language": "",
+  "readme": true,
+  "oneLiner": "Microsoft Ignite 2026 セッション解説記事 650 件のインデックス",
+  "features": [
+    "Microsoft Ignite 2026 の 650 件のセッション解説をまとめた日本語インデックス",
+    "基調講演からハードウェア（CPU/GPU）、OS、Azure クラウド、AI 開発、セキュリティ、業務アプリまで技術スタック順に掲載",
+    "各セッションは元の優先度（Priority-1 → 2 → 3）順に並べられている",
+    "Microsoft Ignite 2026 Book of News に掲載された新機能・新サービスを示すアイコンで識別可能",
+    "複数製品にまたがるセッションはタイトルと概要から主題を判断し1カ所だけに掲載",
+    "Azure、AI、セキュリティ、Power Platform など幅広い製品カテゴリを網羅"
+  ],
+  "why": "推測: Microsoft Ignite 2026 の膨大なセッション情報を日本語で体系的にまとめた希少なリソースであり、日本の開発者・IT 担当者にとって最新の Microsoft 技術動向を把握するうえで参照価値が高い。650 件という規模は類似プロジェクトの中でも特に包括的であり、AI 生成によるコンテンツ制作の実例としても注目される。",
+  "whoFor": "Microsoft Azure や Microsoft 365 の技術情報をキャッチアップしたい日本の IT エンジニア・開発者向け。Ignite 2026 の膨大なセッションを効率的に調べたいクラウドアーキテクトや学生にも有用。",
+  "tech": [
+    "技術スタックをハードウェアからビジネスアプリまで 9 カテゴリ（基調講演、CPU/GPU、OS、Azure Cloud Services、AI Development、Microsoft AI Platform、Security、Business App、その他）に分類",
+    "Microsoft AI によって自動生成されたレポート記事群",
+    "GitHub Pages 形式の Markdown インデックスで各セッション解説ファイルにリンク",
+    "新機能・GA情報を示す SVG アイコン（ignite-new.svg）による視覚的な識別システムを採用"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

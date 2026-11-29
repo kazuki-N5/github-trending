@@ -1,0 +1,32 @@
+{
+  "repo": "n0de-sudo/Perfect-Rules",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "V2rayN・Clash・Shadowrocket向けの完成済みプロキシ分流ルール集",
+  "features": [
+    "Shadowrocket、FlClash、Clash Mi、Clash/Mihomo、V2rayNなど主要プロキシクライアントに対応したルールファイルを提供する",
+    "中国本土サイトは直接接続、海外サイトはプロキシ、AI系サービスや YouTubeは専用プロキシグループに振り分ける細かい分流が可能",
+    "広告・トラッカーへのアクセスを自動でブロックするルールが含まれている",
+    "DNSリーク防止とFake-IP/DNSハイジャック対策の設定も組み込まれている",
+    "Clash Miを使用する場合、利用中のプロキシノードから地域別プロキシグループを自動生成できる",
+    "設定ファイルをダウンロードしてそのままインポートするだけで使える、すぐ使える構成になっている"
+  ],
+  "why": "推測: 主要プロキシクライアントすべてに対応した完成済みルールを一か所で提供するリポジトリは少なく、自分でルールを書く手間を省ける点で注目されている。推測: 広告ブロックやDNSリーク対策まで含む総合的な設定を即座に適用できるため、プロキシ設定の初心者から中級者まで幅広く役立つと考えられる。",
+  "whoFor": "V2rayN、Clash系クライアント、Shadowrocketなどを使っているプロキシユーザーが対象で、自分でルールを書かずに信頼性の高い分流設定をすぐ使いたい人向け。中国本土と海外のサービスを使い分けたいユーザーにも適している。",
+  "tech": [
+    "JavaScriptオーバーライドスクリプト（FlClash.js、Clash_mi.js）でルールを動的に適用する",
+    "Clash/Mihomo向けにはYAML形式のマージファイル（Clash_merge.yaml）でグローバルオーバーライドを行う",
+    "V2rayN向けにはJSON形式のルールセット（V2rayN.json）を使用し、プロキシグループを手動設定する",
+    "Fake-IPモードとDNSハイジャック設定によりDNSリークを防止する仕組みが含まれる"
+  ],
+  "tryIt": {
+    "steps": [
+      "Shadowrocket（Apple端末）: perfect_rules.conf を直接インポートする",
+      "FlClash（iOS以外の全プラットフォーム）: FlClash.js をスクリプトとしてインポートし、オーバーライドとして適用する",
+      "Clash Mi（全プラットフォーム）: Clash_mi.js をJSオーバーライドとしてインポートし、「内置-覆写」に設定する",
+      "Clash / Mihomo（PC）: Clash_merge.yaml の内容を Clash Verge のグローバルオーバーライドに貼り付ける",
+      "V2rayN（PC）: V2rayN.json をルールセットとしてインポートし、プロキシグループとルールを手動で作成する"
+    ],
+    "commands": []
+  }
+}

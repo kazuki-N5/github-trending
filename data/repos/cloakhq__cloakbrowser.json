@@ -1,0 +1,37 @@
+{
+  "repo": "CloakHQ/CloakBrowser",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "あらゆるBot検知をパスするステルスChromium（Playwright互換）",
+  "features": [
+    "ChromiumのC++ソースコードに直接87箇所のパッチを適用し、Canvas・WebGL・音声・フォント・GPU・画面など多岐にわたる指紋情報を改変します。",
+    "PlaywrightおよびPuppeteerのドロップイン置き換えとして動作し、Python・Node.js・.NETで利用できます。",
+    "`humanize=True`を指定すると、ベジェ曲線マウス動作・文字ごとのタイピング・スクロールパターンなど人間らしい操作を再現します。",
+    "プロキシのIPに合わせてタイムゾーンやロケールを自動設定する`geoip=True`オプションと、WebRTC IPスプーフィングに対応しています。",
+    "永続プロファイル・Chrome拡張機能の読み込み・`cloakserve`によるCDPサーバーモード・Docker対応など、実運用向けの機能を備えます。",
+    "reCAPTCHA v3・Cloudflare Turnstile・FingerprintJSなど50以上の検知サービスのテスト通過実績をREADMEで公開しています。"
+  ],
+  "why": "JavaScriptインジェクションや起動フラグではなくChromiumのC++ソースに直接パッチを当てる方式は、既存のステルスブラウザと比べて検知されにくく、reCAPTCHA v3（スコア0.9）やCloudflare Turnstile・FingerprintJSなど多数のテストに合格しています。既存のPlaywright/Puppeteerコードをほぼ変更せずに利用できるドロップイン設計が実用的な移行コストの低さにつながっています。",
+  "whoFor": "WebスクレイピングやブラウザオートメーションでBot検知を回避したい開発者を主な対象としています。PlaywrightやPuppeteerを使ったプロジェクトで検知問題に直面しているエンジニア、またはCI・Dockerを使った自動化パイプラインを構築したい方にも適しています。",
+  "tech": [
+    "Chromium 156をベースにC++ソースへ87個のパッチを適用（バージョン0.7.3時点）",
+    "Canvas・WebGL・AudioContext・フォント・GPU・画面解像度・WebRTC・ネットワークタイミング・自動化シグナルを指紋改変対象とする",
+    "バイナリダウンロード時にEd25519署名で整合性を検証し、GPG・Sigstore・Cosignによる検証オプションも提供",
+    "Linux x86_64/arm64・macOS arm64/x86_64・Windows x86_64をサポート",
+    "ライセンスキー制（無料は1同時セッション）で、環境変数`CLOAKBROWSER_LICENSE_KEY`によるCI/Docker対応が可能"
+  ],
+  "tryIt": {
+    "steps": [
+      "pip install cloakbrowser でPythonパッケージをインストールする（初回起動時に約200MBのバイナリが自動ダウンロードされる）",
+      "cloakbrowser login を実行してライセンスキーを登録するか、環境変数 CLOAKBROWSER_LICENSE_KEY にキーをセットする",
+      "Pythonコードで from cloakbrowser import launch を使ってブラウザを起動し、Playwrightと同様に操作する"
+    ],
+    "commands": [
+      "pip install cloakbrowser",
+      "pip install cloakbrowser[geoip]",
+      "cloakbrowser login",
+      "cloakbrowser install",
+      "npm install cloakbrowser playwright-core"
+    ]
+  }
+}

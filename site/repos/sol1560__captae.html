@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sol1560/Captae | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>sol1560/Captae</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-11-30（Trendshift 10位）</span>
+<a class="gh" href="https://github.com/sol1560/Captae" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="sol1560__captae" data-repo="sol1560/Captae" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">macOS・Windows・Linux向けローカルメディアダウンローダー＆ライブラリ管理ツール</p>
+<h3>何ができるか</h3><ul><li>YouTube、Bilibili、X、TikTokなど多数のサイトからyt-dlpを使って動画をダウンロードできる</li><li>M3U8ストリームや直リンク、プレイリスト、特定時間範囲のダウンロード、ライブ録画に対応</li><li>ブラウザ拡張機能がWebページにダウンロードボタンを追加し、ログイン済みコンテンツにも対応</li><li>faster-whisperによるローカル音声文字起こし機能で音声データを外部送信せずに字幕生成が可能</li><li>MCPサーバーを通じてClaude DesktopなどのAIアシスタントからダウンロードや検索操作を実行できる</li><li>タイトル・タグ・字幕テキストで検索できるライブラリ機能と、フォーマット変換・トリミング・字幕焼き込みを提供</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> yt-dlp・ffmpeg・aria2などの実績あるCLIツールをGUIで統合管理できる点が、コマンドライン不慣れなユーザーにも価値を提供する。AIアシスタント向けMCPサーバー対応により、AI駆動のワークフローへの統合が容易な点も他のダウンローダーにない差別化要因として注目される。</p>
+<h3>どんな人に役立つか</h3><p>動画コンテンツのローカル保存・整理を必要とする一般ユーザーや、AIアシスタントとメディア管理を連携させたいエンジニアに適している。ログイン必須コンテンツのダウンロードやバッチ処理、字幕付きライブラリ管理が必要な場面でも活用できる。</p>
+<h3>技術的なポイント</h3><ul><li>Rustで実装されたコアライブラリ（captae-core）とCLI（captae-cli）を持つCargoワークスペース構成</li><li>デスクトップアプリのフロントエンドはTypeScriptで実装（apps/desktopディレクトリ）</li><li>yt-dlp・ffmpeg・aria2・denoをバンドルし依存関係を自己完結型にパッケージ化</li><li>MCPサーバー機能はstdio経由で動作しClaude Code・Cursor・Claude Desktopなどに対応</li><li>faster-whisperによるローカル推論で音声文字起こしを行いプライバシーを保護</li></ul>
+<h3>試し方</h3>
+<ol><li>macOS (Apple Silicon, 12以降): .dmgをインストールしCaptaeをApplicationsにドラッグ</li><li>Windows (10/11, x64): -setup.exeを実行（SmartScreenの警告が出た場合は許可する）</li><li>Linux (x86_64): aptで.debをインストールするか.AppImageを直接実行</li><li>ブラウザ拡張: Chromiumブラウザの開発者モードでextensionフォルダを読み込む</li><li>Claude CodeへのMCP接続: claude mcp add captae -- &lt;path&gt;/captae mcp --stdio を実行</li></ol>
+<pre><code>cd apps/desktop &amp;&amp; npm ci
+cargo test -p captae-core
+cargo test -p captae-desktop
+cd apps/desktop &amp;&amp; npx tsc --noEmit -p .
+cargo run -p captae-cli -- mcp --stdio</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-11-30.html#d-sol1560__captae">2026-11-30</a>
+<span class="src trendshift">Trendshift 10位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
