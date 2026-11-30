@@ -1,0 +1,39 @@
+{
+  "repo": "chobitapp/chobit-csv-editor",
+  "language": "",
+  "readme": true,
+  "oneLiner": "React向けスプレッドシート風CSVエディタコンポーネント（TanStack Table製）",
+  "features": [
+    "IME（日本語入力）対応で、Enterキーで変換確定してもセルの編集が誤って確定しない",
+    "Alt+EnterまたはShift+Enterでセル内改行が可能で、複数行テキストを扱える",
+    "ExcelやGoogleスプレッドシートからコピーしたデータをタブ・改行区切りで複数セルに貼り付けできる",
+    "UTF-8・Shift_JIS・UTF-16（LE/BE）の読み書きに対応しており、文字コードを意識せず扱える",
+    "行・列の挿入削除、アンドゥ・リドゥ、範囲選択、仮想スクロールなど本格的な編集機能を持つ",
+    "保存ボタンは内蔵せず、`exportCsv()`または`exportBlob()`をアプリ側から呼び出して保存処理を自分で実装する"
+  ],
+  "why": "推測: Reactアプリに組み込めるIMEフレンドリーなCSVエディタは少なく、日本語入力時の確定Enterがセル移動に誤作動しない点が日本語圏の開発者に評価されていると考えられる。TanStack Tableベースで仮想スクロールまで備えた本格的なコンポーネントとして注目されている。",
+  "whoFor": "ReactアプリにCSV編集画面を組み込みたいフロントエンド開発者に向いている。日本語入力をよく使う環境や、ExcelライクなUXをWebで提供したいプロジェクトに特に役立つ。",
+  "tech": [
+    "TanStack Table（旧React Table）をベースに構築されており、仮想スクロール（大量行を効率的に描画する技術）にも対応している",
+    "CSSカスタムプロパティ（CSS変数）を`.tce-root`クラスに設定することでテーマ（色・サイズ）をカスタマイズできる",
+    "`useCsvEditor`フックがテーブルデータ・ロード・エクスポート・履歴管理・選択状態などを一括で管理するAPIを提供する",
+    "コンテキストメニューは無効化・拡張・完全差し替えが可能で、`onContextMenu`フックも用意されている"
+  ],
+  "tryIt": {
+    "steps": [
+      "npmまたはpnpmでパッケージをインストールする（React 18以上が必要）",
+      "`CsvEditor`と`useCsvEditor`、付属のスタイルシートをインポートする",
+      "`useCsvEditor()`に初期CSVデータとオプションを渡してフックを初期化する",
+      "`<CsvEditor>`コンポーネントをレンダリングし、ファイル読み込みと`exportCsv()`による保存処理をアプリ側で実装する"
+    ],
+    "commands": [
+      "pnpm install",
+      "pnpm dev",
+      "pnpm test",
+      "pnpm typecheck",
+      "pnpm lint",
+      "pnpm build",
+      "pnpm validate"
+    ]
+  }
+}

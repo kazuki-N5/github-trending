@@ -1,0 +1,32 @@
+{
+  "repo": "erkamyaman/unslop-anything",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "AIが生成したようなUI/UXを自動検出して修正するエージェントスキル",
+  "features": [
+    "モバイルアプリ・Webアプリ・ウェブサイトのコードを読み取り、テンプレート的でAIらしい見た目の問題を33のルールで検出する",
+    "Claude Code・Cursor・Codex・Gemini CLI など複数のAIエージェントへ npx 一発でスキルをインストールできる",
+    "スクリーンを最大24点満点でスコアリングし、問題を診断・修正・検証まで自動で行う",
+    "Material 3・Apple HIG・モノクロ・エディトリアルなどのデザインプリセットを適用できる",
+    "SARIF形式でのCI出力やGitHubコードスキャン連携に対応し、プルリクエストのゲートとして使える",
+    "SwiftUI・UIKit・Jetpack Compose・React Native・Flutter・React・Vue・Svelte・Tailwindなど幅広い技術スタックに対応する"
+  ],
+  "why": "推測: 生成AIを使ったアプリ開発が増える中、AIが作るUIはどれも同じような「AIっぽい見た目」になりやすいという課題が広く認識されてきており、それを自動修正するツールへの需要が高まっていると考えられる。約500万件のアプリレビューを分析した研究に基づいて設計されている点も説得力を高めている。",
+  "whoFor": "AIコーディングツールを使ってアプリを開発している開発者・デザイナーに役立つ。特にUIの品質をCIパイプラインに組み込みたいチームや、デザインの知識が少ない開発者が自分のアプリの見た目を改善したい場合に適している。",
+  "tech": [
+    "モデルやネットワーク接続不要のスタンドアロン検出器として動作し、コードのみを静的解析する",
+    "SARIF（Static Analysis Results Interchange Format）という標準フォーマットで結果を出力でき、GitHub等のCIと統合できる",
+    "プロジェクトのブランドルールや設定を `.unslop-anything/chart.md` に保存して再利用できる仕組みを持つ",
+    "終了コード2で問題を通知するため、シェルスクリプトやCI/CDのゲートとして簡単に組み込める"
+  ],
+  "tryIt": {
+    "steps": [
+      "Node.js 18以上がインストールされていることを確認する",
+      "次のコマンドでスキルをインストールする",
+      "対応AIエージェント上で `/unslop-anything review my app` のように呼び出す"
+    ],
+    "commands": [
+      "npx unslop-anything"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "repo": "er2es/fuzzphony",
+  "language": "",
+  "readme": true,
+  "oneLiner": "ElasticsearchなしでPHP／SymfonyにPostgreSQLネイティブな全文検索を追加するライブラリ",
+  "features": [
+    "タイポ（誤字）やアクセント記号の違いを許容するあいまい検索（ファジー検索）をPostgreSQLだけで実現できる",
+    "AND・OR・除外・フィールド指定などを組み合わせたリッチなクエリ言語をサポートする",
+    "テナントスコープやロールベースのフィールドアクセス制御など、認可（アクセス制御）機能を組み込みで提供する",
+    "インデックスをサイドカーテーブルとして既存テーブルとは別に持つため、既存のテーブル構造を変更しない",
+    "トリガー方式またはキューワーカー方式でインデックスをリアルタイムまたは非同期に更新できる",
+    "実験的な機能として、人名や企業名などの重複レコードを照合・統合するレコードリンケージ機能も含む"
+  ],
+  "why": "推測: ElasticsearchやMeilisearchなどの別サービスを追加せずにPHPアプリに高品質な検索を実装したいニーズが高く、PostgreSQLだけで完結するシンプルなアーキテクチャが注目されている。既存のDoctrineエンティティにアトリビュートを付けるだけで導入できる手軽さも評価されていると考えられる。",
+  "whoFor": "PHPとSymfonyを使って商品検索や記事検索などの機能を実装したい開発者に役立つ。外部サービスの運用コストや複雑さを避けつつ、ElasticsearchレベルのUX（あいまい検索・ランキング・フィルタ）を実現したい場面に適している。",
+  "tech": [
+    "PostgreSQLの`pg_trgm`拡張（文字列の3文字N-gram類似度計算）と`unaccent`拡張（アクセント正規化）を活用してあいまい検索を実現している",
+    "PHPのアトリビュート（`#[Searchable]`・`#[SearchField]`・`#[SearchFilter]`）でエンティティにメタデータを付与し、インデックス定義を宣言的に記述できる",
+    "Symfony 7.4以上とDoctrineに対応したバンドルが用意されており、`config/bundles.php`に登録するだけで統合できる",
+    "インデックスはアプリのデータと同一トランザクション内で更新可能で、データ整合性を保ちやすい設計になっている"
+  ],
+  "tryIt": {
+    "steps": [
+      "`composer require fuzzphony/fuzzphony`でライブラリをインストールする",
+      "PostgreSQLで`CREATE EXTENSION IF NOT EXISTS pg_trgm;`と`CREATE EXTENSION IF NOT EXISTS unaccent;`を実行して拡張を有効にする",
+      "Symfonyの場合は`config/bundles.php`に`Fuzzphony\\Bundle\\FuzzphonyBundle`を登録する",
+      "エンティティに`#[Searchable]`・`#[SearchField]`などのアトリビュートを付与する",
+      "`bin/console fuzzphony:schema --apply`でインデックス用テーブルを作成し、`bin/console fuzzphony:reindex`で初回インデックスを構築する"
+    ],
+    "commands": [
+      "composer require fuzzphony/fuzzphony",
+      "CREATE EXTENSION IF NOT EXISTS pg_trgm;",
+      "CREATE EXTENSION IF NOT EXISTS unaccent;",
+      "bin/console fuzzphony:schema --apply",
+      "bin/console fuzzphony:reindex",
+      "bin/console fuzzphony:worker",
+      "bin/console fuzzphony:doctor"
+    ]
+  }
+}

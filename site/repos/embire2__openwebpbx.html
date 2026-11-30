@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>embire2/openwebpbx | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>embire2/openwebpbx</h1>
+<div class="meta"><span>PHP</span>
+<span>初掲載 2026-12-01（Trendshift 12位）</span>
+<a class="gh" href="https://github.com/embire2/openwebpbx" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="embire2__openwebpbx" data-repo="embire2/openwebpbx" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">FreeSWITCH搭載のオープンソースマルチテナント企業電話システム（README 未確認）</p>
+<p class="missing">README を読めなかったため、トレンドページの情報だけで書いています。</p>
+<h3>何ができるか</h3><ul><li>内線・外線番号・着信ルール・リンググループ・ボイスメール・IVRなどの企業電話機能を備える</li><li>複数の企業（テナント）を1つのサーバーで管理できるマルチテナント構成をサポートする</li><li>通話録音・保留・転送・駐車・コールキュー・コールバック・会議などの高度な着信処理に対応する</li><li>Android 9以降向けのネイティブアプリからビデオ通話を含む発着信ができる</li><li>3CX V20のバックアップファイルからの移行インポートツールを内蔵している</li><li>OpenAPI 3.1準拠のREST APIを提供し、テナント・PBX・ユーザーそれぞれのスコープでAPIキーを発行できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 有料のクラウド電話サービス（3CXなど）からの移行を想定した移行ツールを備えており、ライセンス費用ゼロでサーバーを自分で管理できる点が注目されていると考えられる。FusionPBX（既存のオープンソースPBX）をフォークし、非営利プロジェクトとして3CXに慣れたユーザー向けに再設計されている。</p>
+<h3>どんな人に役立つか</h3><p>自社サーバーで電話システムを運用したい中小企業のIT担当者や、3CXからの乗り換えを検討しているシステム管理者に役立つ。またSaaS型PBXのリセラーとして複数顧客を管理したい事業者にも向いている。</p>
+<h3>技術的なポイント</h3><ul><li>FreeSWITCH（オープンソースのIP電話サーバーソフトウェア）を通話エンジンとして使用している</li><li>FusionPBX（PHPベースのFreeSWITCHフロントエンド）をフォークして開発されている</li><li>Debian 13（amd64）とWindows Server 2025（x64）の両OSに対応したインストーラーを提供している</li><li>AndroidクライアントはAGPL-3.0、サーバーはMozilla Public License 1.1でライセンスされている</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHubのReleasesページからDebianまたはWindows向けのアーカイブをダウンロードする</li><li>SHA-256チェックサムでファイルの整合性を確認する</li><li>Debianの場合はルート権限で install.sh を実行する</li><li>表示されるセットアップURLにアクセスし、アカウント確認とテナントアドレスの設定を完了する</li></ol>
+<pre><code>./install.sh --bootstrap-registration --address YOUR_PUBLIC_IP --email admin@example.com --stun</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-01.html#d-embire2__openwebpbx">2026-12-01</a>
+<span class="src trendshift">Trendshift 12位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuixiAI/nvdriver | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>QuixiAI/nvdriver</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-01（Trendshift 3位）</span>
+<a class="gh" href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="quixiai__nvdriver" data-repo="QuixiAI/nvdriver" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">NVIDIA GPUのLinuxオープンソースカーネルドライバー（制限解除・性能向上版）</p>
+<h3>何ができるか</h3><ul><li>PCIeおよびBAR1ピアツーピア転送・Resizable BARをデフォルト有効化し、プロプライエタリドライバーの制限を取り除く。</li><li>NVENCエンコードセッション数の制限を解除し、ライセンスなしでvGPU・SR-IOVを使えるようにする。</li><li>CMP（マイニング専用）カードでのコンピューティング利用や、非root権限でのプロファイリングを有効にする。</li><li>Tesla V100ではHBM2メモリクロックを877.5MHzから1107MHzへ引き上げ、約26%の帯域幅向上を実現する（プロジェクト自称）。</li><li>LinuxのhwmonインターフェースでGPUセンサー情報を公開し、lm-sensorsやnvtopから温度・電力を監視できる。</li><li>CUDA・PyTorch・nvidia-smiなど既存のNVIDIAユーザースペースツールをそのまま使える（ドロップイン置き換えを目標）。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> NVIDIAのプロプライエタリLinuxカーネルモジュールは制限が多く、特にデータセンター向けGPUでVENCセッション数・vGPUライセンス・ピアツーピア転送に制約があることが長年の課題だった。Rustで書かれた#![no_std]実装でこれらを解除し、オープンソースで提供する試みとして注目されている。</p>
+<h3>どんな人に役立つか</h3><p>LinuxサーバーでNVIDIA GPUを運用するエンジニアやMLエンジニアが対象。特にTesla V100などのデータセンターGPUを使っており、プロプライエタリドライバーの制限に不満を感じているユーザーに向いている。</p>
+<h3>技術的なポイント</h3><ul><li>Rustの#![no_std]（標準ライブラリを使わない）で実装されており、Linuxカーネルモジュールとして組み込む。</li><li>Maxwell世代からBlacwell・Rubin世代まで対応し、x86_64とARM64の両アーキテクチャをサポートする。</li><li>V100ではHBM2メモリクロックとコアのダイナミックブーストを制御し、サーマルガード（温度保護）も備える。</li><li>NVIDIA公式ドライバー(580.178.04)との比較テストをTesla V100-SXM2×8台で実施し、同等以上の性能を報告している。</li></ul>
+<h3>試し方</h3>
+<p>README に試し方の記載はありません。</p></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-01.html#d-quixiai__nvdriver">2026-12-01</a>
+<span class="src trendshift">Trendshift 3位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

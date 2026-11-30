@@ -1,0 +1,34 @@
+{
+  "repo": "biolend83/tubehaus",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "Googleアカウント不要・追跡なしのセルフホスト型YouTubeクライアント",
+  "features": [
+    "Docker Compose 1コマンドで自宅サーバーに立ち上げられるWebアプリとして動作する",
+    "Android／Windows／macOS／Linux／iPad・iPhone向けのネイティブアプリも提供される",
+    "Googleアカウントなし・広告なし・トラッキングスクリプトなしでYouTubeを視聴できる",
+    "SponsorBlockとDeArrowに対応し、スポンサー区間のスキップや改善されたサムネイルが利用できる",
+    "whisper.cppを使ったライブキャプション（字幕自動生成）機能をサーバー側で提供する",
+    "Shorts・急上昇・自動再生を非表示にするCalmモードでノイズを減らして視聴できる"
+  ],
+  "why": "推測: Googleへの依存やプライバシー問題を気にするユーザーが増えており、広告なしでYouTubeを楽しめる自己ホスト型クライアントとして注目されている。DockerとCloudflare WARPを組み合わせて自宅IPを晒さずに利用できる点も魅力とされている。",
+  "whoFor": "自宅サーバーやNASを持っていてプライバシーを重視するユーザーに向いている。家族全員が広告・追跡なしでYouTubeを使いたい場合や、スマホ・PC・TVなど複数デバイスで統一した体験を求める人にも役立つ。",
+  "tech": [
+    "YouTubeの非公式プライベートAPIを公式アプリと同じように呼び出しており、SABRと呼ばれるYouTube独自のストリーミングプロトコルにも対応している",
+    "サーバースタックはCaddy（リバースプロキシ）・TubeHausサーバー・POトークンプロバイダー・whisper.cppで構成され、Docker Composeで一括起動できる",
+    "OpenID Connect（OIDC）によるSSO（シングルサインオン）やTailscale・WireGuardによるプライベートネットワーク接続に対応している",
+    "サーバーを経由する場合、YouTube側にはCloudflare WARPのIPアドレスが見え、自宅のIPが漏れないようになっている"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンし、`.env.example`を`.env`にコピーしてドメインを設定する",
+      "`docker compose pull`でイメージを取得する",
+      "`docker compose up -d`でサーバーを起動する",
+      "設定したドメインをブラウザで開き、ログに表示された6桁のセットアップコードで初回設定を完了する"
+    ],
+    "commands": [
+      "docker compose pull",
+      "docker compose up -d"
+    ]
+  }
+}

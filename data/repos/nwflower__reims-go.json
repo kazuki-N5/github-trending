@@ -1,0 +1,29 @@
+{
+  "repo": "Nwflower/Reims-Go",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "Windows上でGPUグラフィックアクセラレーション付きmacOS VMを手軽に起動できるツール",
+  "features": [
+    "macOSのMetal（Apple独自グラフィックスAPI）をVulkan経由でWindowsのGPUに転送し、グラフィックアクセラレーションを実現する。",
+    "単一の.exeをダウンロードするだけでランタイム導入・macOSのAppleからの直接ダウンロード・インストールを自動化してくれる。",
+    "クリップボード共有・フォルダ共有・スナップショット・トレイ常駐操作・SSH転送・VS Codeリモートアクセスに対応する。",
+    "CLIも提供しており、スクリプトや自動化に組み込んで利用できる。"
+  ],
+  "why": "推測: WindowsでmacOSを動かす需要は高いが、グラフィックアクセラレーション付きの実装は少なく、単一exeで簡単にセットアップできる点が開発者やクロスプラットフォーム検証を行いたいエンジニアに支持されている。",
+  "whoFor": "macOSアプリの動作検証や開発環境構築をWindows PC上で行いたいエンジニアに向いている。また、macOS特有の操作感をWindowsで試したいユーザーや、iOS/macOS向け開発をWindowsマシンで始めたい人にも役立つ。",
+  "tech": [
+    "GoとWails（GoとWebフロントエンドを組み合わせるデスクトップアプリフレームワーク）で実装されており、フロントエンドにはNode.js・pnpmを使用する。",
+    "reims-vgpuプロジェクトをベースに、MetalのグラフィックスコールをVulkan経由でWindowsのGPUに渡す仮想GPUを実現している。",
+    "QEMU（汎用的なオープンソース仮想マシン）をベースとした仮想化環境で、VT-x/AMD-V（CPUの仮想化支援機能）が必要。",
+    "Vulkan対応のディスクリートGPU（別チップのGPU）が必須で、特にNVIDIA RTXが推奨されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Windows 10/11（64ビット）のPCにVT-xまたはAMD-V（BIOS設定で有効化）とVulkan対応GPUがあることを確認する。",
+      "GitHubのReleasesページからreims-go.exeをダウンロードする。",
+      "reims-go.exeを実行し、アプリ内のセットアップウィザードに従ってランタイムとmacOSをインストールする。",
+      "ソースからビルドする場合はGo・Node.js・pnpm・Wailsをインストールしてビルドコマンドを実行する。"
+    ],
+    "commands": []
+  }
+}

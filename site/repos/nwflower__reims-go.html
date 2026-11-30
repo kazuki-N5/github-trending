@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nwflower/Reims-Go | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>Nwflower/Reims-Go</h1>
+<div class="meta"><span>Go</span>
+<span>初掲載 2026-12-01（Trendshift 5位）</span>
+<a class="gh" href="https://github.com/Nwflower/Reims-Go" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="nwflower__reims-go" data-repo="Nwflower/Reims-Go" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Windows上でGPUグラフィックアクセラレーション付きmacOS VMを手軽に起動できるツール</p>
+<h3>何ができるか</h3><ul><li>macOSのMetal（Apple独自グラフィックスAPI）をVulkan経由でWindowsのGPUに転送し、グラフィックアクセラレーションを実現する。</li><li>単一の.exeをダウンロードするだけでランタイム導入・macOSのAppleからの直接ダウンロード・インストールを自動化してくれる。</li><li>クリップボード共有・フォルダ共有・スナップショット・トレイ常駐操作・SSH転送・VS Codeリモートアクセスに対応する。</li><li>CLIも提供しており、スクリプトや自動化に組み込んで利用できる。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> WindowsでmacOSを動かす需要は高いが、グラフィックアクセラレーション付きの実装は少なく、単一exeで簡単にセットアップできる点が開発者やクロスプラットフォーム検証を行いたいエンジニアに支持されている。</p>
+<h3>どんな人に役立つか</h3><p>macOSアプリの動作検証や開発環境構築をWindows PC上で行いたいエンジニアに向いている。また、macOS特有の操作感をWindowsで試したいユーザーや、iOS/macOS向け開発をWindowsマシンで始めたい人にも役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>GoとWails（GoとWebフロントエンドを組み合わせるデスクトップアプリフレームワーク）で実装されており、フロントエンドにはNode.js・pnpmを使用する。</li><li>reims-vgpuプロジェクトをベースに、MetalのグラフィックスコールをVulkan経由でWindowsのGPUに渡す仮想GPUを実現している。</li><li>QEMU（汎用的なオープンソース仮想マシン）をベースとした仮想化環境で、VT-x/AMD-V（CPUの仮想化支援機能）が必要。</li><li>Vulkan対応のディスクリートGPU（別チップのGPU）が必須で、特にNVIDIA RTXが推奨されている。</li></ul>
+<h3>試し方</h3>
+<ol><li>Windows 10/11（64ビット）のPCにVT-xまたはAMD-V（BIOS設定で有効化）とVulkan対応GPUがあることを確認する。</li><li>GitHubのReleasesページからreims-go.exeをダウンロードする。</li><li>reims-go.exeを実行し、アプリ内のセットアップウィザードに従ってランタイムとmacOSをインストールする。</li><li>ソースからビルドする場合はGo・Node.js・pnpm・Wailsをインストールしてビルドコマンドを実行する。</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-01.html#d-nwflower__reims-go">2026-12-01</a>
+<span class="src trendshift">Trendshift 5位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

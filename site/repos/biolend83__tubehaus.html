@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>biolend83/tubehaus | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">⌨️</div><div>
+<h1>biolend83/tubehaus</h1>
+<div class="meta"><span>JavaScript</span>
+<span>初掲載 2026-12-01（Trendshift 19位）</span>
+<a class="gh" href="https://github.com/biolend83/tubehaus" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="biolend83__tubehaus" data-repo="biolend83/tubehaus" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Googleアカウント不要・追跡なしのセルフホスト型YouTubeクライアント</p>
+<h3>何ができるか</h3><ul><li>Docker Compose 1コマンドで自宅サーバーに立ち上げられるWebアプリとして動作する</li><li>Android／Windows／macOS／Linux／iPad・iPhone向けのネイティブアプリも提供される</li><li>Googleアカウントなし・広告なし・トラッキングスクリプトなしでYouTubeを視聴できる</li><li>SponsorBlockとDeArrowに対応し、スポンサー区間のスキップや改善されたサムネイルが利用できる</li><li>whisper.cppを使ったライブキャプション（字幕自動生成）機能をサーバー側で提供する</li><li>Shorts・急上昇・自動再生を非表示にするCalmモードでノイズを減らして視聴できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Googleへの依存やプライバシー問題を気にするユーザーが増えており、広告なしでYouTubeを楽しめる自己ホスト型クライアントとして注目されている。DockerとCloudflare WARPを組み合わせて自宅IPを晒さずに利用できる点も魅力とされている。</p>
+<h3>どんな人に役立つか</h3><p>自宅サーバーやNASを持っていてプライバシーを重視するユーザーに向いている。家族全員が広告・追跡なしでYouTubeを使いたい場合や、スマホ・PC・TVなど複数デバイスで統一した体験を求める人にも役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>YouTubeの非公式プライベートAPIを公式アプリと同じように呼び出しており、SABRと呼ばれるYouTube独自のストリーミングプロトコルにも対応している</li><li>サーバースタックはCaddy（リバースプロキシ）・TubeHausサーバー・POトークンプロバイダー・whisper.cppで構成され、Docker Composeで一括起動できる</li><li>OpenID Connect（OIDC）によるSSO（シングルサインオン）やTailscale・WireGuardによるプライベートネットワーク接続に対応している</li><li>サーバーを経由する場合、YouTube側にはCloudflare WARPのIPアドレスが見え、自宅のIPが漏れないようになっている</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンし、`.env.example`を`.env`にコピーしてドメインを設定する</li><li>`docker compose pull`でイメージを取得する</li><li>`docker compose up -d`でサーバーを起動する</li><li>設定したドメインをブラウザで開き、ログに表示された6桁のセットアップコードで初回設定を完了する</li></ol>
+<pre><code>docker compose pull
+docker compose up -d</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-01.html#d-biolend83__tubehaus">2026-12-01</a>
+<span class="src trendshift">Trendshift 19位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

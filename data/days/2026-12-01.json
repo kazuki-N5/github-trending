@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-01",
+  "collectedAt": "2026-12-01T07:07:49+09:00",
+  "entries": [
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "readmet3xt-lab/foxhound",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "QuixiAI/nvdriver",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Xanerix/guoapp",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Flutter 多端独立影视应用",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Nwflower/Reims-Go",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "huaotem-bot/GeZi-downloader",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+      "language": "C#",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "CloakHQ/CloakBrowser",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "melnkakis/openchaos",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "The repo where the internet decides what gets merged.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "embire2/openwebpbx",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "A free, open-source, multi-tenant business phone system with FreeSWITCH calling, desktop-style administration, a native Android app and 3CX migration tools.",
+      "language": "PHP",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lefttosolve2/open-math-agents",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+      "language": "Lean",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Dpro-at/Girru",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "nihui/h3-ncnn-vulkan",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "biolend83/tubehaus",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "xuchonglang/investing-for-beginners",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "美股、期权与加密货币知识框架",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "er2es/fuzzphony",
+        "source": "hatena",
+        "desc": "Fuzzphony is a PostgreSQL-native search layer for PHP and Symfony: typo-tolerant, accent-insensitive, ranked full-text search with filters and a real query language, without Elasticsearch, Meilisearch or any other service. Tables",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 14,
+        "sourceRank": 1
+      },
+      {
+        "repo": "chobitapp/chobit-csv-editor",
+        "source": "hatena",
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 2
+      }
+    ]
+  }
+}

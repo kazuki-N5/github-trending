@@ -1,0 +1,36 @@
+{
+  "repo": "nihui/h3-ncnn-vulkan",
+  "language": "C++",
+  "readme": true,
+  "oneLiner": "CUDA不要・Vulkan対応のMiniMax-H3動画＋ステレオ音声生成ツール",
+  "features": [
+    "テキストプロンプトから動画とステレオ音声を同時に生成できる（T2VA：Text to Video & Audio）",
+    "最初と最後のキーフレーム画像を指定して間の動画を生成するキーフレーム補間モード（FL2VA）をサポートする",
+    "画像・動画・音声などマルチモーダルな参照素材から動画を生成する参照ベースモード（Ref2VA）に対応する",
+    "解像度とフレーム数を動的に指定でき、中間キーフレームを使った長尺動画生成にも対応する",
+    "WebM（非可逆）またはMatroska（可逆）形式で出力でき、LoRAアダプターにも対応する",
+    "自動ウェイトストリーミングとタイル分割VAE推論により、メモリが少ないGPUでも動作する"
+  ],
+  "why": "推測: MiniMax-H3という高品質な動画生成モデルをCUDA（NVIDIA専用）・PyTorch・Pythonなしに動かせるため、AMD GPUやApple Siliconを含む幅広いハードウェアで利用できる点が注目されていると考えられる。ncnn（高速推論フレームワーク）とVulkan（クロスプラットフォームGPU API）を組み合わせることで、既存実装より高速な推論を実現していることもアピール点になっている。",
+  "whoFor": "NVIDIA GPU以外の環境（AMDやApple Siliconなど）で動画生成AIを試したい開発者・研究者に向いている。またPython環境のセットアップなしに動画生成を実行したいユーザーや、低VRAMのGPUで大規模モデルを動かしたいエンジニアにも役立つ。",
+  "tech": [
+    "ncnn（Nihui製の軽量・高速なC++推論フレームワーク）をベースにMiniMax-H3モデルを実装している",
+    "Vulkan（DirectXやCUDAに依存しないクロスプラットフォームGPU API）により、NVIDIA・AMD・Apple Siliconで動作する",
+    "BF16（Brain Float 16）精度でテキストエンコーダーとDiT（Diffusion Transformer）を動かし、VAEはFP32で処理している",
+    "タイル分割VAE推論と自動ウェイトストリーミングにより、約128〜206GBのモデルウェイトをVRAMに収まるよう分割して処理する",
+    "CMake＋Ninja＋NASMを使ってビルドし、Linux（x86-64）・macOS（Universal）・Windows（x86-64）向けのリリースバイナリも提供している"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubのReleasesページからOS向けのリリースバイナリをダウンロードするか、CMakeでソースからビルドする",
+      "models/ ディレクトリを実行ファイルと同じ場所に配置する（T2VAセット約128GB、フルセット約206GB）",
+      "パッケージルートをPATHに追加する",
+      "テキストから動画を生成する場合は次のコマンドを実行する"
+    ],
+    "commands": [
+      "h3-ncnn-vulkan -p \"a cat walking in the park\" -s 384,256 -f 56 -o out.webm",
+      "h3-ncnn-vulkan -t fl2va -i first.png -i last.png -o out.webm",
+      "h3-ncnn-vulkan --estimate-memory"
+    ]
+  }
+}

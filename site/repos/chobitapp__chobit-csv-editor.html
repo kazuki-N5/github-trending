@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>chobitapp/chobit-csv-editor | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>chobitapp/chobit-csv-editor</h1>
+<div class="meta">
+<span>初掲載 2026-12-01（はてなブックマーク 2位）</span>
+<a class="gh" href="https://github.com/chobitapp/chobit-csv-editor" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="chobitapp__chobit-csv-editor" data-repo="chobitapp/chobit-csv-editor" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">React向けスプレッドシート風CSVエディタコンポーネント（TanStack Table製）</p>
+<h3>何ができるか</h3><ul><li>IME（日本語入力）対応で、Enterキーで変換確定してもセルの編集が誤って確定しない</li><li>Alt+EnterまたはShift+Enterでセル内改行が可能で、複数行テキストを扱える</li><li>ExcelやGoogleスプレッドシートからコピーしたデータをタブ・改行区切りで複数セルに貼り付けできる</li><li>UTF-8・Shift_JIS・UTF-16（LE/BE）の読み書きに対応しており、文字コードを意識せず扱える</li><li>行・列の挿入削除、アンドゥ・リドゥ、範囲選択、仮想スクロールなど本格的な編集機能を持つ</li><li>保存ボタンは内蔵せず、`exportCsv()`または`exportBlob()`をアプリ側から呼び出して保存処理を自分で実装する</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Reactアプリに組み込めるIMEフレンドリーなCSVエディタは少なく、日本語入力時の確定Enterがセル移動に誤作動しない点が日本語圏の開発者に評価されていると考えられる。TanStack Tableベースで仮想スクロールまで備えた本格的なコンポーネントとして注目されている。</p>
+<h3>どんな人に役立つか</h3><p>ReactアプリにCSV編集画面を組み込みたいフロントエンド開発者に向いている。日本語入力をよく使う環境や、ExcelライクなUXをWebで提供したいプロジェクトに特に役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>TanStack Table（旧React Table）をベースに構築されており、仮想スクロール（大量行を効率的に描画する技術）にも対応している</li><li>CSSカスタムプロパティ（CSS変数）を`.tce-root`クラスに設定することでテーマ（色・サイズ）をカスタマイズできる</li><li>`useCsvEditor`フックがテーブルデータ・ロード・エクスポート・履歴管理・選択状態などを一括で管理するAPIを提供する</li><li>コンテキストメニューは無効化・拡張・完全差し替えが可能で、`onContextMenu`フックも用意されている</li></ul>
+<h3>試し方</h3>
+<ol><li>npmまたはpnpmでパッケージをインストールする（React 18以上が必要）</li><li>`CsvEditor`と`useCsvEditor`、付属のスタイルシートをインポートする</li><li>`useCsvEditor()`に初期CSVデータとオプションを渡してフックを初期化する</li><li>`&lt;CsvEditor&gt;`コンポーネントをレンダリングし、ファイル読み込みと`exportCsv()`による保存処理をアプリ側で実装する</li></ol>
+<pre><code>pnpm install
+pnpm dev
+pnpm test
+pnpm typecheck
+pnpm lint
+pnpm build
+pnpm validate</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-01.html#h-chobitapp__chobit-csv-editor">2026-12-01 はてブ</a>
+<span class="src hatena">はてなブックマーク 2位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

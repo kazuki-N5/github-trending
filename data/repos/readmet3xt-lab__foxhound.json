@@ -1,0 +1,33 @@
+{
+  "repo": "readmet3xt-lab/foxhound",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "NVIDIA RTX向けに最適化したXboxタイトル互換レイヤー「VIctory」のフォーク",
+  "features": [
+    "DLSS Super Resolution（AIによる解像度アップスケーリング）とFrame Generation（フレーム補間）に対応し、RTXの性能を最大限に活かせる。",
+    "Xbox Series Xのゲームタイトルを1440pネイティブ解像度でWindows上で動作させられる。",
+    "シェーダー翻訳パイプラインのスタール（処理停止）が元のVIctoryより少なく、より安定した動作が期待できる。",
+    "MODのロードに対応しており、%LOCALAPPDATA%\\victory\\modsフォルダに配置するだけで有効になる。",
+    "ビルド済みのリリースZIPを展開してFoxhound.exeを実行するだけで手軽に始められる。",
+    "GPL-3.0ライセンスの完全オープンソースで、ソースコードからのビルドにも対応している。"
+  ],
+  "why": "推測: NVIDIAのDLSSやFrame Generationという独自技術に対応した互換レイヤーは少なく、RTXユーザーがより高フレームレートで動作させられる点が注目を集めている。元のVIctoryにはなかったNVIDIA特化の最適化を提供しているため、RTXユーザーのニーズに応えるフォークとして話題になっていると考えられる。",
+  "whoFor": "RTX搭載のWindows PCを持っており、対象Xboxタイトルを正規購入済みのゲーマーが主な対象。自分でゲームファイルを用意できる技術的な知識があるユーザーや、高画質・高フレームレートでのプレイを追求したい人に向いている。",
+  "tech": [
+    "Rustで実装された互換レイヤーで、Xboxタイトルのシェーダーやグラフィックス呼び出しをWindows向けに翻訳する。",
+    "NVIDIA Streamline SDKを別途インストールすることでDLSS Super ResolutionとFrame Generationが有効になる。",
+    "AVX2命令セットに対応したCPUが必須で、RAM 32GB以上・ページファイル込みで52GB以上の合計メモリが要求される。",
+    "初回起動時はシェーダーのパイプラインコンパイルが走るため時間がかかるが、2回目以降はキャッシュにより高速になる。"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubのReleasesページからリリースZIPをダウンロードして展開する。",
+      "NVIDIA StreamlineSDKを別途ダウンロードしてセットアップする（DLSS利用時のみ）。",
+      "Foxhound.exeを実行し、自分のゲームフォルダを指定して設定を選ぶ。",
+      "自分でビルドする場合はGit・Rust・Visual Studio Build Toolsをインストールし、リポジトリをクローンしてscripts\\build-launcher.ps1 -Packageを実行する。"
+    ],
+    "commands": [
+      "scripts\\build-launcher.ps1 -Package"
+    ]
+  }
+}

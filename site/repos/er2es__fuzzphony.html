@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>er2es/fuzzphony | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔎</div><div>
+<h1>er2es/fuzzphony</h1>
+<div class="meta">
+<span>初掲載 2026-12-01（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/er2es/fuzzphony" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="er2es__fuzzphony" data-repo="er2es/fuzzphony" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">ElasticsearchなしでPHP／SymfonyにPostgreSQLネイティブな全文検索を追加するライブラリ</p>
+<h3>何ができるか</h3><ul><li>タイポ（誤字）やアクセント記号の違いを許容するあいまい検索（ファジー検索）をPostgreSQLだけで実現できる</li><li>AND・OR・除外・フィールド指定などを組み合わせたリッチなクエリ言語をサポートする</li><li>テナントスコープやロールベースのフィールドアクセス制御など、認可（アクセス制御）機能を組み込みで提供する</li><li>インデックスをサイドカーテーブルとして既存テーブルとは別に持つため、既存のテーブル構造を変更しない</li><li>トリガー方式またはキューワーカー方式でインデックスをリアルタイムまたは非同期に更新できる</li><li>実験的な機能として、人名や企業名などの重複レコードを照合・統合するレコードリンケージ機能も含む</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> ElasticsearchやMeilisearchなどの別サービスを追加せずにPHPアプリに高品質な検索を実装したいニーズが高く、PostgreSQLだけで完結するシンプルなアーキテクチャが注目されている。既存のDoctrineエンティティにアトリビュートを付けるだけで導入できる手軽さも評価されていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>PHPとSymfonyを使って商品検索や記事検索などの機能を実装したい開発者に役立つ。外部サービスの運用コストや複雑さを避けつつ、ElasticsearchレベルのUX（あいまい検索・ランキング・フィルタ）を実現したい場面に適している。</p>
+<h3>技術的なポイント</h3><ul><li>PostgreSQLの`pg_trgm`拡張（文字列の3文字N-gram類似度計算）と`unaccent`拡張（アクセント正規化）を活用してあいまい検索を実現している</li><li>PHPのアトリビュート（`#[Searchable]`・`#[SearchField]`・`#[SearchFilter]`）でエンティティにメタデータを付与し、インデックス定義を宣言的に記述できる</li><li>Symfony 7.4以上とDoctrineに対応したバンドルが用意されており、`config/bundles.php`に登録するだけで統合できる</li><li>インデックスはアプリのデータと同一トランザクション内で更新可能で、データ整合性を保ちやすい設計になっている</li></ul>
+<h3>試し方</h3>
+<ol><li>`composer require fuzzphony/fuzzphony`でライブラリをインストールする</li><li>PostgreSQLで`CREATE EXTENSION IF NOT EXISTS pg_trgm;`と`CREATE EXTENSION IF NOT EXISTS unaccent;`を実行して拡張を有効にする</li><li>Symfonyの場合は`config/bundles.php`に`Fuzzphony\Bundle\FuzzphonyBundle`を登録する</li><li>エンティティに`#[Searchable]`・`#[SearchField]`などのアトリビュートを付与する</li><li>`bin/console fuzzphony:schema --apply`でインデックス用テーブルを作成し、`bin/console fuzzphony:reindex`で初回インデックスを構築する</li></ol>
+<pre><code>composer require fuzzphony/fuzzphony
+CREATE EXTENSION IF NOT EXISTS pg_trgm;
+CREATE EXTENSION IF NOT EXISTS unaccent;
+bin/console fuzzphony:schema --apply
+bin/console fuzzphony:reindex
+bin/console fuzzphony:worker
+bin/console fuzzphony:doctor</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-01.html#h-er2es__fuzzphony">2026-12-01 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>14 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
