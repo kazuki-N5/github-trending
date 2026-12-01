@@ -1,0 +1,23 @@
+{
+  "repo": "indigo621/kerbal-mod-manager",
+  "language": "C#",
+  "readme": false,
+  "oneLiner": "KSP・KSP2向けの無料Windowsモッド管理ツール（README 未確認）",
+  "features": [
+    "ワンクリックでKerbal Space ProgramおよびKSP2用のModをインストールできる",
+    "Modの依存関係（他のModが必要とするModを自動解決）を管理できる",
+    "インストール済みModを一括でアップデートできる",
+    "Windows向けのデスクトップアプリとして動作する"
+  ],
+  "why": "推測: Kerbal Space ProgramはModが豊富なゲームであり、依存関係の管理が複雑になりがちなため、自動化ツールへの需要が高い。KSP2にも対応している点が新旧ユーザー双方に刺さる。",
+  "whoFor": "KerbalSpaceProgram（宇宙船を設計・打ち上げるゲーム）のModを手軽に管理したいWindowsユーザーに役立つ。特にModを多数導入したい中〜上級プレイヤー向け。",
+  "tech": [
+    "C#（.NET）でWindowsデスクトップGUIアプリとして実装されている",
+    "推測: Mod配布サイトのAPIを呼び出してModメタデータや依存関係情報を取得している",
+    "推測: 依存関係解決アルゴリズム（グラフ探索など）を用いてModの競合や不足を検出している"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

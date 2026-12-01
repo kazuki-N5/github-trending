@@ -1,0 +1,36 @@
+{
+  "repo": "lobomfz/VIctory-xmem",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "LinuxのAMD GPU上でVIctoryゲームタイトルを動かすパッチ済みドライバーとセットアップ一式",
+  "features": [
+    "パッチ済みRADVドライバーでゲームのメモリをGPUに直接マッピングしてWindowsタイトルを実行できる",
+    "setup.shスクリプトでMesa・vkd3d-proton・Wineなど必要なコンポーネントを自動ビルドできる",
+    "レイトレーシングをオフにした場合、1080pで約44FPSの動作を確認（Ryzen 9 5950X・RX 9070 XT）",
+    "FSR 4・FSR 3.1フレーム生成などAMD独自のアップスケーリング技術をサポート",
+    "フレームを記録してXboxのSDR参照PNGとピクセル単位で比較できる診断ツールを内蔵"
+  ],
+  "why": "推測: コンソール専用タイトルをLinuxのAMD GPU上でオープンソースドライバーだけで動かすという技術的チャレンジが注目を集めている。Wine・Mesa・vkd3d-protonを組み合わせた独自パッチがDirectX 12タイトルの互換動作を実現しており、LinuxゲーミングコミュニティとGPUドライバー研究者から関心が寄せられている。",
+  "whoFor": "LinuxでAMD GPUを使うゲームエンジニアやグラフィクス互換性研究者向け。VIctoryゲームのダンプを合法的に所有しており、実験的な動作検証を行いたい上級ユーザーに適している（ゲームファイルは付属しない）。",
+  "tech": [
+    "RADV（AMD GPU向けオープンソースVulkanドライバー）をパッチしてゲームタイトルのメモリをGPUに直接マッピング",
+    "vkd3d-proton（Direct3D 12をVulkanに変換するライブラリ）を独自パッチで修正して互換性を向上",
+    "Wine（WindowsバイナリをLinux上で実行する互換レイヤー）のカスタムビルドを使用",
+    "FSR 4（AMD FidelityFX Super Resolution 4：AIを活用した高品質アップスケーリング技術）をサポートしfsr4サブコマンドで追加セットアップ",
+    "RustでビルドされたツールチェーンとGitパッチ管理で各コンポーネントへの変更を追跡・保存"
+  ],
+  "tryIt": {
+    "steps": [
+      "./setup.shを実行してMesa・vkd3d-proton・Wineをビルドする（約6GiBのキャッシュ領域が必要）",
+      "run.confに自分のゲームダンプのパスを設定する",
+      "./run.sh shadersでシェーダーパイプラインを事前コンパイルする（初回は数分かかる）",
+      "./run.sh playでゲームを起動する"
+    ],
+    "commands": [
+      "./setup.sh",
+      "./run.sh shaders",
+      "./run.sh play",
+      "./setup.sh fsr4"
+    ]
+  }
+}

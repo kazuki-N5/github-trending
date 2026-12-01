@@ -1,0 +1,22 @@
+{
+  "repo": "soren92/gta-classic-fixes-windows",
+  "language": "C++",
+  "readme": false,
+  "oneLiner": "GTA III・Vice City・San Andreasの安定性・互換性パッチ（Windows向け無料OSS）（README 未確認）",
+  "features": [
+    "GTA III、Vice City、San Andreasの3タイトルに対応したパッチを提供する",
+    "Windowsでの動作安定性を改善する修正を適用できる",
+    "新旧のWindows環境との互換性問題を解決する",
+    "無料かつオープンソースで利用・改変できる"
+  ],
+  "why": "推測: クラシックなGTAシリーズはPC版に長年放置されたバグや現代のWindows環境との互換性問題が多数存在するため、コミュニティによる修正パッチへの需要が高い。推測: 公式サポートが終了しているタイトルに対して安定して遊べる環境を提供するプロジェクトとして注目されている。",
+  "whoFor": "GTA III・Vice City・San Andreasをモダンなwindows環境でプレイしたいゲーマーや、クラシックGTAのMod開発者に役立つ。",
+  "tech": [
+    "C++を使ってゲームのバイナリにパッチを当てる仕組みを採用している",
+    "Windowsの実行ファイル（.exe）やDLLに対する修正を行うDLL注入などの技術を使用していると推測される"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

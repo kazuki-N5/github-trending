@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-02",
+  "collectedAt": "2026-12-02T07:07:42+09:00",
+  "entries": [
+    {
+      "repo": "QuixiAI/nvdriver",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "readmet3xt-lab/foxhound",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "baidu/Unlimited-SVG",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Agent skills",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "biolend83/tubehaus",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Xanerix/guoapp",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Flutter 多端独立影视应用",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Dpro-at/Girru",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lobomfz/VIctory-xmem",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "elkar116/windows-gamepad-xinput-emulator",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
+      "language": "C#",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Rust517-hash/discord-client-customizer",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Free open-source Discord mod for Windows with custom themes, plugins, addons and desktop app personalization.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Luna44493/dwarf-fortress-tools",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "indigo621/kerbal-mod-manager",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates.",
+      "language": "C#",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "willowlab1083/roblox-enhanced-launcher",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.",
+      "language": "C#",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "rust923/windows-game-benchmark-frametime-analyzer",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Free Windows FPS counter, frametime analyzer, game benchmark and performance monitoring tool with in-game overlays.",
+      "language": "C#",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "onyx-411/discord-rich-presence-windows",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Free Windows desktop app to share browser activity, music, videos and games through Discord Rich Presence.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Glyph209/multiworld-game-randomizer-windows",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "pixel273594/dungeon-keeper-open-source-rts",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "soren92/gta-classic-fixes-windows",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Free open-source GTA III, Vice City and San Andreas patch for Windows with stability fixes and compatibility improvements.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "itsthecsguy/ratchet",
+        "source": "hatena",
+        "desc": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 13,
+        "sourceRank": 1
+      },
+      {
+        "repo": "tsuyoshi-otake/disk-manage",
+        "source": "hatena",
+        "desc": "Windows 用ディスク CLI: パーティションをデータごとスライド (partmove) / 稼働中システムディスクを別 SSD へ複製 (ssdclone)。Rust、TLA+ 検証つき",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 10,
+        "sourceRank": 2
+      },
+      {
+        "repo": "nfzerox/iOSOniPodNano",
+        "source": "hatena",
+        "desc": "Say hello to the world’s lightest iOS device at just 31 grams. When running iPhone OS 1 up to iOS 10, iPod nano 7th generation transforms into an entirely different class of device, letting you take iconic iOS apps and game",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      }
+    ]
+  }
+}

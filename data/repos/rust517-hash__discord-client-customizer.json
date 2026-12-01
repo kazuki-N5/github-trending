@@ -1,0 +1,22 @@
+{
+  "repo": "Rust517-hash/discord-client-customizer",
+  "language": "TypeScript",
+  "readme": false,
+  "oneLiner": "テーマ・プラグイン・アドオンでDiscordクライアントをカスタマイズする無料オープンソースMod（README 未確認）",
+  "features": [
+    "カスタムテーマを適用してDiscordの見た目を変更できる",
+    "プラグインやアドオンを追加してDiscordの機能を拡張できる",
+    "Windowsのデスクトップアプリのパーソナライズが可能",
+    "推測: テーマやプラグインを簡単にインストール・管理できるUIを提供する"
+  ],
+  "why": "推測: Discord公式クライアントではカスタマイズが限られているため、テーマやプラグインで自由に見た目や機能を変えたいユーザー需要がある。無料かつオープンソースである点が他の有料Discordカスタマイズツールの代替として注目されている。",
+  "whoFor": "Discordの見た目や機能を自分好みにカスタマイズしたいWindowsユーザー向け。自作テーマやプラグインを開発したいTypeScript開発者にも適している。",
+  "tech": [
+    "TypeScriptで実装されたWindowsのDiscordクライアント向けModフレームワーク",
+    "推測: Discordデスクトップアプリ（Electronベース）の内部にコードを注入してテーマやプラグインを動作させる仕組み"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

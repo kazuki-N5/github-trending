@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tsuyoshi-otake/disk-manage | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">⌨️</div><div>
+<h1>tsuyoshi-otake/disk-manage</h1>
+<div class="meta">
+<span>初掲載 2026-12-02（はてなブックマーク 2位）</span>
+<a class="gh" href="https://github.com/tsuyoshi-otake/disk-manage" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="tsuyoshi-otake__disk-manage" data-repo="tsuyoshi-otake/disk-manage" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Windows用Rust製ディスクCLI：Cドライブの拡張やシステムディスクの稼働中複製などを安全に実行できる</p>
+<h3>何ができるか</h3><ul><li>partmoveコマンドでGPTパーティションをデータを保持したまま同一ディスク内で移動・リサイズできる</li><li>ssdcloneコマンドで稼働中のWindowsシステムディスクを別のSSDにVSSスナップショット経由で複製できる</li><li>パーティションの作成・削除・フォーマット・コピー・イメージバックアップ・リストアに対応している</li><li>MBR/GPT変換、FAT32/NTFS変換、クラスタサイズ変更などのパーティション操作が可能</li><li>GUIフロントエンド（disk-manage-gui）でCLIをまとめて操作できる</li></ul>
+<h3>なぜ注目されているか</h3><p>WindowsでCドライブを拡張したい場合、後ろのパーティションを移動してから拡張する必要があるが、既存のGUIツールは高額か機能が限定的なことが多い。このプロジェクトはRustで実装されたオープンソースの代替手段として、安全設計と操作の透明性を重視している。TLA+（形式検証ツール）による安全性の数学的証明も含まれており、信頼性へのこだわりが注目されている。</p>
+<h3>どんな人に役立つか</h3><p>WindowsのCドライブ拡張やSSD換装を行いたいユーザーや、安全なディスク操作ツールを求めるシステム管理者に役立つ。ただし実験的なソフトウェアのため、必ずバックアップをとった上で使用することが前提。</p>
+<h3>技術的なポイント</h3><ul><li>Rust 1.85+とMSVCツールチェーンでビルドされており、WindowsのVSS（ボリュームシャドウコピーサービス）を使って稼働中のディスクをスナップショット取得する</li><li>--applyフラグなしでは書き込みが行われず、適用時にはディスクシリアル番号の末尾確認が必要な安全設計になっている</li><li>パーティション移動操作はジャーナリング（操作ログの記録）により、クラッシュ後でも再開可能な耐障害性を持つ</li><li>TLA+（形式仕様記述言語・モデル検査ツール）によるアルゴリズムの安全性検証が含まれている</li></ul>
+<h3>試し方</h3>
+<ol><li>ReleasesページからインストーラーまたはポータブルZIPをダウンロードする</li><li>管理者権限（昇格したターミナル）でCLIを実行する</li><li>まず--applyなしでコマンドを実行して操作内容をプレビューで確認する</li><li>問題なければ--applyとディスクシリアル番号末尾を指定して実行する</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-02.html#h-tsuyoshi-otake__disk-manage">2026-12-02 はてブ</a>
+<span class="src hatena">はてなブックマーク 2位</span><span>10 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

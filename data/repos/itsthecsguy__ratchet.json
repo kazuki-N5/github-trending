@@ -1,0 +1,34 @@
+{
+  "repo": "itsthecsguy/ratchet",
+  "language": "",
+  "readme": true,
+  "oneLiner": "CLAUDE.md等のAIエージェント向けガイドラインをコード型の決定論的ルールに変換する型チェッカー",
+  "features": [
+    "CLAUDE.md・AGENTS.md・SKILL.mdのフロントマターやパスの誤り、矛盾などを静的に検査できる（ratchet lint）",
+    "エージェントが実行しようとするシェルコマンドやファイル操作をリアルタイムでブロックできる",
+    "ルールの強度をenforce（即ブロック）・ask（確認）・warn（警告）・shadow（記録のみ）から選べる",
+    "Claude Code・Cursor・GitHub Copilot CLIなど9種類のコーディングエージェントとGit pre-commit・CIに対応している",
+    "単体の約5MBのRustバイナリで動作し、APIキーや外部サービス不要でオフライン利用できる"
+  ],
+  "why": "AIコーディングエージェントへの指示ファイル（CLAUDE.mdなど）は自然言語で書かれているため、エージェントが解釈を誤ったり無視したりすることがある。Ratchetはその指示を機械的に検証・強制するツールとして、AIエージェントのガバナンスを高める手段として注目されている。LLMを使わず1.8ms以下で判定するため、開発フローへの影響が最小限に抑えられる点も評価されている。",
+  "whoFor": "Claude CodeやCursorなどのAIコーディングエージェントを業務や個人プロジェクトで使っており、エージェントの行動範囲を明確に制限・管理したいエンジニアに役立つ。チームで共有のCLAUDE.mdを管理している場合にも有効。",
+  "tech": [
+    "Rustで実装された単一バイナリで、エージェントのPreToolUse・PostToolUse・Stopなどのライフサイクルフックに割り込む仕組みを持つ",
+    "ルールのマッチングはLLMを介さず字句解析（lexing）で行うため、約1.8msという高速な応答を実現している",
+    "CLAUDE.mdなどのガイドラインファイルのフロントマター（YAMLメタデータ）を型チェックして誤りを検出する"
+  ],
+  "tryIt": {
+    "steps": [
+      "インストールスクリプト、cargo install、またはratchet updateでインストールする",
+      "ratchet lintで既存のガイドラインファイルを型チェックする",
+      "ratchet setupでルールのインストールとフックの同期を行う",
+      "ratchet try \"<コマンド>\"でコマンドや書き込みをドライランで確認できる"
+    ],
+    "commands": [
+      "ratchet lint",
+      "ratchet setup",
+      "ratchet try \"<command>\"",
+      "ratchet update"
+    ]
+  }
+}

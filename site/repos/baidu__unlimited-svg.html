@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>baidu/Unlimited-SVG | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🖼️</div><div>
+<h1>baidu/Unlimited-SVG</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-02（Trendshift 3位）</span>
+<a class="gh" href="https://github.com/baidu/Unlimited-SVG" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="baidu__unlimited-svg" data-repo="baidu/Unlimited-SVG" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">画像をSVGに変換するマルチモーダルAIモデル（Baidu製、約5億パラメータ）</p>
+<h3>何ができるか</h3><ul><li>2048×2048の画像をSVG形式の編集可能なベクター画像に変換できる</li><li>テキスト・細い線・座標など細部を保持しながら1万トークン超のSVGを生成できる</li><li>Mixture-of-Experts（複数の専門サブネットを切り替えるアーキテクチャ）により長いSVGの安定生成を実現</li><li>Hugging Face TransformersとvLLM（高速LLM推論エンジン）の2通りの推論環境をサポート</li><li>温度パラメータを調整することでCAD・図・チャートから写真まで幅広い用途に対応</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 画像をそのまま編集可能なSVGに変換できる点が、デザインツールやベクター素材生成の新しいユースケースとして注目されている。ローカル動作が可能なコンパクトなサイズながら商用フロンティアモデルと比較されるほどの品質を持つと主張されている点も話題を集めている。</p>
+<h3>どんな人に役立つか</h3><p>ビットマップ画像（写真・図・チャート）をSVGに変換したいデザイナーやエンジニアに役立つ。ローカル推論環境（GPU）を持ち、画像ベクター化を自動化したい研究者・開発者にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>DeepSeek-OCR（光学文字認識モデル）をベースに構築されたマルチモーダルアーキテクチャ</li><li>Mixture-of-Experts（MoE）設計でトークンごとに約5億パラメータを活性化し効率的に長いシーケンスを生成</li><li>エンコーダが2048×2048の入力画像を1024ビジョントークンに圧縮して細部を保持</li><li>vLLMとHugging Face Transformers両方で動作し、画像はグレーキャンバスにパディング・透明度を白に変換して前処理</li></ul>
+<h3>試し方</h3>
+<ol><li>Hugging Face TransformersまたはvLLMをインストールする</li><li>入力画像を2048×2048のグレーキャンバスにパディングし、透明度を白に変換する</li><li>モデルをロードして画像を入力し、SVGを生成する（CAD・図には温度0〜0.3、写真には0.5〜0.8を推奨）</li></ol>
+<pre><code>pip install transformers
+pip install vllm</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-02.html#d-baidu__unlimited-svg">2026-12-02</a>
+<span class="src trendshift">Trendshift 3位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

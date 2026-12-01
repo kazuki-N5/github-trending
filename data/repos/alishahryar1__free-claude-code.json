@@ -1,0 +1,36 @@
+{
+  "repo": "Alishahryar1/free-claude-code",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "61プロバイダーに対応するローカルプロキシで無料・低コストにAIコーディングエージェントを使える",
+  "features": [
+    "Claude Code・Codex・Aider・VSCode Chatなど12種類のコーディングエージェントハーネスをサポート",
+    "無料・有料・ローカルモデル含む61のAIプロバイダーに接続できる",
+    "Anthropic・OpenAI・Gemini互換のAPIエンドポイントをローカルアドレスで提供する",
+    "自動リトライ・レート制限・モデルとプロバイダーのフォールバックで安定した動作を実現",
+    "DiscordやTelegramを通じてスマートフォンからコーディングタスクを実行できる",
+    "RTK（トークン圧縮技術）とHeadroomにより最大90%のトークン使用量削減が可能"
+  ],
+  "why": "推測: 高額なAPIコストなしにClaude Codeなどの最新コーディングエージェントを試したい開発者・学生の需要に応えている。無料枠のあるプロバイダーを統合して切り替えられる点と、OllamaなどのローカルLLMにも対応する柔軟性が人気を集めている。",
+  "whoFor": "Claude CodeなどのAIコーディングツールを低コストまたは無料で使いたい学生・個人開発者向け。複数のAIプロバイダーを比較・切り替えたいエンジニアや、スマートフォンからも開発作業を行いたい人にも適している。",
+  "tech": [
+    "ローカルプロキシサーバー（127.0.0.1:8082）がAnthropicおよびOpenAI互換のAPIを公開してエージェントから透過的に利用可能",
+    "OllamaやLM Studioなどローカル実行のLLMにも対応したプロバイダー抽象化レイヤーを実装",
+    "WhisperまたはNVIDIA NIMによる音声ノートの文字起こし機能でスマートフォンからの音声操作をサポート",
+    "RTK（Retrieval-augmented Token Kompression：コンテキストを圧縮してトークン消費を削減する技術）でAPI使用料を節約"
+  ],
+  "tryIt": {
+    "steps": [
+      "インストールスクリプトを実行してfccをセットアップする",
+      "fcc-serverコマンドまたはデスクトップアプリでローカルサーバーを起動する",
+      "Admin UIでNVIDIA NIMなど使いたいプロバイダーのAPIキーを追加する",
+      "fcc-claudeコマンドでClaude Codeエージェントを起動する"
+    ],
+    "commands": [
+      "fcc-server",
+      "fcc-claude",
+      "fcc-update",
+      "fcc-doctor"
+    ]
+  }
+}

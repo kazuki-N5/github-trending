@@ -1,0 +1,23 @@
+{
+  "repo": "willowlab1083/roblox-enhanced-launcher",
+  "language": "C#",
+  "readme": false,
+  "oneLiner": "Roblox向け無料オープンソースの高機能Windowsランチャー（README 未確認）",
+  "features": [
+    "Robloxをカスタム設定（グラフィック品質や各種オプション）で起動できる",
+    "ゲームModを適用した状態でRobloxを起動できる",
+    "Discordのリッチプレゼンス（今何をプレイしているかをDiscordのプロフィールに表示する機能）と連携できる",
+    "Windowsデスクトップ上で動作する無料のオープンソースソフトウェアである"
+  ],
+  "why": "推測: 公式RobloxランチャーにはカスタマイズやMod機能がないため、追加機能を求めるユーザーに注目されている。Discord連携などゲーマーに便利な機能を無料で提供している点も関心を集めている。",
+  "whoFor": "Robloxをより自分好みにカスタマイズしたいWindowsユーザーや、DiscordでRobloxプレイ状況を友達に共有したいユーザーに向いている。",
+  "tech": [
+    "C#（.NET）でWindowsデスクトップGUIアプリとして実装されている",
+    "推測: Discord Game SDK（ゲームとDiscordを連携するSDK）を使ってリッチプレゼンス機能を実現している",
+    "推測: Robloxのプロセス起動・制御APIやファイルシステム操作でMod適用を行っている"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

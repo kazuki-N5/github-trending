@@ -1,0 +1,31 @@
+{
+  "repo": "nfzerox/iOSOniPodNano",
+  "language": "",
+  "readme": true,
+  "oneLiner": "31gの第7世代iPod nanoでiPhone OS 1〜iOS 10を動かすカーネル移植プロジェクト",
+  "features": [
+    "iPod nano 7世代（31g）でiPhone OS 1からiOS 10までを起動できる",
+    "マルチタッチ・OpenGL ES 1.1・オーディオ・マイク・加速度センサー・USBなどのハードウェアが動作する",
+    "NanoAppsアプリからiOSバージョンを選んでワンタップでブートできる",
+    "LZ4インメモリ圧縮により64MBのRAMを擬似的に約80MB相当に拡張する",
+    "342MHzの標準クロックに加え532MHz・684MHzへのオーバークロックをブート設定から選べる"
+  ],
+  "why": "iPod nanoという超軽量デバイスでiOSを動かすという技術的な挑戦として注目されている。xnu（AppleのXNUカーネル）をiPod nanoのSoCに移植し、カスタムNANDドライバやPowerVR MBX Liteのグラフィックスパスを実装するという高度なOS移植技術が詰め込まれている。推測: ヴィンテージデバイスへのiOS移植という話題性から、ホビイストや組み込み・OS開発に興味あるエンジニアの間で注目されている。",
+  "whoFor": "ヴィンテージAppleデバイスや低レイヤーOS移植技術に興味のある開発者・ホビイストに向いている。iOS 2〜3は比較的快適に動作するが、iOS 7以上は動作が非常に遅いため実用目的ではなく技術的な探求として楽しむ用途に適している。",
+  "tech": [
+    "xnu-hd2（ARMアーキテクチャ向けにフォークされたApple XNUカーネル）をiPod nano 7世代のSoCに移植している",
+    "カスタムNANDドライバとPowerVR MBX Lite（組み込み向けGPU）のグラフィックスパスを独自実装している",
+    "iOS 4.3〜10向けにGLES 2.0（OpenGL ES 2.0）変換シムを実装し、GLES 1.1しかないハードウェアで動作させている",
+    "古いiOSでモダンなHTTPS通信を可能にするTLS（通信暗号化）シムを搭載している",
+    "NanoOS由来のハードウェアドキュメントを活用してタッチ・PMU（電源管理）・Bluetooth・USBを各iOSサブシステムに接続している"
+  ],
+  "tryIt": {
+    "steps": [
+      "iPod nanoに最新のNanoAppsをインストールする",
+      "xnu_ios.binとiOSリリースイメージ（iPhone OS 2か3を推奨）をダウンロードする",
+      "xnu_ios.binと解凍したiOS *.imgファイルをiPodのディスクのIOSフォルダに配置して安全に取り出す",
+      "iPod nanoのiOSアプリを開き、バージョンを選んでBootをタップする"
+    ],
+    "commands": []
+  }
+}

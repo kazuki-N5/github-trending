@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lobomfz/VIctory-xmem | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎮</div><div>
+<h1>lobomfz/VIctory-xmem</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-02（Trendshift 10位）</span>
+<a class="gh" href="https://github.com/lobomfz/VIctory-xmem" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="lobomfz__victory-xmem" data-repo="lobomfz/VIctory-xmem" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">LinuxのAMD GPU上でVIctoryゲームタイトルを動かすパッチ済みドライバーとセットアップ一式</p>
+<h3>何ができるか</h3><ul><li>パッチ済みRADVドライバーでゲームのメモリをGPUに直接マッピングしてWindowsタイトルを実行できる</li><li>setup.shスクリプトでMesa・vkd3d-proton・Wineなど必要なコンポーネントを自動ビルドできる</li><li>レイトレーシングをオフにした場合、1080pで約44FPSの動作を確認（Ryzen 9 5950X・RX 9070 XT）</li><li>FSR 4・FSR 3.1フレーム生成などAMD独自のアップスケーリング技術をサポート</li><li>フレームを記録してXboxのSDR参照PNGとピクセル単位で比較できる診断ツールを内蔵</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> コンソール専用タイトルをLinuxのAMD GPU上でオープンソースドライバーだけで動かすという技術的チャレンジが注目を集めている。Wine・Mesa・vkd3d-protonを組み合わせた独自パッチがDirectX 12タイトルの互換動作を実現しており、LinuxゲーミングコミュニティとGPUドライバー研究者から関心が寄せられている。</p>
+<h3>どんな人に役立つか</h3><p>LinuxでAMD GPUを使うゲームエンジニアやグラフィクス互換性研究者向け。VIctoryゲームのダンプを合法的に所有しており、実験的な動作検証を行いたい上級ユーザーに適している（ゲームファイルは付属しない）。</p>
+<h3>技術的なポイント</h3><ul><li>RADV（AMD GPU向けオープンソースVulkanドライバー）をパッチしてゲームタイトルのメモリをGPUに直接マッピング</li><li>vkd3d-proton（Direct3D 12をVulkanに変換するライブラリ）を独自パッチで修正して互換性を向上</li><li>Wine（WindowsバイナリをLinux上で実行する互換レイヤー）のカスタムビルドを使用</li><li>FSR 4（AMD FidelityFX Super Resolution 4：AIを活用した高品質アップスケーリング技術）をサポートしfsr4サブコマンドで追加セットアップ</li><li>RustでビルドされたツールチェーンとGitパッチ管理で各コンポーネントへの変更を追跡・保存</li></ul>
+<h3>試し方</h3>
+<ol><li>./setup.shを実行してMesa・vkd3d-proton・Wineをビルドする（約6GiBのキャッシュ領域が必要）</li><li>run.confに自分のゲームダンプのパスを設定する</li><li>./run.sh shadersでシェーダーパイプラインを事前コンパイルする（初回は数分かかる）</li><li>./run.sh playでゲームを起動する</li></ol>
+<pre><code>./setup.sh
+./run.sh shaders
+./run.sh play
+./setup.sh fsr4</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-02.html#d-lobomfz__victory-xmem">2026-12-02</a>
+<span class="src trendshift">Trendshift 10位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
