@@ -1,0 +1,38 @@
+{
+  "repo": "thesysdev/openui",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "LLMが生成するUIを標準化するGenerative UIフレームワーク",
+  "features": [
+    "OpenUI LangというストリーミングファーストのUI記述言語でLLMの出力をUI化できる。",
+    "React・Vue・Svelte・Angularなど主要フレームワーク向けのランタイムが用意されている。",
+    "許可するコンポーネントからシステムプロンプトを自動生成し、LLMに渡せる。",
+    "トークン到着と同時にUIをリアルタイム更新するストリーミングレンダラーを内蔵している。",
+    "LangChain・LangGraphとの統合パッケージがあり、AIエージェントのUI出力に使える。",
+    "CLIでチャットアプリのひな形を素早くスキャフォールドできる。"
+  ],
+  "why": "推測: JSONより最大67%少ないトークンでUIを記述できる効率性が、LLMコスト削減の観点から注目を集めていると考えられる。推測: AIエージェントやコパイロットがUIを動的に生成する需要が高まる中、フレームワーク非依存の標準仕様として普及への期待があると思われる。",
+  "whoFor": "AIチャットボットやコパイロット機能にUI生成を組み込みたいフロントエンドエンジニアや、LLMを活用したアプリケーションを開発するフルスタック開発者に向いている。LangChainなどを使ったエージェント開発者にも有用である。",
+  "tech": [
+    "OpenUI Langはストリーミングに特化したコンパクトなUI記述言語で、JSONと比べてトークン数を最大67%削減できる。",
+    "コアパーサとプロンプト生成層（@openuidev/lang-core）はフレームワーク非依存で、エッジ環境でも動作する。",
+    "React向けにはヘッドレスなチャット状態管理やプリビルトUIコンポーネントライブラリが含まれる。",
+    "A2UIプロトコル（@openuidev/a2ui）はエージェント間でUIを受け渡す標準化されたインターフェースを提供する。",
+    "observabilityパッケージによりUI生成の監視・計測が可能で、本番運用を支援する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "CLIでチャットアプリをスキャフォールドする。",
+      "または既存プロジェクトにReact向けパッケージをインストールする。",
+      "コンポーネントライブラリを定義してシステムプロンプトを生成し、LLMに渡す。",
+      "LLMのレスポンスをストリーミングレンダラーでUIとして描画する。"
+    ],
+    "commands": [
+      "npx @openuidev/cli@latest create --name genui-chat-app",
+      "npm install @openuidev/react-lang @openuidev/react-ui",
+      "npm install @openuidev/lang-core",
+      "npm install @openuidev/langchain @langchain/langgraph",
+      "npx skills add thesysdev/skills --skill openui"
+    ]
+  }
+}

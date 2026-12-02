@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thesysdev/openui | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>thesysdev/openui</h1>
+<div class="meta"><span>TypeScript</span>
+<span>初掲載 2026-12-03（Trendshift 15位）</span>
+<a class="gh" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="thesysdev__openui" data-repo="thesysdev/openui" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">LLMが生成するUIを標準化するGenerative UIフレームワーク</p>
+<h3>何ができるか</h3><ul><li>OpenUI LangというストリーミングファーストのUI記述言語でLLMの出力をUI化できる。</li><li>React・Vue・Svelte・Angularなど主要フレームワーク向けのランタイムが用意されている。</li><li>許可するコンポーネントからシステムプロンプトを自動生成し、LLMに渡せる。</li><li>トークン到着と同時にUIをリアルタイム更新するストリーミングレンダラーを内蔵している。</li><li>LangChain・LangGraphとの統合パッケージがあり、AIエージェントのUI出力に使える。</li><li>CLIでチャットアプリのひな形を素早くスキャフォールドできる。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> JSONより最大67%少ないトークンでUIを記述できる効率性が、LLMコスト削減の観点から注目を集めていると考えられる。<span class="guess">推測</span> AIエージェントやコパイロットがUIを動的に生成する需要が高まる中、フレームワーク非依存の標準仕様として普及への期待があると思われる。</p>
+<h3>どんな人に役立つか</h3><p>AIチャットボットやコパイロット機能にUI生成を組み込みたいフロントエンドエンジニアや、LLMを活用したアプリケーションを開発するフルスタック開発者に向いている。LangChainなどを使ったエージェント開発者にも有用である。</p>
+<h3>技術的なポイント</h3><ul><li>OpenUI Langはストリーミングに特化したコンパクトなUI記述言語で、JSONと比べてトークン数を最大67%削減できる。</li><li>コアパーサとプロンプト生成層（@openuidev/lang-core）はフレームワーク非依存で、エッジ環境でも動作する。</li><li>React向けにはヘッドレスなチャット状態管理やプリビルトUIコンポーネントライブラリが含まれる。</li><li>A2UIプロトコル（@openuidev/a2ui）はエージェント間でUIを受け渡す標準化されたインターフェースを提供する。</li><li>observabilityパッケージによりUI生成の監視・計測が可能で、本番運用を支援する。</li></ul>
+<h3>試し方</h3>
+<ol><li>CLIでチャットアプリをスキャフォールドする。</li><li>または既存プロジェクトにReact向けパッケージをインストールする。</li><li>コンポーネントライブラリを定義してシステムプロンプトを生成し、LLMに渡す。</li><li>LLMのレスポンスをストリーミングレンダラーでUIとして描画する。</li></ol>
+<pre><code>npx @openuidev/cli@latest create --name genui-chat-app
+npm install @openuidev/react-lang @openuidev/react-ui
+npm install @openuidev/lang-core
+npm install @openuidev/langchain @langchain/langgraph
+npx skills add thesysdev/skills --skill openui</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-03.html#d-thesysdev__openui">2026-12-03</a>
+<span class="src trendshift">Trendshift 15位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

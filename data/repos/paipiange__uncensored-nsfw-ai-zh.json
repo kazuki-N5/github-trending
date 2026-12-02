@@ -1,0 +1,33 @@
+{
+  "repo": "paipiange/uncensored-nsfw-ai-zh",
+  "language": "HTML",
+  "readme": true,
+  "oneLiner": "無審査AIツール54種をまとめた多言語ナビゲーションサイト（18+）",
+  "features": [
+    "54種の無審査AI画像・動画・言語モデルツールを一覧で確認できる。",
+    "日本語・英語など8言語に対応したインターフェースと二言語検索機能を提供する。",
+    "ローカル実行可能なオープンソースモデル8種（Lustify SDXL、Juggernaut XLなど）のVRAM要件とセットアップ手順を解説する。",
+    "GitHubPagesまたはCloudflare Pagesへビルド不要でゼロ設定デプロイが可能。",
+    "メディアファイル60個（約2.29MB）をオフラインでミラーリングしているため、外部依存が少ない。"
+  ],
+  "why": "推測: 無審査のAI画像・動画生成ツールを日本語を含む多言語でまとめたナビゲーションサイトとして、同種の情報をまとめたリソースが少ないことから注目を集めていると考えられる。推測: ビルド不要の静的サイトとして誰でも簡単にフォーク・自己ホストできる点も普及を後押ししていると思われる。",
+  "whoFor": "AIを使った画像・動画生成ツールを試したい成人ユーザー向け。ローカル環境でモデルを動かしたいエンジニアや、ツール比較をしたいクリエイターにも適している。",
+  "tech": [
+    "静的HTMLサイトとして構成されており、ビルドツール不要でGitHub PagesやCloudflare Pagesに直接デプロイできる。",
+    "i18n.jsとlocales/配下のJSONファイルで多言語対応を実現しており、言語ファイルを追加することで容易に対応言語を拡張できる。",
+    "Stable Diffusion系モデル（SDXL形式など）のVRAM要件（6〜24GB）を表形式で整理し、ハードウェア選定の参考にできる。",
+    "file://プロトコルでは動作せず、python -m http.server などのHTTPサーバー経由で起動する必要がある。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンする。",
+      "クローンしたディレクトリに移動し、HTTPサーバーを起動する。",
+      "ブラウザで http://localhost:18080 を開いてナビゲーションサイトにアクセスする。"
+    ],
+    "commands": [
+      "git clone https://github.com/paipiange/uncensored-nsfw-ai-zh.git",
+      "cd uncensored-nsfw-ai-zh",
+      "python -m http.server 18080"
+    ]
+  }
+}

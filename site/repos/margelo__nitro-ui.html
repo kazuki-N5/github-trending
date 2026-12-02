@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>margelo/nitro-ui | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📱</div><div>
+<h1>margelo/nitro-ui</h1>
+<div class="meta"><span>TypeScript</span>
+<span>初掲載 2026-12-03（Trendshift 5位）</span>
+<a class="gh" href="https://github.com/margelo/nitro-ui" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="margelo__nitro-ui" data-repo="margelo/nitro-ui" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">ReactとTypeScriptでiOS・AndroidのネイティブUIを構築するフレームワーク</p>
+<h3>何ができるか</h3><ul><li>UIKit（iOS標準UIフレームワーク）やAndroidのビューをメインスレッドで同期的にレンダリングできる。</li><li>TypeScriptで記述したスペックからNitroがSwift・Kotlinの型付きバインディングを自動生成し、ネイティブコードを呼び出せる。</li><li>レイアウトエンジンとしてLynx Starlightをデフォルトで使用し、Yogaにも切り替えられる。</li><li>コアパッケージをStatic Hermes Units/FFI（高速なJavaScript実行形式）に事前コンパイルしてパフォーマンスを向上させる。</li><li>コーディングエージェント向けのReact Native/Expoからの移行スキルが同梱されており、既存アプリの移行を支援する。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> React NativeはJavaScriptブリッジを介してネイティブコンポーネントを操作するため、パフォーマンスに限界があった。NitroUIはメインスレッドでの同期レンダリングとStatic Hermesによる事前コンパイルを組み合わせることで、その課題を根本から解決しようとしている。<span class="guess">推測</span> ReactとTypeScriptというWeb開発者に馴染みの深い技術スタックを維持しつつネイティブに近いパフォーマンスを実現できる点が、注目を集めている理由と考えられる。</p>
+<h3>どんな人に役立つか</h3><p>ReactやTypeScriptを使ってiOS・Androidアプリを開発したいWebフロントエンドエンジニアに適している。React Nativeを使用中で、より高いパフォーマンスやネイティブUIの忠実な再現を求めている開発者にも有用だ。</p>
+<h3>技術的なポイント</h3><ul><li>NitroはTypeScriptのスペックファイルからSwift/KotlinのFFI（外部関数インターフェース）バインディングを自動生成するコード生成ツールである。</li><li>Lynx Starlightはレイアウト計算エンジンで、CSSライクなスタイル指定でネイティブビューの配置を行う。</li><li>Static Hermes Unitsはメタ社が開発するHermesエンジンの機能で、JavaScriptを事前コンパイルしてアプリ起動・実行を高速化する。</li><li>UIKitはAppleのiOS/macOS向けUIフレームワークで、NitroUIはこれを直接操作することでWeb的なラッパーを介さないレンダリングを実現する。</li></ul>
+<h3>試し方</h3>
+<ol><li>Apple Silicon Mac（iOS向け、Xcode 27が必要）またはMac/x86-64 Linux/Windows（Android向け）を用意する。</li><li>下記コマンドで新しいプロジェクトを作成し、起動する。</li><li>ターミナルで `i` を押すとiOSシミュレーター、`a` を押すとAndroidエミュレーターで実行できる。</li></ol>
+<pre><code>bunx create-nitro-ui@latest MyApp
+cd MyApp
+bun run start</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-03.html#d-margelo__nitro-ui">2026-12-03</a>
+<span class="src trendshift">Trendshift 5位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "repo": "dickwu/apple-design-skill",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "Apple HIG準拠UIレビューをAIエージェントに追加するスキル",
+  "features": [
+    "Appleの公式ヒューマンインターフェイスガイドライン（HIG）123ページを参照してUIをレビューする",
+    "Flutter・React Native・Tauri・Electron・SwiftUI・UIKit・AppKitなど複数フレームワークに対応したフィードバックを提供する",
+    "アクセシビリティ（文字サイズ・コントラスト・操作サイズ・スクリーンリーダー等）を最優先の問題として検出する",
+    "iPhone DuoのデュアルディスプレイやLiquid Glassといった最新プラットフォーム機能への対応状況を確認する",
+    "ソースコードを静的解析し、Apple Pay・Liquid Glassの誤用や固定幅レイアウトのパターンを「ファイル名:行番号」付きで指摘する",
+    "Claude Code・Cursor・Codex・Antigravityなど主要AIエージェントにnpxコマンド1行でインストールできる"
+  ],
+  "why": "推測: Apple Vision ProやiPhone DuoなどAppleが新デバイスを相次いで投入する中、HIG準拠の確認作業を自動化したいニーズが高まっている。推測: AIコーディングエージェントが普及し、コード補完だけでなくデザイン品質の維持にもAIを活用したいという関心が広がっているため注目されていると考えられる。推測: Flutter・React NativeなどクロスプラットフォームフレームワークでiOSアプリを作る開発者がAppleらしいUIを実現する手間を省けるツールとして話題になっている可能性がある。",
+  "whoFor": "FlutterやReact NativeでiOS・macOSアプリを開発するクロスプラットフォームエンジニアに最適です。Claude CodeやCursorなどAIエージェントを日常的に使っており、コードレビューと同様にデザインレビューも自動化したい開発者やデザイナーに向いています。",
+  "tech": [
+    "SKILL.mdをエントリーポイントとし、AIエージェントがデザインレビュー依頼を検知すると自動的に読み込まれるスキルアーキテクチャを採用している",
+    "references/hig/配下にApple公式サイトから取得した123ページ分のHIGテキストをMarkdown形式でローカル保存し、オフラインで参照できる",
+    "node scripts/pull-hig.mjsでHIG参照ファイルを最新状態に更新でき、Node 18以上・追加依存なしで動作する",
+    "npx skills add コマンド（Skills CLI）で複数エージェント対応のインストールを一元管理できる仕組みを持つ",
+    "1987〜2014年のAppleアーカイブガイドラインも参照情報として収録し、古いアドバイスと現行仕様を区別して提示できる"
+  ],
+  "tryIt": {
+    "steps": [
+      "Node.js 18以上がインストールされていることを確認する",
+      "以下のコマンドでお使いのAIエージェントにスキルを追加する",
+      "エージェント上でUIのデザインレビューを依頼するとスキルが自動起動する"
+    ],
+    "commands": [
+      "npx skills add dickwu/apple-design-skill",
+      "npx skills add dickwu/apple-design-skill -a cursor",
+      "npx skills add dickwu/apple-design-skill -g",
+      "npx skills update apple-design",
+      "node scripts/pull-hig.mjs"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dickwu/apple-design-skill | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🛠️</div><div>
+<h1>dickwu/apple-design-skill</h1>
+<div class="meta"><span>JavaScript</span>
+<span>初掲載 2026-12-03（Trendshift 9位）</span>
+<a class="gh" href="https://github.com/dickwu/apple-design-skill" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="dickwu__apple-design-skill" data-repo="dickwu/apple-design-skill" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Apple HIG準拠UIレビューをAIエージェントに追加するスキル</p>
+<h3>何ができるか</h3><ul><li>Appleの公式ヒューマンインターフェイスガイドライン（HIG）123ページを参照してUIをレビューする</li><li>Flutter・React Native・Tauri・Electron・SwiftUI・UIKit・AppKitなど複数フレームワークに対応したフィードバックを提供する</li><li>アクセシビリティ（文字サイズ・コントラスト・操作サイズ・スクリーンリーダー等）を最優先の問題として検出する</li><li>iPhone DuoのデュアルディスプレイやLiquid Glassといった最新プラットフォーム機能への対応状況を確認する</li><li>ソースコードを静的解析し、Apple Pay・Liquid Glassの誤用や固定幅レイアウトのパターンを「ファイル名:行番号」付きで指摘する</li><li>Claude Code・Cursor・Codex・Antigravityなど主要AIエージェントにnpxコマンド1行でインストールできる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Apple Vision ProやiPhone DuoなどAppleが新デバイスを相次いで投入する中、HIG準拠の確認作業を自動化したいニーズが高まっている。<span class="guess">推測</span> AIコーディングエージェントが普及し、コード補完だけでなくデザイン品質の維持にもAIを活用したいという関心が広がっているため注目されていると考えられる。<span class="guess">推測</span> Flutter・React NativeなどクロスプラットフォームフレームワークでiOSアプリを作る開発者がAppleらしいUIを実現する手間を省けるツールとして話題になっている可能性がある。</p>
+<h3>どんな人に役立つか</h3><p>FlutterやReact NativeでiOS・macOSアプリを開発するクロスプラットフォームエンジニアに最適です。Claude CodeやCursorなどAIエージェントを日常的に使っており、コードレビューと同様にデザインレビューも自動化したい開発者やデザイナーに向いています。</p>
+<h3>技術的なポイント</h3><ul><li>SKILL.mdをエントリーポイントとし、AIエージェントがデザインレビュー依頼を検知すると自動的に読み込まれるスキルアーキテクチャを採用している</li><li>references/hig/配下にApple公式サイトから取得した123ページ分のHIGテキストをMarkdown形式でローカル保存し、オフラインで参照できる</li><li>node scripts/pull-hig.mjsでHIG参照ファイルを最新状態に更新でき、Node 18以上・追加依存なしで動作する</li><li>npx skills add コマンド（Skills CLI）で複数エージェント対応のインストールを一元管理できる仕組みを持つ</li><li>1987〜2014年のAppleアーカイブガイドラインも参照情報として収録し、古いアドバイスと現行仕様を区別して提示できる</li></ul>
+<h3>試し方</h3>
+<ol><li>Node.js 18以上がインストールされていることを確認する</li><li>以下のコマンドでお使いのAIエージェントにスキルを追加する</li><li>エージェント上でUIのデザインレビューを依頼するとスキルが自動起動する</li></ol>
+<pre><code>npx skills add dickwu/apple-design-skill
+npx skills add dickwu/apple-design-skill -a cursor
+npx skills add dickwu/apple-design-skill -g
+npx skills update apple-design
+node scripts/pull-hig.mjs</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-03.html#d-dickwu__apple-design-skill">2026-12-03</a>
+<span class="src trendshift">Trendshift 9位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

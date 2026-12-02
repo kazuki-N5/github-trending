@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-03",
+  "collectedAt": "2026-12-03T07:08:32+09:00",
+  "entries": [
+    {
+      "repo": "laravel/rust",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "QuixiAI/nvdriver",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "baidu/Unlimited-SVG",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "margelo/nitro-ui",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Build native iOS and Android apps with React and TypeScript.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "WhiteTowerAI/ohmygame",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lobomfz/VIctory-xmem",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "dickwu/apple-design-skill",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "deepseek-ai/DeepInfer",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "paipiange/uncensored-nsfw-ai-zh",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ProjectLeonida/mandy",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thesysdev/openui",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "how to get Filmora 16 AI Video Editor",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VUILabsAI/Luna-Translator",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": []
+  }
+}

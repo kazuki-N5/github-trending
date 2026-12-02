@@ -1,0 +1,33 @@
+{
+  "repo": "margelo/nitro-ui",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "ReactとTypeScriptでiOS・AndroidのネイティブUIを構築するフレームワーク",
+  "features": [
+    "UIKit（iOS標準UIフレームワーク）やAndroidのビューをメインスレッドで同期的にレンダリングできる。",
+    "TypeScriptで記述したスペックからNitroがSwift・Kotlinの型付きバインディングを自動生成し、ネイティブコードを呼び出せる。",
+    "レイアウトエンジンとしてLynx Starlightをデフォルトで使用し、Yogaにも切り替えられる。",
+    "コアパッケージをStatic Hermes Units/FFI（高速なJavaScript実行形式）に事前コンパイルしてパフォーマンスを向上させる。",
+    "コーディングエージェント向けのReact Native/Expoからの移行スキルが同梱されており、既存アプリの移行を支援する。"
+  ],
+  "why": "推測: React NativeはJavaScriptブリッジを介してネイティブコンポーネントを操作するため、パフォーマンスに限界があった。NitroUIはメインスレッドでの同期レンダリングとStatic Hermesによる事前コンパイルを組み合わせることで、その課題を根本から解決しようとしている。推測: ReactとTypeScriptというWeb開発者に馴染みの深い技術スタックを維持しつつネイティブに近いパフォーマンスを実現できる点が、注目を集めている理由と考えられる。",
+  "whoFor": "ReactやTypeScriptを使ってiOS・Androidアプリを開発したいWebフロントエンドエンジニアに適している。React Nativeを使用中で、より高いパフォーマンスやネイティブUIの忠実な再現を求めている開発者にも有用だ。",
+  "tech": [
+    "NitroはTypeScriptのスペックファイルからSwift/KotlinのFFI（外部関数インターフェース）バインディングを自動生成するコード生成ツールである。",
+    "Lynx Starlightはレイアウト計算エンジンで、CSSライクなスタイル指定でネイティブビューの配置を行う。",
+    "Static Hermes Unitsはメタ社が開発するHermesエンジンの機能で、JavaScriptを事前コンパイルしてアプリ起動・実行を高速化する。",
+    "UIKitはAppleのiOS/macOS向けUIフレームワークで、NitroUIはこれを直接操作することでWeb的なラッパーを介さないレンダリングを実現する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Apple Silicon Mac（iOS向け、Xcode 27が必要）またはMac/x86-64 Linux/Windows（Android向け）を用意する。",
+      "下記コマンドで新しいプロジェクトを作成し、起動する。",
+      "ターミナルで `i` を押すとiOSシミュレーター、`a` を押すとAndroidエミュレーターで実行できる。"
+    ],
+    "commands": [
+      "bunx create-nitro-ui@latest MyApp",
+      "cd MyApp",
+      "bun run start"
+    ]
+  }
+}
