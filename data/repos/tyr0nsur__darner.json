@@ -1,0 +1,34 @@
+{
+  "repo": "tyr0nsur/Darner",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "Windows PC上でXbox Series X|Sゲームをネイティブ動作させる早期開発段階のエミュレーター",
+  "features": [
+    "ゲームコードをネイティブ実行しながらXbox Series X|Sのシステムとグラフィックスをエミュレートする",
+    "DLSS（RTX 40/50）やAMD FSR 3（RTX 20/30）によるフレーム生成で高フレームレートを実現する",
+    "F1キーで開くメニューから解像度・レイトレーシング・メモリ設定などをゲーム中に変更できる",
+    "Xbox・PlayStation・汎用HIDコントローラーをサポートし、Steam Input経由でも起動できる",
+    "DARNER_プレフィックスの環境変数によるアドバンスド設定チューニングが可能",
+    "Rustで実装されており、ソースからのビルドはfast/releaseの2プロファイルで行える"
+  ],
+  "why": "Xbox Series X|S専用ゲームをPCで動かすエミュレーターはほとんど存在しておらず、Rustによる実装とDLSSフレーム生成の組み合わせが技術的な注目を集めている。ただし現時点では動作確認済みゲームは1本にとどまる早期開発段階である。",
+  "whoFor": "自分でコンソールからダンプしたXbox Series X|Sゲームの動作検証を試みたい上級ユーザーや、エミュレーター開発・Rustシステムプログラミングに興味がある開発者向け。動作にはWindows 10/11、32GB以上のRAM、SSD、NVIDIA RTXカードが必要。",
+  "tech": [
+    "Rustで書かれており、ゲームコードをx86-64ネイティブとして実行するアーキテクチャを採用している",
+    "NVIDIAのDLSSとAMDのFSR 3を統合し、GPUの世代ごとに最適なフレーム生成技術を切り替える",
+    "レイトレーシング・可変レートシェーディングなどDirect3D 12 Ultimateの高度な機能をエミュレートする",
+    "Visual Studio Build Toolsと組み合わせてWindowsでビルドし、releasepbuilderスクリプトで成果物を生成する"
+  ],
+  "tryIt": {
+    "steps": [
+      "Windows 10/11・NVIDIA RTXカード・32GB RAM・SSDの要件を確認する",
+      "自分のコンソールからダンプしたゲームの game_scarlett_master.exe を用意する",
+      "Releasesページから darner.exe をダウンロードし、game_scarlett_master.exe と同じフォルダに置く",
+      "darner.exe を起動し、F1キーでメニューを開いて設定を調整する"
+    ],
+    "commands": [
+      "git clone https://git.gtahub.st/tyr0nsur/Darner",
+      "cargo build --release"
+    ]
+  }
+}

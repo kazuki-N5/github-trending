@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-04T07:08:40+09:00",
+  "entries": [
+    {
+      "repo": "wrong-nebula/forma",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "dmtrKovalenko/fframes",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "KevRojo/Dulus",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "Agent skills",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "laravel/go",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Laravel Go is a full-stack web framework for ambitious applications.",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "isaac-btw/AmericasLauncher",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "language": "C#",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "dickwu/apple-design-skill",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "margbug01/MyDouyin",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "tyr0nsur/Darner",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Continuum-AI-Corp/OrcaRouter-Lite",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Self-hosted LLM router with a managed safety net. OpenAI-compatible. BYOK. Single-workspace. Streaming. For more advanced routing choose hosted OrcaRouter",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "obra/superpowers",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Futureppo/fuck_baidunetdisk",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "decover-tech/kosha",
+        "source": "hatena",
+        "desc": "Apache-2.0 Rust search engine. S3 is the source of truth, NVMe is a cache, compute is disposable. BM25, kNN, and hybrid search with an Elasticsearch-shaped API.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 4,
+        "sourceRank": 1
+      },
+      {
+        "repo": "nutriandrea/adobe-indesign-mcp",
+        "source": "hatena",
+        "desc": "MCP server for Adobe InDesign — 194 tools across 33 handlers, with UXP plugin, macOS JXA and Windows COM bridges",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 2
+      },
+      {
+        "repo": "minorun365/minorun-blog-skill",
+        "source": "hatena",
+        "desc": "技術ブログを書くClaude Codeスキル",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>microsoft/FreeHand | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🤖</div><div>
+<h1>microsoft/FreeHand</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-04（Trendshift 5位）</span>
+<a class="gh" href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="microsoft__freehand" data-repo="microsoft/FreeHand" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AIモデル自身が戦略・ツール選択・コンテキスト管理を自律的に行うエージェントハーネス</p>
+<h3>何ができるか</h3><ul><li>AIモデルに短いランタイム説明文（約200ワード）とbashツール1つだけを与え、あとはモデルが自律的に判断する</li><li>戦略・ツール使用・コマンドタイムアウト・メモリ管理をハーネス側でハードコードせずモデルに委ねる</li><li>CLIターミナル、ブラウザインタフェース（freehand web）、ベータ版デスクトップアプリの3つで利用できる</li><li>ChatGPT・Anthropic・GitHub Copilot・OpenAI互換APIなど複数の認証方式をサポートする</li><li>自動コンパクション機能（オプション）でコンテキストウィンドウの管理を補助できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 従来のエージェントハーネスは戦略やツール使用をコードで固定していたが、FreeHandはその判断をモデル自身に任せることで、高性能なフロンティアモデルではシンプルな設計がかえって高いベンチマーク成績と低コストを実現した。Microsoftが公開したことでエージェント設計の「シンプルさ」への再評価が進んでいる。</p>
+<h3>どんな人に役立つか</h3><p>エージェントハーネスの設計を研究したい研究者や開発者、フロンティアモデルを最大限に活かしたエージェント開発者、コンテナやVM環境でサンドボックスなしの高度な自律エージェントを試したい人に向いている。</p>
+<h3>技術的なポイント</h3><ul><li>モデルへの指示を約200ワードのシステムプロンプトに圧縮し、コンテキスト使用効率を高めている</li><li>ツールはbashコマンド1つのみに限定しモデル側の判断幅を最大化する設計になっている</li><li>MITライセンスでテレメトリなし、arXiv論文（2612.02442）が設計根拠として公開されている</li><li>サンドボックスなし・承認プロンプトなしで動作するため、コンテナやVMでの実行を推奨している</li></ul>
+<h3>試し方</h3>
+<ol><li>macOSまたはLinux（WindowsはWSL2）環境でシェルスクリプトまたはpipでインストールする</li><li>ChatGPTのプランかAPIキーでサインインする</li><li>freehand webでブラウザUIを起動するか、ターミナルで直接使用する</li></ol>
+<pre><code>pip install freehand-ai
+freehand web</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-04.html#d-microsoft__freehand">2026-12-04</a>
+<span class="src trendshift">Trendshift 5位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

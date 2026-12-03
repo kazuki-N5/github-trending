@@ -1,0 +1,35 @@
+{
+  "repo": "nutriandrea/adobe-indesign-mcp",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "AI エージェントから Adobe InDesign を操作できる MCP サーバー（194 ツール）",
+  "features": [
+    "テキスト・図形・画像・表・カラー・マスターページなど 194 ツールを通じて InDesign を自然言語で操作できる",
+    "Claude Desktop や OpenCode など MCP 対応クライアントから npx 一行で起動できる",
+    "macOS では UXP パネルまたは JXA ブリッジ、Windows では COM ブリッジで InDesign に接続する",
+    "10 本のエージェントスキルが付属し、定型的な DTP 作業をワークフローとして実行できる",
+    "通信はすべてローカルで完結し、ドキュメントデータが外部サーバーに送られることはない"
+  ],
+  "why": "推測: AI エージェントによる自動化が進む中、DTP ツールである InDesign はスクリプトによる自動化が難しく、MCP 対応ツールとしての需要が高まっていた。194 ツールという大規模な実装でほぼすべての操作をカバーした点が注目を集めている。推測: macOS・Windows の両プラットフォームに対応し、既存の InDesign 資産をそのまま AI ワークフローに組み込める点も評価されている。",
+  "whoFor": "Adobe InDesign を使ったレイアウト作業を AI で自動化したいデザイナーやエンジニア向け。大量のテンプレート生成や繰り返しの DTP 作業を Claude などのエージェントに委任したい場合に特に役立つ。",
+  "tech": [
+    "MCP（Model Context Protocol）仕様に従い stdio でエージェントと通信し、InDesign の操作命令をブリッジ経由で発行する",
+    "macOS では UXP（Unified Extensibility Platform）プラグインまたは JXA（JavaScript for Automation）スクリプトを橋渡しとして使う",
+    "Windows では COM オートメーションインターフェースを介して InDesign を制御し、環境変数で有効化する",
+    "npm パッケージ（indesign-nutria-mcp）として配布されており、Node.js 18 以上で動作する"
+  ],
+  "tryIt": {
+    "steps": [
+      "Claude Desktop の設定ファイルに MCP サーバーの JSON 設定を追記する",
+      "macOS の場合は InDesign の UXP パネルをインストールするか JXA ブリッジを有効化する",
+      "Claude Desktop を再起動して InDesign の操作ツールが認識されることを確認する",
+      "Claude に「新しい InDesign ドキュメントを作成してタイトルを追加して」などと指示する"
+    ],
+    "commands": [
+      "npx -y indesign-nutria-mcp",
+      "npm install -g indesign-nutria-mcp",
+      "npm test",
+      "npm run smoke:macos"
+    ]
+  }
+}

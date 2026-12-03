@@ -1,0 +1,31 @@
+{
+  "repo": "margbug01/MyDouyin",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "Electron不使用・ネイティブ実装のmacOS/Windows向け抖音・TikTok・YouTubeマルチ動画クライアント",
+  "features": [
+    "抖音（Douyin）のフィード・ライブ配信・コメントをネイティブ再生できる",
+    "红果短剧（Hongguo）の短編ドラマをログイン不要・ストリーム復号化して再生できる",
+    "BilibiliとYouTubeの動画・生放送・字幕をGoだけで実装したストリーム解析で再生できる",
+    "AVFoundation（macOS）やMedia Foundation（Windows）による動画ハードウェアデコードで、ディスク書き込みなしに再生する",
+    "DLNA対応デバイスへのキャストや外部プレーヤー連携をサポートする",
+    "Ctrl/⌘+1〜7のショートカットで7つのモードを即座に切り替えられる"
+  ],
+  "why": "ElectronやFFmpegを使わずGoとMyGoフレームワークだけでネイティブUI・ネイティブデコードを実現した技術的チャレンジが注目を集めている。テレメトリなしでデータを手元に保つプライバシー設計も評価されている。",
+  "whoFor": "中国の動画プラットフォームとYouTubeをPC上でまとめて利用したい人や、Goによるネイティブアプリ・動画ストリーム処理に興味がある開発者に役立つ。macOS（Apple Silicon/Intel）またはWindows 10/11 x64が必要。",
+  "tech": [
+    "Go 1.27.3+とMyGoフレームワークでネイティブUIを構築し、Electronを排除している",
+    "macOSはAVFoundation、WindowsはMedia Foundationを使ったOSネイティブハードウェアデコードを採用する",
+    "YouTubeのSABR（ストリームアダプティブビットレート）プロトコルをPure Goで独自実装している",
+    "動画ストリームを流しながらリアルタイムに複合化する設計で、一時ファイルをディスクに残さない",
+    "Apache 2.0ライセンスで公開されており、テレメトリは実装されていない"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubのReleasesページからmacOSまたはWindows向けのバイナリをダウンロードする",
+      "アプリを起動し、⌘1〜7またはCtrl+1〜7で使いたいモードを選択する",
+      "海外サービス（TikTok・YouTube）はプロキシ設定が必要な場合がある"
+    ],
+    "commands": []
+  }
+}

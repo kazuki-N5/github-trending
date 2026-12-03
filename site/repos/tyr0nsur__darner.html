@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tyr0nsur/Darner | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎮</div><div>
+<h1>tyr0nsur/Darner</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-04（Trendshift 16位）</span>
+<a class="gh" href="https://github.com/tyr0nsur/Darner" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="tyr0nsur__darner" data-repo="tyr0nsur/Darner" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Windows PC上でXbox Series X|Sゲームをネイティブ動作させる早期開発段階のエミュレーター</p>
+<h3>何ができるか</h3><ul><li>ゲームコードをネイティブ実行しながらXbox Series X|Sのシステムとグラフィックスをエミュレートする</li><li>DLSS（RTX 40/50）やAMD FSR 3（RTX 20/30）によるフレーム生成で高フレームレートを実現する</li><li>F1キーで開くメニューから解像度・レイトレーシング・メモリ設定などをゲーム中に変更できる</li><li>Xbox・PlayStation・汎用HIDコントローラーをサポートし、Steam Input経由でも起動できる</li><li>DARNER_プレフィックスの環境変数によるアドバンスド設定チューニングが可能</li><li>Rustで実装されており、ソースからのビルドはfast/releaseの2プロファイルで行える</li></ul>
+<h3>なぜ注目されているか</h3><p>Xbox Series X|S専用ゲームをPCで動かすエミュレーターはほとんど存在しておらず、Rustによる実装とDLSSフレーム生成の組み合わせが技術的な注目を集めている。ただし現時点では動作確認済みゲームは1本にとどまる早期開発段階である。</p>
+<h3>どんな人に役立つか</h3><p>自分でコンソールからダンプしたXbox Series X|Sゲームの動作検証を試みたい上級ユーザーや、エミュレーター開発・Rustシステムプログラミングに興味がある開発者向け。動作にはWindows 10/11、32GB以上のRAM、SSD、NVIDIA RTXカードが必要。</p>
+<h3>技術的なポイント</h3><ul><li>Rustで書かれており、ゲームコードをx86-64ネイティブとして実行するアーキテクチャを採用している</li><li>NVIDIAのDLSSとAMDのFSR 3を統合し、GPUの世代ごとに最適なフレーム生成技術を切り替える</li><li>レイトレーシング・可変レートシェーディングなどDirect3D 12 Ultimateの高度な機能をエミュレートする</li><li>Visual Studio Build Toolsと組み合わせてWindowsでビルドし、releasepbuilderスクリプトで成果物を生成する</li></ul>
+<h3>試し方</h3>
+<ol><li>Windows 10/11・NVIDIA RTXカード・32GB RAM・SSDの要件を確認する</li><li>自分のコンソールからダンプしたゲームの game_scarlett_master.exe を用意する</li><li>Releasesページから darner.exe をダウンロードし、game_scarlett_master.exe と同じフォルダに置く</li><li>darner.exe を起動し、F1キーでメニューを開いて設定を調整する</li></ol>
+<pre><code>git clone https://git.gtahub.st/tyr0nsur/Darner
+cargo build --release</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-04.html#d-tyr0nsur__darner">2026-12-04</a>
+<span class="src trendshift">Trendshift 16位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

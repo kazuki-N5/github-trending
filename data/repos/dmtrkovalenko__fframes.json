@@ -1,0 +1,34 @@
+{
+  "repo": "dmtrKovalenko/fframes",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "RustとSVGでコードからビデオを描画する高速フレームワーク",
+  "features": [
+    "各フレームをSVGツリーを返すRust関数として記述し、コードでビデオを制作できる",
+    "タイムラインとイージング機能を使ったアニメーション定義ができる",
+    "リアルタイムプレビューサーバーでフィルムストリップや再生・フレーム送りができる",
+    "FFmpegを静的リンクすることで外部依存なしに動画ファイルを出力できる",
+    "cargo-fframesコマンドラインツールでプロジェクト作成からプレビュー・レンダリングまでを管理できる"
+  ],
+  "why": "推測: Remotionなどのブラウザベースの動画レンダリングと比べ、RustネイティブでSVGを操作するためCPU速度が大幅に向上し、AIエージェントとの高速な反復開発に適している。READMEではRemotionより30倍以上高速と主張されており、コードで動画を「バイブコーディング」する新しい制作スタイルが生まれている。",
+  "whoFor": "Rustでプログラマティックにビデオやアニメーションをコードとしてつくりたいエンジニア、AIエージェントを使って動画生成を自動化したい開発者、高速なレンダリングと即時プレビューが必要な映像制作者に向いている。",
+  "tech": [
+    "SVGツリーをRustコードで組み立て、それをフレームごとにラスタライズして動画を生成する",
+    "svgr!マクロを使ってSVG要素をRust内で宣言的に記述できる",
+    "FFmpegを静的にリンクすることでmacOS・Linux・Windowsのマルチプラットフォームで動作する",
+    "cargo-fframesというカスタムCargoサブコマンドでプロジェクト管理・プレビュー起動・レンダリングをまとめて行う"
+  ],
+  "tryIt": {
+    "steps": [
+      "cargo install --locked cargo-fframesでCLIツールをインストールする",
+      "cargo fframes new my-videoで新規プロジェクトを作成する",
+      "cargo run --release -- previewでリアルタイムプレビューサーバーを起動する",
+      "または npx skills add https://fframes.studio でスキルとして追加することもできる"
+    ],
+    "commands": [
+      "cargo install --locked cargo-fframes",
+      "cargo fframes new my-video",
+      "cargo run --release -- preview"
+    ]
+  }
+}

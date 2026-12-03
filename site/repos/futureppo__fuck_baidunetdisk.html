@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Futureppo/fuck_baidunetdisk | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>Futureppo/fuck_baidunetdisk</h1>
+<div class="meta"><span>Go</span>
+<span>初掲載 2026-12-04（Trendshift 20位）</span>
+<a class="gh" href="https://github.com/Futureppo/fuck_baidunetdisk" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="futureppo__fuck_baidunetdisk" data-repo="Futureppo/fuck_baidunetdisk" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">百度ネットディスクの速度制限を突破してフルスピードでダウンロードするツール</p>
+<h3>何ができるか</h3><ul><li>ローカルプロキシ経由で帯域制限を迂回し、百度ネットディスクのダウンロードを高速化する</li><li>Windows では Baidu クライアントのプロキシ設定を自動で書き換えてローカルポートに向ける</li><li>macOS・Linux では /etc/hosts を書き換えて 80/443 ポートでリッスンする（要 sudo）</li><li>加速チケットの有効時間を秒単位で指定でき、推奨は 300 秒</li><li>-restore フラグで設定を元に戻し、-uninstall フラグでローカル CA なども含め完全削除できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 百度ネットディスクは無料ユーザーに厳しい速度制限をかけており、有料プランへの誘導が不満を招いている。ローカルプロキシでトラフィックを横取りして速度制限を回避するアプローチが注目を集めた。<span class="guess">推測</span> 中国の開発者コミュニティ（LINUX DO）を中心に広まり、海外からも支持を得ている。</p>
+<h3>どんな人に役立つか</h3><p>百度ネットディスクを頻繁に使うが速度制限に不満を持つユーザー向け。Windows / macOS / Linux に対応しているが、利用規約違反のリスクや CA 証明書のインストールを伴うため、仕組みを理解した上で自己責任で使用する必要がある。</p>
+<h3>技術的なポイント</h3><ul><li>Go で実装されたローカルプロキシサーバーがクライアントと Baidu サーバーの間に割り込んでレスポンスを改ざんする</li><li>ローカル CA（認証局）証明書を生成・インストールし、HTTPS 通信を中間者的に復号・再暗号化する</li><li>macOS・Linux では /etc/hosts を書き換えることで DNS レベルでトラフィックをリダイレクトする</li><li>加速チケット（VIP 相当のトークン）をレスポンスに注入して速度制限フラグを解除する</li></ul>
+<h3>試し方</h3>
+<ol><li>リリースページからバイナリをダウンロードする（または go build でビルドする）</li><li>ローカル CA 証明書を OS に信頼済みとして登録する</li><li>ツールを起動して加速秒数を指定する（例: -seconds 300）</li><li>百度ネットディスク クライアントのプロキシ設定をツールが指示するローカルポートに変更する</li><li>使い終わったら -restore または -uninstall で設定を元に戻す</li></ol>
+<pre><code>./fuck_baidunetdisk -seconds 300
+./fuck_baidunetdisk -restore
+./fuck_baidunetdisk -uninstall -yes</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-04.html#d-futureppo__fuck_baidunetdisk">2026-12-04</a>
+<span class="src trendshift">Trendshift 20位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

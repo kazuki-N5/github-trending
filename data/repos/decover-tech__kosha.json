@@ -1,0 +1,33 @@
+{
+  "repo": "decover-tech/kosha",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "S3をストレージの正とし NVMe をキャッシュに使う Elasticsearch 互換の Rust 製検索エンジン",
+  "features": [
+    "BM25 による全文検索、フィルタ付き kNN ベクトル検索、ハイブリッド検索（Reciprocal Rank Fusion）をサポートする",
+    "Elasticsearch に近い JSON API を提供し、既存のクエリをほぼそのまま移行できる",
+    "Python・TypeScript・Go・Rust 向けの公式クライアントライブラリが用意されている",
+    "Docker イメージで手軽に起動でき、Kubernetes への本番デプロイも公式手順で対応している",
+    "コンピュートノードを使い捨てにできる設計で、ノード障害時もインデックスの再構築が不要"
+  ],
+  "why": "推測: Elasticsearch はローカルディスクにインデックスを保持するため、ノード障害時の復旧コストが高い。Kosha は S3 をインデックスの正とすることでコンピュートをステートレス化し、クラウドネイティブな運用コストの削減を狙っている。推測: Rust による実装で安全性と高スループットを両立しつつ、Apache-2.0 ライセンスで商用利用しやすい点も注目を集めている。",
+  "whoFor": "Elasticsearch や OpenSearch の運用コストや障害復旧の複雑さに課題を感じているチーム向け。S3 と NVMe を組み合わせたサーバーレスに近いアーキテクチャで検索基盤を構築したいエンジニアに適している。",
+  "tech": [
+    "Rust で実装されており、メモリ安全性を保ちながら高スループットな検索処理を実現している",
+    "S3 にインデックスのセグメントを永続化し、NVMe ローカルディスクをリードスルーキャッシュとして使う分離アーキテクチャを採用している",
+    "ベクトル検索には Lance フォーマットを利用し、1024 次元・1000 万件でも p50 88ms を達成している",
+    "ハイブリッド検索では BM25 スコアとベクトル距離を Reciprocal Rank Fusion で統合して関連度を算出する"
+  ],
+  "tryIt": {
+    "steps": [
+      "Docker で Kosha コンテナを起動し API キーを設定する",
+      "Python・TypeScript などのクライアントライブラリをインストールする",
+      "インデックスを作成してドキュメントを投入し、検索クエリを発行する"
+    ],
+    "commands": [
+      "docker run -e KOSHA_API_KEY=your_key decoverai/kosha",
+      "pip install kosha-python",
+      "npm install kosha-typescript"
+    ]
+  }
+}

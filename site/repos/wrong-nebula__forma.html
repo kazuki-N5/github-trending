@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wrong-nebula/forma | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📐</div><div>
+<h1>wrong-nebula/forma</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-04（Trendshift 1位）</span>
+<a class="gh" href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="wrong-nebula__forma" data-repo="wrong-nebula/forma" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AIエージェント向けに作られた超軽量・ヘッドレスな純Rust製3Dモデリングエンジン</p>
+<h3>何ができるか</h3><ul><li>Forma-Pipeという宣言的なパイプライン記法で3Dモデルをコマンドチェーン（例: box | bevel | shell | cut）として記述できる</li><li>ブーリアン演算（結合・差・交差）やベベル・シェル・ロフト・スイープ・ねじ切りなど豊富なジオメトリ操作をサポートする</li><li>GPUなしで動作するPNGレンダラーとSVG技術図面の出力機能を持つ</li><li>GLB・OBJ・STL・STEP・3MF・SVG・PNG など多数の形式でのインポートおよびエクスポートができる</li><li>CLIツール、WebAssemblyモジュール（npm: forma-3d）、MCPサーバーの3形態でデプロイできる</li><li>forma lintコマンドで設計品質や部品の接触チェックができる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Blenderをヘッドレスで動かすにはPythonスクリプトと巨大なランタイムが必要だったが、Formaはバイナリサイズ約1.7MB・GPUゼロでほぼ同等のモデリングを実現し、AIエージェントが扱いやすい軽量APIを提供する。公式ベンチマークでは評価＋GLBエクスポートがBlender比で約77〜89倍高速とされており、エージェントの試行回数を大幅に増やせる可能性がある。</p>
+<h3>どんな人に役立つか</h3><p>AIエージェントに3Dモデリングタスクを自動化させたい開発者、サーバーレス環境やCIでBlenderなしに3D処理を組み込みたいエンジニア、CLIやMCP経由でモデリングを試したい人に向いている。</p>
+<h3>技術的なポイント</h3><ul><li>純Rustで実装されており、unsafe使用なしで約530倍小さなバイナリを実現している</li><li>WebAssemblyにコンパイル可能で、Cloudflare WorkersやブラウザなどEdge環境でも動作する</li><li>Forma-Pipeは整数頂点インデックスではなくtop_rimやverticalなどのセマンティックセレクタでジオメトリを操作する独自言語である</li><li>MCPサーバーとして公開することでClaude等のAIアシスタントから直接3Dモデリング操作を呼び出せる</li></ul>
+<h3>試し方</h3>
+<ol><li>npx -y forma-3d eval コマンドで即座に試すことができる</li><li>Rustプロジェクトとしてビルドする場合はcargo build --releaseを実行する</li><li>MCPサーバーとして使う場合はMCPクライアントの設定にforma-3d-mcpを追加する</li></ol>
+<pre><code>npx -y forma-3d eval ...
+cargo build --release</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-04.html#d-wrong-nebula__forma">2026-12-04</a>
+<span class="src trendshift">Trendshift 1位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

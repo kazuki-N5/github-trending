@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Continuum-AI-Corp/OrcaRouter-Lite | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>Continuum-AI-Corp/OrcaRouter-Lite</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-04（Trendshift 18位）</span>
+<a class="gh" href="https://github.com/Continuum-AI-Corp/OrcaRouter-Lite" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="continuum-ai-corp__orcarouter-lite" data-repo="Continuum-AI-Corp/OrcaRouter-Lite" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">コーディングエージェントのLLMコストを予算管理・自動ルーティングするセルフホスト型OpenAI互換ルーター</p>
+<h3>何ができるか</h3><ul><li>Claude Code・Codex・Cursor・Aiderなど主要コーディングエージェントの1日あたりの消費コストをメニューバーアプリでリアルタイム表示する</li><li>日次予算の80%・100%到達時にアラートを出し、オプションで予算上限到達時にエージェントを自動停止できる</li><li>model=autoで各リクエストの要件（ツール・ビジョン・JSONモードなど）に応じて最安モデルへ自動ルーティングする</li><li>決定論的リクエスト（temperature=0またはシードを固定）をプロバイダー横断でキャッシュし応答コストを削減する</li><li>OpenAI互換エンドポイントに加え、Anthropic・Geminiネイティブエンドポイントも提供する</li><li>プロバイダーキーをAES-256-GCMで暗号化して保管し、テレメトリは実装されていない</li></ul>
+<h3>なぜ注目されているか</h3><p>コーディングエージェントの普及により、複数モデルのAPIコストが予測しにくくなった。このルーターは予算制御・マルチプロバイダー自動切替・キャッシュをまとめて提供し、個人・小規模チームのAIコスト管理を簡素化する点が注目されている。</p>
+<h3>どんな人に役立つか</h3><p>Claude CodeやCursorなどのコーディングエージェントを日常使いしているエンジニアや、LLMコストを抑えながらマルチプロバイダー対応のプロキシを自前で運用したい開発者・個人事業主に向いている。</p>
+<h3>技術的なポイント</h3><ul><li>PythonでOpenAI互換REST APIサーバーを実装し、デフォルトでlocalhost:8000/v1で動作する</li><li>SQLiteをデフォルトのデータストアとして使用し、シングルワークスペース向けに軽量構成を維持する</li><li>AES-256-GCMでプロバイダーAPIキーを暗号化し、ローテーション手順をドキュメント化している</li><li>ストリーミングに対応しており、各エージェントの設定バックアップと1クリック接続切り替えを提供する</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHubのREADMEまたはReleasesページからセルフホスト版のインストール手順を確認する</li><li>各LLMプロバイダーのAPIキーを設定画面で登録する（AES-256-GCMで暗号化して保存される）</li><li>コーディングエージェントのベースURLをhttp://localhost:8000/v1に変更して接続する</li><li>メニューバーアプリで当日の消費コストと予算残量を確認しながら作業する</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-04.html#d-continuum-ai-corp__orcarouter-lite">2026-12-04</a>
+<span class="src trendshift">Trendshift 18位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
