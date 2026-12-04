@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-05",
+  "collectedAt": "2026-12-05T07:11:28+09:00",
+  "entries": [
+    {
+      "repo": "wrong-nebula/forma",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "luka0x12/Lyra",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "dickwu/apple-design-skill",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "qybaihe/bla",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "tyr0nsur/Darner",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "MiniMax-AI/MiniMax-M4",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thesysdev/openui",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mattpocock/skills",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "RX-003/g1-multiline-research",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "DEEIX-AI/cpui",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Native desktop apps in Rust, rendered on the CPU.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "scottsturrock/open-suite",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+      "language": "Java",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "margbug01/MyDouyin",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "nvdriver/nvdriver",
+        "source": "hatena",
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 14,
+        "sourceRank": 1
+      }
+    ]
+  }
+}

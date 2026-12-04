@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>luka0x12/Lyra | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>luka0x12/Lyra</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-05（Trendshift 3位）</span>
+<a class="gh" href="https://github.com/luka0x12/Lyra" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="luka0x12__lyra" data-repo="luka0x12/Lyra" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">単一GPUで6.4Bトークンを学習した3.26億パラメータのデコーダー型LLM</p>
+<h3>何ができるか</h3><ul><li>事前学習・SFT（教師あり微調整）・推論の全パイプラインをゼロから実装している</li><li>Hugging Faceで公開されている学習済み重みをダウンロードしてすぐにチャットを試せる</li><li>RMSNorm・SwiGLU・QKノルム・残差スケーリングを備えたカスタムGPTアーキテクチャを採用している</li><li>memmapを使ったクラッシュセーフなストリーミングデータローダーで大規模データを処理している</li><li>端末上のチャットUIでモデルとリアルタイムに対話できる</li><li>学習中に発生した9つの主要バグを記録した失敗台帳（failure ledger）が公開されている</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 市販の一般向けGPU（RTX 3060 Ti）1枚のみで3億規模の言語モデルをゼロから構築・学習できることを14歳のエンジニアが実証したことで注目を集めていると考えられる。事前学習からSFT・推論まで全工程のコードが公開されており、小規模LLMの学習プロセスを学べる教材として価値が高い。</p>
+<h3>どんな人に役立つか</h3><p>LLMの内部構造や学習パイプラインを手を動かして理解したいCS学生・研究者に向いている。限られたハードウェアで独自モデルを一から構築したいエンジニアの参考実装としても活用できる。</p>
+<h3>技術的なポイント</h3><ul><li>デコーダー型TransformerにRMSNorm（バッチ正規化の代替）とSwiGLU（活性化関数）を組み合わせたカスタムアーキテクチャを採用している</li><li>FineWeb-Edu（70%）・Cosmopedia v2（20%）・Python-Edu（10%）の3種混合データセット計6.4Bトークンで事前学習している</li><li>SFTではアシスタント部分にのみ損失を計算するassistant-only loss maskingを使用している</li><li>torch.compile（PyTorchのJITコンパイル高速化機能）とVRAM管理を組み合わせてRTX 3060 Tiの8GBに収めている</li><li>モデル重みはHugging Face上でsafetensors形式（安全性重視の重みフォーマット）で公開されている</li></ul>
+<h3>試し方</h3>
+<ol><li>Hugging Faceからインストラクト版モデル重みをダウンロードする</li><li>依存ライブラリをインストールする</li><li>chat.pyを実行してターミナルチャットUIを起動する</li></ol>
+<pre><code>pip install torch sentencepiece safetensors numpy
+python chat.py</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-05.html#d-luka0x12__lyra">2026-12-05</a>
+<span class="src trendshift">Trendshift 3位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

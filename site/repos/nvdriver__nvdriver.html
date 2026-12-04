@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nvdriver/nvdriver | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>nvdriver/nvdriver</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-05（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/nvdriver/nvdriver" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="nvdriver__nvdriver" data-repo="nvdriver/nvdriver" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">NVIDIA GPU向けオープンソースLinuxカーネルドライバ（Rust製・クリーンルーム実装）</p>
+<h3>何ができるか</h3><ul><li>NVIDIA公式ユーザースペース（CUDA・NVML・nvidia-smi・Vulkan/OpenGL・PyTorch・NCCL・llama.cpp）をそのまま利用可能</li><li>CUDA演算・3Dグラフィックス・ディスプレイ出力（Wayland/X11/KMS）をサポート目標とする</li><li>Tesla V100でNVIDIA公式ドライバとのパフォーマンスベンチマーク比較結果を公開</li><li>HBM2メモリクロックのチューニングなどハードウェア設定オプションをモジュールパラメータで提供</li><li>MaxwellからRubin世代まで幅広いGPUシリーズの対応状況をサポートマトリクスで公開</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> NVIDIAのプロプライエタリドライバへの依存を解消するオープンソースの代替として注目されており、CUDAなど既存のユーザースペースバイナリをそのまま動かすことを目指している点が既存のNouveauドライバとの大きな差別化要因とみられる。<span class="guess">推測</span> LinuxカーネルへのRust採用が進む中、#![no_std] Rustによるクリーンルームカーネルドライバ実装という技術的挑戦が開発者コミュニティの関心を集めている。</p>
+<h3>どんな人に役立つか</h3><p>NVIDIA GPUをLinuxで使いながらオープンソースドライバへの移行を検討するエンジニアや研究者に役立つ。CUDAや機械学習ワークロード（PyTorch・llama.cpp等）をオープンソースドライバで動かしたいユーザーにも適している。またRustによるカーネルドライバ開発に興味があるシステムプログラマの学習素材としても参考になる。</p>
+<h3>技術的なポイント</h3><ul><li>#![no_std] Rust（標準ライブラリ不使用）でカーネルドライバを実装しており、Rustのカーネル空間適用例として珍しい</li><li>クリーンルーム実装（NVIDIAの非公開ソースコードを参照せず独自に再実装）によりライセンス問題を回避</li><li>x86_64とARM64の両CPUアーキテクチャをサポート</li><li>モジュールパラメータ（/etc/modprobe.d/nvdriver.conf）でHBM2クロック・P2P・ECC・GSP ABIなどを細かく制御可能</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンし、ビルド検証スクリプトを実行して依存関係とビルドを確認する</li><li>インストールスクリプトでドライバをシステムにインストールする</li><li>アンインストールする場合はアンインストールスクリプトを使用する</li><li>ディストリビューション別の詳細手順はdocs/INSTALL.mdを参照する</li></ol>
+<pre><code>sh tools/validate_all.sh
+./install.sh
+./uninstall.sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-05.html#h-nvdriver__nvdriver">2026-12-05 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>14 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

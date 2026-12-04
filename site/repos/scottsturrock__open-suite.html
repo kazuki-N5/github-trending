@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scottsturrock/open-suite | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🛡️</div><div>
+<h1>scottsturrock/open-suite</h1>
+<div class="meta"><span>Java</span>
+<span>初掲載 2026-12-05（Trendshift 18位）</span>
+<a class="gh" href="https://github.com/scottsturrock/open-suite" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="scottsturrock__open-suite" data-repo="scottsturrock/open-suite" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Burp Suite代替の無料オープンソースWebアプリセキュリティテスト環境</p>
+<h3>何ができるか</h3><ul><li>プロキシ機能でHTTPS通信をリアルタイムに傍受・改ざんし、ブラウザとWebアプリ間の通信を詳細に検査できる。</li><li>OWASP ZAPエンジンを使ったスキャン機能でインジェクション・XSS・アクセス制御不備など多様な脆弱性を自動検出できる。</li><li>Repeater・Intruder・Collaboratorなどのツール群でリクエストの再送・自動化・外部通信検証が行える。</li><li>認証済みスキャンで、ログイン後のページもセッションを維持しながら継続的に脆弱性診断できる。</li><li>複数サイトの同時スキャンや、スキャン進捗のブラウザビューをリアルタイムで確認できる。</li><li>プロジェクト保存機能で診断結果を管理でき、スコープ内のデータのみ保持することでサイズを削減できる。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Burp Suiteの有償機能に相当するプロキシ・スキャナ・Repeater・Intruderなどをすべて無料で使えるオープンソース代替として、セキュリティエンジニアや学習者から注目されている。OWASP ZAPエンジンを採用しつつBurp Suiteに近いUIを提供することで、既存ユーザーがコスト不要で移行しやすくなっている。AGPL-3.0ライセンスで透明性高く開発されており、AIへのトラフィック送信を意図的に排除するなどプライバシーを重視した設計方針も特徴的である。</p>
+<h3>どんな人に役立つか</h3><p>ペネトレーションテスター・バグバウンティハンター・AppSecエンジニア・セキュリティを学ぶ学生など、Webアプリの脆弱性を診断したい人に向いている。Burp Suiteの有料機能を費用なしで使いたい開発者や、OWASP ZAPをより使いやすいUIで操作したい人にも役立つ。Java不要・各プラットフォームにバンドル済みで、インストール手順が最小限なため手軽に試せる。</p>
+<h3>技術的なポイント</h3><ul><li>言語はJavaで、Eclipse Temurin（オープンソースJDK）をバンドルし、追加インストール不要でクロスプラットフォーム動作する。</li><li>スキャンエンジンにOWASP ZAP（Webアプリ脆弱性診断の業界標準ツール）を採用し、広範な脆弱性検出ルールを利用している。</li><li>プロキシCAの実装にBouncyCastle（Javaの暗号ライブラリ）を使用し、HTTPS通信の傍受・復号を実現している。</li><li>テスト用ブラウザとしてChromiumをバンドルし、プロキシとCA証明書が設定済みの状態で即座に起動できる。</li><li>Linux向けAppImage・macOS向けdmg・Windows向けzipとプラットフォームごとに最適なパッケージ形式で配布している。</li></ul>
+<h3>試し方</h3>
+<ol><li>Linux: GitHubリリースページから「opensuite-x86_64.appimage」をダウンロードし、実行可能フラグを付けて起動する。</li><li>macOS (Apple Silicon, macOS 12以降): 「.dmg」を開いてApplicationsフォルダにドラッグし、初回起動時はシステム設定のプライバシーとセキュリティで許可する。</li><li>Windows (64ビット, Windows 10/11): zipを解凍して「OpenSuite.exe」を実行し、初回は「詳細情報」→「実行」をクリックする。</li><li>ソースからビルドする場合は「./build.sh」でコンパイルし、「./run.sh」で起動する（事前に「./fetch-zap.sh」等で依存ファイルを取得する）。</li></ol>
+<pre><code>./fetch-zap.sh
+./fetch-browser.sh
+./fetch-jdk.sh
+./build.sh
+./run.sh
+./test.sh
+./install-desktop.sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-05.html#d-scottsturrock__open-suite">2026-12-05</a>
+<span class="src trendshift">Trendshift 18位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

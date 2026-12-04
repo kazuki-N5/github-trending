@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ray-lea/Argus | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>Ray-lea/Argus</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-05（Trendshift 20位）</span>
+<a class="gh" href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="ray-lea__argus" data-repo="Ray-lea/Argus" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Rustと GPUI Kit製、高速でモダンなWindowsタスクマネージャー</p>
+<h3>何ができるか</h3><ul><li>プロセスをアプリ・ツリー・フラットリストで表示でき、検索・終了が可能</li><li>CPUコアごとの使用率・周波数・温度・電力、メモリ・ディスク・ネットワーク・GPUをリアルタイム監視できる</li><li>時間範囲を指定して特定時点で最も負荷をかけていたプロセスを履歴から確認できる</li><li>ファイルやフォルダをウィンドウにドラッグし、そのファイルを使用中のプロセスを調べられる</li><li>ネットワーク接続とポートをプロセスと紐付けて表示し、切断もできる</li><li>標準タスクマネージャーの代替として動作し、Ctrl+Shift+Escで起動できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> RustによるWindowsネイティブAPI直接呼び出しで高いパフォーマンスを実現しており、既存ツールに不満を持つパワーユーザーや開発者の関心を集めていると考えられる。Zedエディタと同じUIフレームワーク（GPUI Kit）をWindowsに適用した珍しい事例として技術的に注目されている可能性がある。ファイルロック確認や詳細な性能履歴など、標準ツールにない実用的な機能を多数備えている点も評価されていると推測される。</p>
+<h3>どんな人に役立つか</h3><p>Windowsの標準タスクマネージャーに物足りなさを感じるパワーユーザーや開発者に向いている。プロセス管理・パフォーマンス詳細監視・ネットワーク接続の把握をまとめて行いたい人や、ファイルが使用中でロックされている原因を素早く調べたい場面で役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>RustとWindowsネイティブAPIバインディング（windows-rs）を直接呼び出すことで、高速・低オーバーヘッドな動作を実現している</li><li>GPUI Kit（Rustで書かれたZedエディタと同じGPUアクセラレーテッドUIフレームワーク）をWindowsに対応させてUIを構築している</li><li>DirectX 11を使ったハードウェアアクセラレーテッドレンダリングで、ディスプレイのリフレッシュレートに合わせたスムーズなチャートアニメーションを実現している</li><li>PawnIOドライバーを使ってCPU温度・電力など詳細なハードウェアセンサー情報を取得している</li><li>Minisign鍵による自動更新パッケージの署名検証を実装しており、安全なアプリ内アップデートを提供している</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHub Releasesページからインストーラー（推奨）またはポータブル版の実行ファイルをダウンロードする</li><li>インストーラーを実行する場合は管理者権限で承認する（全ユーザー向けにProgram Filesにインストールされる）</li><li>ポータブル版の場合はダウンロードした単一の実行ファイルをそのまま起動できる</li><li>ソースからビルドする場合は、Rust（MSVC版 1.100.0以上）、Node.js 26.x、pnpm 12.x、Visual Studio Build Toolsを用意してリポジトリルートで下記コマンドを実行する</li></ol>
+<pre><code>.\start.bat
+.\start.bat build</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-05.html#d-ray-lea__argus">2026-12-05</a>
+<span class="src trendshift">Trendshift 20位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

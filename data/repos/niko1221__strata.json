@@ -1,0 +1,33 @@
+{
+  "repo": "Niko1221/Strata",
+  "language": "C++",
+  "readme": true,
+  "oneLiner": "コンシューマー向けGPU・CPUでAIモデルをローカル実行できるワンクリックインストールアプリ",
+  "features": [
+    "Windows・Linux・Mac向けのデスクトップアプリまたはターミナルコマンド（strata launch）でAIモデルをローカルにインストール・起動できる",
+    "Qwen・Tencent Hy4-Flash・Inkling 2 Miniなど複数のモデルファミリーを、所有するGPU・RAMの容量に合わせたサイズパックで提供する",
+    "OpenAI互換およびAnthropic互換のローカルAPIエンドポイントを提供し、Claude Code・Codex CLIなどのコーディングツールと接続できる",
+    "テキストチャットだけでなく画像入力にも対応している",
+    "NVIDIA RTX 20〜50番台、AMD Radeon RX 6000〜9000番台、Apple Silicon（M1以降）など幅広いハードウェアをサポートする",
+    "Dockerやソースビルドにも対応しており、柔軟な導入方法を選べる"
+  ],
+  "why": "推測: コンシューマー向けハードウェアでQwen3系などの最新LLM（大規模言語モデル）をワンクリックで動かせる手軽さと、OpenAI・Anthropic互換APIをローカルに立てられる利便性が注目を集めていると考えられる。推測: クラウドAPIへの依存を減らしてプライバシーを保ちながらAIツールを使いたい開発者層のニーズに合致していることも、関心を集める理由として考えられる。",
+  "whoFor": "AIモデルをクラウドではなく手元の環境で動かしたい開発者・研究者に向いている。Claude CodeやCodex CLIなどのAIコーディングツールをローカルLLMと接続したい場合に特に役立つ。アカウント登録不要でプライバシーを重視しながらAIを活用したいユーザーにも適している。",
+  "tech": [
+    "独自のStrataインフェレンスエンジン（推論処理を行うC++製のコア）を搭載している",
+    "OpenAI互換APIとAnthropic互換APIをlocalhost上で提供し、既存のAIツールをそのまま利用できる",
+    "NVIDIA・AMD・Intel Arc・Apple SiliconなどのGPUに対応した量子化（モデルを小さく圧縮する技術）モデルパックを提供している",
+    "strata connectコマンドでClaude Code・Codex CLIなどのコーディングツールとの接続設定を自動化できる"
+  ],
+  "tryIt": {
+    "steps": [
+      "OSに合わせたデスクトップアプリインストーラーをダウンロードしてインストールする",
+      "もしくはターミナルでstrata launchコマンドを実行してモデルを起動する",
+      "コーディングツールと接続する場合はstrata connectコマンドを実行してセットアップする"
+    ],
+    "commands": [
+      "strata launch",
+      "strata connect"
+    ]
+  }
+}

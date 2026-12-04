@@ -1,0 +1,34 @@
+{
+  "repo": "luka0x12/Lyra",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "単一GPUで6.4Bトークンを学習した3.26億パラメータのデコーダー型LLM",
+  "features": [
+    "事前学習・SFT（教師あり微調整）・推論の全パイプラインをゼロから実装している",
+    "Hugging Faceで公開されている学習済み重みをダウンロードしてすぐにチャットを試せる",
+    "RMSNorm・SwiGLU・QKノルム・残差スケーリングを備えたカスタムGPTアーキテクチャを採用している",
+    "memmapを使ったクラッシュセーフなストリーミングデータローダーで大規模データを処理している",
+    "端末上のチャットUIでモデルとリアルタイムに対話できる",
+    "学習中に発生した9つの主要バグを記録した失敗台帳（failure ledger）が公開されている"
+  ],
+  "why": "推測: 市販の一般向けGPU（RTX 3060 Ti）1枚のみで3億規模の言語モデルをゼロから構築・学習できることを14歳のエンジニアが実証したことで注目を集めていると考えられる。事前学習からSFT・推論まで全工程のコードが公開されており、小規模LLMの学習プロセスを学べる教材として価値が高い。",
+  "whoFor": "LLMの内部構造や学習パイプラインを手を動かして理解したいCS学生・研究者に向いている。限られたハードウェアで独自モデルを一から構築したいエンジニアの参考実装としても活用できる。",
+  "tech": [
+    "デコーダー型TransformerにRMSNorm（バッチ正規化の代替）とSwiGLU（活性化関数）を組み合わせたカスタムアーキテクチャを採用している",
+    "FineWeb-Edu（70%）・Cosmopedia v2（20%）・Python-Edu（10%）の3種混合データセット計6.4Bトークンで事前学習している",
+    "SFTではアシスタント部分にのみ損失を計算するassistant-only loss maskingを使用している",
+    "torch.compile（PyTorchのJITコンパイル高速化機能）とVRAM管理を組み合わせてRTX 3060 Tiの8GBに収めている",
+    "モデル重みはHugging Face上でsafetensors形式（安全性重視の重みフォーマット）で公開されている"
+  ],
+  "tryIt": {
+    "steps": [
+      "Hugging Faceからインストラクト版モデル重みをダウンロードする",
+      "依存ライブラリをインストールする",
+      "chat.pyを実行してターミナルチャットUIを起動する"
+    ],
+    "commands": [
+      "pip install torch sentencepiece safetensors numpy",
+      "python chat.py"
+    ]
+  }
+}
