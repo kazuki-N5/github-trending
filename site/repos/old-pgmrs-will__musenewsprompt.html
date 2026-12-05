@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>old-pgmrs-will/MuseNewsPrompt | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>old-pgmrs-will/MuseNewsPrompt</h1>
+<div class="meta">
+<span>初掲載 2026-12-06（はてなブックマーク 2位）</span>
+<a class="gh" href="https://github.com/old-pgmrs-will/MuseNewsPrompt" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="old-pgmrs-will__musenewsprompt" data-repo="old-pgmrs-will/MuseNewsPrompt" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">LLMがモバイルニュースリーダーをゼロから構築するためのプロンプト仕様書</p>
+<h3>何ができるか</h3><ul><li>公開RSSフィードを定期収集し、日本語ニュースをカテゴリタブ形式で表示するモバイルファーストアプリを定義している</li><li>外国語記事をホストLLM（大規模言語モデル）で自動翻訳して日本語表示できる</li><li>36時間以内の記事のみ保持し、48時間超の記事を自動削除するフレッシュネスルールを持つ</li><li>広告・スポンサードコンテンツ・AI要約を一切排除し、純粋なヘッドラインのみを表示する</li><li>カテゴリは発信元メディアではなく記事の主題（内容）で分類するルールを明示している</li><li>LLMが仕様書を読んでアプリをゼロから自律構築するための設計ドキュメントとして機能する</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> コードを一切含まないプロンプトだけでLLMにフルスタックアプリを構築させる、という新しい開発パターンとして注目されていると考えられます。<span class="guess">推測</span> LLMの自律的なコード生成能力を試す実験的な試みとして、AIエンジニアリングコミュニティで話題を集めている可能性があります。各自がプロンプトを手元にコピーして非公開で使う設計になっており、個人利用向けのAI活用のサンプルとしても参照されていると推測されます。</p>
+<h3>どんな人に役立つか</h3><p>LLMを使ったアプリ開発やプロンプトエンジニアリングに興味を持つエンジニアや学生向けです。自分用のシンプルなニュースリーダーをAIに構築させたい個人ユーザーや、仕様書駆動のAI開発手法を研究したい方に適しています。</p>
+<h3>技術的なポイント</h3><ul><li>RSSフィードを定期的に収集するサーバーサイドパイプラインと、フレッシュネスルールによる記事の自動管理機構を採用している</li><li>ホストLLM（Claude等の大規模言語モデル）を活用して外国語記事の翻訳とカテゴリ分類を行う</li><li>Tailwind CSS v4を使ったフルスタック構成でモバイルファーストのUIを実装する設計になっている</li><li>表示設定はブラウザ側（localStorage等）に保存し、収集インターバルはサーバーサイドで管理する構成を指定している</li></ul>
+<h3>試し方</h3>
+<ol><li>このリポジトリをクローンまたはダウンロードして、specs/ディレクトリ内の5ファイルを番号順（基本仕様→詳細設計→デザイン仕様→UI/UX仕様→受け入れ基準）に確認する</li><li>READMEと全スペックファイルをまとめてLLM（Claude等）に提供し、アプリをゼロから構築するよう指示する</li><li>構築後、受け入れ基準ファイルに沿って実測値を含む自己検証を行うようLLMに依頼する</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#h-old-pgmrs-will__musenewsprompt">2026-12-06 はてブ</a>
+<span class="src hatena">はてなブックマーク 2位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

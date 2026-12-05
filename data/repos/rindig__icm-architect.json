@@ -1,0 +1,33 @@
+{
+  "repo": "RinDig/icm-architect",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "フォルダ構造でエージェントアーキテクチャを設計するスキル",
+  "features": [
+    "Buildモードでは、説明文からICMワークスペース（エージェントが動作するフォルダ構造）を自動生成する。",
+    "Restructureモードでは、既存のフォルダ・リポジトリ・Vaultを分析してICM形式に再構築する。",
+    "ファイルをcatalog・contract・factory・product・deadの5種に分類し、移行計画を提案してから実行する。",
+    "Pipeline・Record library・Knowledge bundle・Context map・System mapの5つの構造パターンを組み合わせて使える。",
+    "「ウォークテスト」で品質を保証する。記憶を持たないエージェントがファイルだけで作業できるかを検証する手法。",
+    "Claude Code・Codex・Gemini CLIなど複数のエージェントに対応したスキルとしてインストールできる。"
+  ],
+  "why": "推測: マルチエージェントシステムを単一エージェントで実現できる軽量なアーキテクチャとして注目されている。プレーンなフォルダとMarkdownだけで実装されるためベンダーロックインがなく、どのLLMエージェントでも利用できる点が評価されている。ICMの手法はarXivに論文（2603.16021）として公開されており、学術的な裏付けがある点も関心を集めている。",
+  "whoFor": "LLMエージェントを使ってワークフローを自動化したい開発者や、複雑なプロジェクトをエージェントフレンドリーな形に整理したいエンジニア・リサーチャーに向いている。Claude CodeやCodex、Gemini CLIなどのエージェントを業務に活用している人が対象。",
+  "tech": [
+    "ICM（Interpretable Context Methodology）という手法を採用しており、フォルダの番号でシーケンス（順序）を、フォルダ階層でスコープ（文脈の範囲）を表現する。",
+    "エントリーファイルとしてAGENTS.mdを使用し、プレーンなMarkdownとフォルダ構造のみで実装されるためツール非依存。",
+    "Python 3スクリプトでリンクチェック・グラフ表示・インデックス生成・引用検証などのユーティリティ機能を提供する。",
+    "SKILL.mdにメソッドを記述する形式で、Claude Code（~/.claude/skills/）やCodex・Gemini CLI（~/.agents/skills/）など複数の環境で動作する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "icm-architectフォルダをエージェントのスキルディレクトリにコピーする（Claude Codeなら~/.claude/skills/、Codex・Gemini CLIなら~/.agents/skills/）。",
+      "Claude appsの場合はzipファイルとしてアップロードしてインストールする。",
+      "その他のモデルにはicm-architectフォルダ全体またはSKILL.mdのテキストを直接渡す。"
+    ],
+    "commands": [
+      "cp -r icm-architect ~/.claude/skills/",
+      "cp -r icm-architect ~/.agents/skills/"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>openai/mcpfs | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>openai/mcpfs</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-06（Trendshift 3位）</span>
+<a class="gh" href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="openai__mcpfs" data-repo="openai/mcpfs" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">MCPサーバーをLinux上のFUSEファイルシステムとして公開するRustツール</p>
+<h3>何ができるか</h3><ul><li>MCP ServerをFUSE（ユーザー空間ファイルシステム）経由でLinux上の読み取り専用ファイルシステムとしてマウントできる</li><li>vhost-user virtio-fsを使ってQEMUなどのVMM経由でLinux仮想マシンゲストにMCPサーバーをファイルシステムとして提供できる</li><li>マウントポイントにtools/、resources/、skills/ ディレクトリを公開し、ツールはBashスクリプトとして直接実行可能</li><li>複数のMCPサーバーを --server オプションで指定して同時にマウントできる</li><li>searchコマンドでマウントされたツール・リソースのカタログを検索できる</li><li>拡張属性（xattr）のuser.mcp.*配下でURI・MIMEタイプ・スキーマ情報を参照できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> MCP（Model Context Protocol）サーバーへのアクセスをLinuxのファイルシステム抽象化レイヤーで統一するという新しいアプローチが、AIエージェント開発者コミュニティの注目を集めていると考えられる。<span class="guess">推測</span> FUSEやvirtio-fsといった既存のカーネル技術をMCPと組み合わせることで、既存のUnixツールをそのままMCPツール呼び出しに再利用できる点も関心を引いている。OpenAIが公式に公開したデモプロジェクトである点も影響していると推測される。</p>
+<h3>どんな人に役立つか</h3><p>LinuxでMCPサーバーをファイル操作感覚で扱いたいシステム開発者や、仮想マシン環境でMCPを活用したいインフラエンジニア向けのツール。AIエージェントのツール・リソースをUnixファイルシステムとして統合したい用途に適している。ただし開発者向けデモであり、信頼できるサーバーのみでの使用が推奨される。</p>
+<h3>技術的なポイント</h3><ul><li>FUSE（Filesystem in Userspace）はユーザー空間でファイルシステムドライバを実装できるLinuxの仕組みで、カーネル改変なしにカスタムファイルシステムを作成できる</li><li>vhost-user virtio-fsはVMM（仮想マシンモニタ）とゲストOS間でファイルシステムを高効率で共有するためのLinuxの標準的な仕組み</li><li>Rustのcargoワークスペースでmcpfs・mcpfs-fusefs・mcpfs-virtiofs・mcpfs-vfs・mcpfs-ioctlの複数クレートに分割して構成されている</li><li>ベアラートークン認証はhttps://のURLにのみ送信する設計でセキュリティを確保しており、TLSバックエンドにはOpenSSLを使用している</li><li>リソースは最大30秒キャッシュされ、ツール呼び出し時にはサーバー側キャッシュをクリアする仕組みでデータ整合性を保っている</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンしてルートディレクトリに移動する（TLSに必要なCコンパイラ・pkg-config・OpenSSLヘッダを事前にインストールしておく）</li><li>`cargo build --workspace --locked --release` でリリースビルドを実行する</li><li>FUSEでマウントする場合は `mcpfs-fusefs mount &lt;server-url&gt; &lt;mountpoint&gt;` を実行する（フォアグラウンドで動作する）</li><li>使い終わったら `fusermount3 -u &lt;mountpoint&gt;` でアンマウントする</li><li>テストを実行する場合は `cargo test --workspace --locked` を使う（FUSEテストには /dev/fuse と fusermount3 が必要）</li></ol>
+<pre><code>cargo build --workspace --locked --release
+mcpfs-fusefs mount &lt;server-url&gt; &lt;mountpoint&gt;
+fusermount3 -u &lt;mountpoint&gt;
+mcpfs-virtiofs
+cargo test --workspace --locked</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-openai__mcpfs">2026-12-06</a>
+<span class="src trendshift">Trendshift 3位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>weavon/weavon | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📁</div><div>
+<h1>weavon/weavon</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-06（Trendshift 20位）</span>
+<a class="gh" href="https://github.com/weavon/weavon" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="weavon__weavon" data-repo="weavon/weavon" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Safe Rustで実装されたPandoc 3.13互換の全形式対応文書変換ツール</p>
+<h3>何ができるか</h3><ul><li>129の文書フォーマット間の変換をサポートし、Pandoc 3.13と99.93%の互換性を持つ。</li><li>TeXのインストール不要の組み込みPDFエンジン（PDF 1.7仕様）を搭載し、単体バイナリでPDF出力が可能。</li><li>Lua 5.4スクリプトおよびWebAssemblyサンドボックスフィルターによる拡張機能をサポートする。</li><li>LLM/RAG向けのテキストチャンキング機能と、weavon diffコマンドによるセマンティック差分生成が可能。</li><li>Pandocと比較して16〜50倍高速な変換速度を実現し、macOS ARM64で9.26 MBの単体バイナリとして動作する。</li><li>Python（pypandoc互換）・Node.js・WebAssemblyへのバインディングを提供し、アプリへの組み込みが容易。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Pandocは文書変換のデファクトスタンダードだが、Haskell製のため実行バイナリが大きく速度面でも課題があった。WeavonはそれをSafe Rustで再実装し、単体バイナリで同等機能を16〜50倍高速に提供するため注目されている。さらにRAGチャンキングやLSP/MCP対応など、LLM（大規模言語モデル）時代に対応した拡張機能を備えている点も評価されている。</p>
+<h3>どんな人に役立つか</h3><p>Pandocを既に利用している開発者・研究者・技術ライターが、パフォーマンス改善や単体バイナリのメリットを得たい場合に最適。また、pypandoc互換のPythonバインディングやNode.js/Wasmサポートにより、文書変換機能をアプリケーションに組み込みたい開発者にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>Safe Rustで実装されており、unsafeコードの使用が限定的でメモリ安全性が高い（ゼロコスト抽象化が特徴のRustの安全性を活用）。</li><li>WebAssembly（Wasm）サンドボックス内でフィルターを実行することで、安全な拡張機能の仕組みを実現している。</li><li>PyO3（RustとPythonをつなぐバインディングライブラリ）とNode-APIにより、PythonおよびNode.jsから利用できる多言語バインディングを提供。</li><li>citeproc（文献引用処理）とLua 5.4スクリプトエンジンを内蔵し、Pandocのフィルターパイプラインを再現している。</li></ul>
+<h3>試し方</h3>
+<ol><li>シェルインストールスクリプトを実行してWeavonをインストールする。</li><li>setup --as-pandocオプションを実行し、pandocコマンドをWeavonに向ける。</li><li>通常のPandoc形式で変換コマンドを実行する（例: Markdownを PDFに変換）。</li></ol>
+<pre><code>curl -fsSL https://weavon.dev/install.sh | sh
+weavon setup --as-pandoc
+weavon input.md -o output.pdf</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-weavon__weavon">2026-12-06</a>
+<span class="src trendshift">Trendshift 20位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

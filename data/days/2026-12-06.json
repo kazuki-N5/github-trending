@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-06",
+  "collectedAt": "2026-12-06T07:07:36+09:00",
+  "entries": [
+    {
+      "repo": "RinDig/icm-architect",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "MisaZhu/ewokos",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "A microkernel os for ARM, well ported on Raspberry Pi(s)",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openai/mcpfs",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "MCP Filesystem Tools",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "wrong-nebula/forma",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thesysdev/openui",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gamingwithhomie/larp",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ZiChuanLan/freebie-radar",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "keklick1337/silent-hill-pc",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "A from-scratch engine that plays Silent Hill",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Infisical/infisical",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "tyr0nsur/Darner",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mattpocock/skills",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "seeARMS/keystone",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "tarpetos/mimvox",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Lemxy/WinRust",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "weavon/weavon",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "murasamelabo/how-ad-works",
+        "source": "hatena",
+        "desc": "How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 22,
+        "sourceRank": 1
+      },
+      {
+        "repo": "old-pgmrs-will/MuseNewsPrompt",
+        "source": "hatena",
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 2
+      }
+    ]
+  }
+}

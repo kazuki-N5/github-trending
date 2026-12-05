@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemxy/WinRust | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔎</div><div>
+<h1>Lemxy/WinRust</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-06（Trendshift 19位）</span>
+<a class="gh" href="https://github.com/Lemxy/WinRust" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="lemxy__winrust" data-repo="Lemxy/WinRust" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">RustでWindowsシェルを丸ごと置き換えるツール群</p>
+<h3>何ができるか</h3><ul><li>タスクバーをネイティブなRust実装に置き換え、メモリ消費を大幅に削減する</li><li>ファイルマネージャーでフォルダ表示速度を標準エクスプローラより高速化する</li><li>NTFSファイルシステムの高速全文検索ツール（rust-search）を提供する</li><li>Win32ネイティブなタスクマネージャー（rtaskmgr-win32）でプロセス管理を行う</li><li>ディスク使用状況をツリーマップで可視化するディスクユーティリティを含む</li><li>ワンクリックインストーラーでエクスプレス・カスタムの2種類の導入方法を選べる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 標準Windowsツールの高メモリ使用量や低速なファイル操作に不満を持つユーザーに向け、Rustのゼロコストアブストラクション（実行時コストを発生させない抽象化）とWin32 API直接呼び出しによる軽量・高速な代替を提供する点が注目を集めていると考えられる。<span class="guess">推測</span> オールインワンのインストーラーで複数コンポーネントをまとめて導入できる手軽さも支持を集める要因と思われる。</p>
+<h3>どんな人に役立つか</h3><p>Windowsの標準シェルに不満があり、より軽量・高速な環境を求める中上級ユーザー向け。開発者やパワーユーザーがVMや予備PCで実験的に試す用途にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>RustでWin32 APIを直接呼び出すことで、ランタイムオーバーヘッドを最小化したネイティブアプリを実現している</li><li>Rustの所有権システムによりGC（ガベージコレクション）なしでメモリ安全性を保ちながらC/C++と同等の低レベル制御を行っている</li><li>NTFSのMFT（マスターファイルテーブル: ファイルシステムの索引）を直接読み込む方式でWindowsサーチより高速な検索を実現している</li><li>MIT / Apache-2.0 のデュアルライセンスでオープンソースとして公開されており、プラグイン追加のための開発者向け拡張機能も備えている</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHubリリースページからインストーラーexeをダウンロードする（コード署名なしのためSmartScreen警告が表示される場合がある）</li><li>READMEの推奨に従い、まずVMまたは予備PCでテストする</li><li>インストーラーを起動し、エクスプレス（基本構成）またはカスタム（コンポーネント個別選択）を選ぶ</li><li>「15分間試す」オプションを選ぶとインストールせずにタスクバーを一時的に体験できる</li><li>アンインストールはインストーラーの「Remove WinRust」オプションか、設定→インストール済みアプリから行う</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-lemxy__winrust">2026-12-06</a>
+<span class="src trendshift">Trendshift 19位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

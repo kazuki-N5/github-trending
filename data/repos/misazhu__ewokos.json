@@ -1,0 +1,38 @@
+{
+  "repo": "MisaZhu/ewokos",
+  "language": "C",
+  "readme": true,
+  "oneLiner": "ARM向け軽量マイクロカーネルOS（Raspberry Pi対応）",
+  "features": [
+    "マイクロカーネル設計でドライバやサービスをユーザー空間プロセスとして動作させ、カーネルの再ビルドなしに置き換えられる。",
+    "QEMU、Raspberry Pi（3/4/5）、x86、RISC-V、Qualcomm 8gen3、NVIDIA Jetson Orin Nanoなど多数のハードウェアに対応している。",
+    "OpenGL ES 2.0/EGL、Vulkan 1.0、OpenCL 1.2、CUDA互換のKUDA（独自GPU API層）を搭載し、GPU演算をサポートする。",
+    "X Windowシステム類似のGUI環境、ブラウザやエミュレータを含むデスクトップアプリが動作する。",
+    "AArch64でdlopenによるプラグインのランタイムロードをサポートし、W^X（書き込みと実行の排他）ページ権限でセキュリティを確保する。",
+    "POSIX互換サブセット・BSDソケット・軽量C++ STLを含むカスタムCライブラリ（libewoksys）を提供する。"
+  ],
+  "why": "推測: Linuxのフォークでなくゼロから実装されたマイクロカーネルOSはOS設計の学習教材として注目を集めやすい。推測: Raspberry PiやQEMUで手軽に試せる上、OpenGL・Vulkan・CUDAの動作確認まで行える完成度の高さが開発者の関心を引いている。エッジコンピューティング向けの軽量OSとしての実用的な展開可能性も評価されていると考えられる。",
+  "whoFor": "OS設計やマイクロカーネルの仕組みを学びたいコンピュータサイエンス学生や研究者に適している。Raspberry PiやQEMU上で動く軽量組み込みOSを探しているエンジニア、あるいはGPU・グラフィクスAPIのポーティングを試したい開発者にも有用だ。",
+  "tech": [
+    "マイクロカーネルアーキテクチャを採用し、カーネルはメモリ管理・スケジューリング・IPC（プロセス間通信）・割り込み処理のみを担当し、残りをユーザー空間サービスに委譲する。",
+    "AArch64（ARM 64ビット）・x86・RISC-Vなど複数の命令セットアーキテクチャに対応したポーティング層を持つ。",
+    "CUDA互換API（KUDA）をCPUフォールバック付きで提供し、GPUがない環境でも同一コードを実行できる。",
+    "ext3ルートファイルシステムを採用し、e2toolsとe2fsprogsでディスクイメージを生成してQEMU等にマウントする。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンし、gitサブモジュールを初期化する。",
+      "porting.qemu/systemディレクトリで make x を実行してビルドし、続けて make sd でルートファイルシステムイメージを作成する。",
+      "porting.qemu/kernelディレクトリで make を実行してカーネルをビルドする。",
+      "同ディレクトリで make run を実行してQEMU上でブートする。",
+      "ログイン情報: root/root、misa/misa、またはパスワードなしの guest が使える。"
+    ],
+    "commands": [
+      "git submodule update --init --recursive",
+      "make x",
+      "make sd",
+      "make",
+      "make run"
+    ]
+  }
+}

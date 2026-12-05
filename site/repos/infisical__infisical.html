@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infisical/infisical | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🤖</div><div>
+<h1>Infisical/infisical</h1>
+<div class="meta"><span>TypeScript</span>
+<span>初掲載 2026-12-06（Trendshift 13位）</span>
+<a class="gh" href="https://github.com/Infisical/infisical" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="infisical__infisical" data-repo="Infisical/infisical" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">シークレット・証明書・アクセス・AIエージェントを一元管理するオープンソースセキュリティプラットフォーム</p>
+<h3>何ができるか</h3><ul><li>アプリのシークレット（APIキーなどの秘密情報）をバージョン管理・ローテーション・動的生成など高度な機能付きで一元管理できる。</li><li>GitHubやGitLabなどのリポジトリや、コミット履歴からシークレットの漏洩をスキャンし、pre-commitフックで流出を未然に防げる。</li><li>内部・外部CA（認証局）に対応した証明書のライフサイクル管理（発行・更新・失効）をACME/EST/SCEPなどの標準プロトコルで行える。</li><li>暗号鍵の作成・ローテーション・インポート/エクスポートや、暗号化・署名・MAC演算をKMIPクライアントからも利用できるKMS（鍵管理サービス）機能を持つ。</li><li>データベース・SSH・Kubernetes・Active DirectoryへのJIT（Just-In-Time）アクセスやセッション録画などの特権アクセス管理（PAM）が利用できる。</li><li>AIエージェントが実際の認証情報を保持せずにAPIリクエストに資格情報を付与するAgent Vault機能を提供し、プロンプトインジェクションのリスクを低減する。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> シークレット管理・証明書管理・KMS・PAM・AIエージェント対応を1つのプラットフォームに統合している点が、類似ツールとの差別化要因として注目を集めていると思われる。MITライセンスのオープンソースでセルフホスト（自社サーバーへの導入）が可能なため、データを外部に出したくない企業にとっても採用しやすい。約695万ダウンロードという実績もあり、開発者コミュニティでの認知度が高まっている。</p>
+<h3>どんな人に役立つか</h3><p>シークレットや設定値の管理に課題を抱える開発者・DevOpsチーム、証明書や特権アクセスを扱うセキュリティ・コンプライアンスチーム、そしてAIエージェントに安全にAPI認証情報を渡したいチームに適している。セルフホストにも対応しており、オンプレミス環境が必要な組織にも有用である。</p>
+<h3>技術的なポイント</h3><ul><li>Docker（コンテナ仮想化ツール）とDocker Composeを使ったローカルセルフホスト環境の構築をサポートしている。</li><li>Kubernetesオペレーター（k8s上で動くカスタムコントローラー）を提供しており、Kubernetes環境での暗号化・シークレット同期が可能。</li><li>ACME・EST・SCEP・KMIPなどの業界標準プロトコルに対応し、既存のPKI（公開鍵基盤）や鍵管理システムと統合できる。</li><li>SSO・LDAP・SCIMによる認証・ユーザー管理統合と、AWS/GCP/Azure/OIDC/Kubernetesなど多様なマシン認証方式に対応している。</li><li>Node・Python・Go・Ruby・Java・.NET・PHP・Rust・C++向けのSDKとCLI・Kubernetes Operatorを提供し、幅広い開発環境から利用できる。</li></ul>
+<h3>試し方</h3>
+<ol><li>GitとDockerが事前にインストールされていることを確認する。</li><li>リポジトリをクローンしてディレクトリに移動し、環境変数ファイルをコピーしてDocker Composeで起動する。</li><li>起動後、http://localhost:80 にアクセスしてアカウントを作成する。</li></ol>
+<pre><code>git clone https://github.com/Infisical/infisical &amp;&amp; cd &quot;$(basename $_ .git)&quot; &amp;&amp; cp .env.example .env &amp;&amp; docker compose -f docker-compose.prod.yml up</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-infisical__infisical">2026-12-06</a>
+<span class="src trendshift">Trendshift 13位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

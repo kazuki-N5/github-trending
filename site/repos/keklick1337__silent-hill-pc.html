@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>keklick1337/silent-hill-pc | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎮</div><div>
+<h1>keklick1337/silent-hill-pc</h1>
+<div class="meta"><span>C++</span>
+<span>初掲載 2026-12-06（Trendshift 12位）</span>
+<a class="gh" href="https://github.com/keklick1337/silent-hill-pc" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="keklick1337__silent-hill-pc" data-repo="keklick1337/silent-hill-pc" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">PSゲーム『サイレントヒル』をPC/Android向けにゼロから再実装したエンジン</p>
+<h3>何ができるか</h3><ul><li>Windows・Linux・macOS・Androidで動作し、1999年発売のPS版サイレントヒルをプレイできる</li><li>OpenGL 3.3・Vulkan・SDL3 GPUの3種類のレンダラーを搭載し、Vulkanではレイトレーシング（光線追跡）も利用できる</li><li>コントローラー・キーボード・Androidタッチ操作に対応し、14言語のインターフェースを提供する</li><li>LuaスクリプトによるMODシステムを内蔵し、テクスチャ・モデル・サウンド・テキストの差し替えやゲームイベントへのフックが可能</li><li>プレイヤーが合法的に取得したディスクイメージを初回起動時に自動解析し、gamedata/フォルダにゲームデータを生成する</li><li>設定ファイルで画質プリセットやゲームルールをカスタマイズでき、オリジナルの挙動を維持したまま拡張できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> エミュレーターや逆コンパイルではなく、コミュニティ逆コンパイルプロジェクト「silent-hill-decomp」を参照しながら完全にスクラッチで書き直したという技術的な野心が注目を集めていると考えられる。<span class="guess">推測</span> GPL v3でオープンソース公開されており、ゲームエンジン実装やレトロゲーム移植技術に関心のある開発者・研究者の間で話題になっていると思われる。複数プラットフォームへの対応とLua MODシステムの実装は、ゲームアーキテクチャ設計の実践例としても価値がある。</p>
+<h3>どんな人に役立つか</h3><p>1999年発売のPS版サイレントヒルを所有しており、PC・モバイルで再プレイしたいユーザー向け。またゲームエンジンのスクラッチ実装・クロスプラットフォーム開発・レトロゲーム移植技術に興味のあるCS学生や開発者にも参考になる。</p>
+<h3>技術的なポイント</h3><ul><li>CMakeとNinja（高速ビルドツール）を用いたクロスプラットフォームC++プロジェクトとして構成されており、Linux・Windows・macOS・Androidに対応する</li><li>OpenGL 3.3・Vulkan・SDL3 GPUの抽象化レイヤーで描画バックエンドを切り替え可能で、Vulkanではハードウェアレイトレーシングも利用できる</li><li>サンドボックス化されたLuaスクリプトエンジンを内蔵しており、MODがゲームロジックのイベントにフックを仕掛けられる安全な拡張機構を提供する</li><li>2352バイトセクタ形式のディスクイメージ（.cue/.bin）を直接解析してゲームアセットをインポートするパイプラインを独自実装している</li></ul>
+<h3>試し方</h3>
+<ol><li>リリースページからパッケージを任意のフォルダに展開する</li><li>合法的に取得したディスクイメージ（.cueと.bin）を実行ファイルと同じフォルダに置くか、--imageオプションでパスを指定する</li><li>SilentHillPC（Windows: SilentHillPC.exe）を起動し、セットアップ画面で言語・レンダラー・画質プリセット・ディスプレイを選択する</li><li>初回起動時にディスクイメージの自動インポートが実行され、約2GBのgamedata/フォルダが生成される</li></ol>
+<pre><code>cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+cd build &amp;&amp; ./SilentHillPC --image &quot;/path/to/Silent Hill (v1.1).cue&quot;</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-keklick1337__silent-hill-pc">2026-12-06</a>
+<span class="src trendshift">Trendshift 12位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "repo": "openai/mcpfs",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "MCPサーバーをLinux上のFUSEファイルシステムとして公開するRustツール",
+  "features": [
+    "MCP ServerをFUSE（ユーザー空間ファイルシステム）経由でLinux上の読み取り専用ファイルシステムとしてマウントできる",
+    "vhost-user virtio-fsを使ってQEMUなどのVMM経由でLinux仮想マシンゲストにMCPサーバーをファイルシステムとして提供できる",
+    "マウントポイントにtools/、resources/、skills/ ディレクトリを公開し、ツールはBashスクリプトとして直接実行可能",
+    "複数のMCPサーバーを --server オプションで指定して同時にマウントできる",
+    "searchコマンドでマウントされたツール・リソースのカタログを検索できる",
+    "拡張属性（xattr）のuser.mcp.*配下でURI・MIMEタイプ・スキーマ情報を参照できる"
+  ],
+  "why": "推測: MCP（Model Context Protocol）サーバーへのアクセスをLinuxのファイルシステム抽象化レイヤーで統一するという新しいアプローチが、AIエージェント開発者コミュニティの注目を集めていると考えられる。推測: FUSEやvirtio-fsといった既存のカーネル技術をMCPと組み合わせることで、既存のUnixツールをそのままMCPツール呼び出しに再利用できる点も関心を引いている。OpenAIが公式に公開したデモプロジェクトである点も影響していると推測される。",
+  "whoFor": "LinuxでMCPサーバーをファイル操作感覚で扱いたいシステム開発者や、仮想マシン環境でMCPを活用したいインフラエンジニア向けのツール。AIエージェントのツール・リソースをUnixファイルシステムとして統合したい用途に適している。ただし開発者向けデモであり、信頼できるサーバーのみでの使用が推奨される。",
+  "tech": [
+    "FUSE（Filesystem in Userspace）はユーザー空間でファイルシステムドライバを実装できるLinuxの仕組みで、カーネル改変なしにカスタムファイルシステムを作成できる",
+    "vhost-user virtio-fsはVMM（仮想マシンモニタ）とゲストOS間でファイルシステムを高効率で共有するためのLinuxの標準的な仕組み",
+    "Rustのcargoワークスペースでmcpfs・mcpfs-fusefs・mcpfs-virtiofs・mcpfs-vfs・mcpfs-ioctlの複数クレートに分割して構成されている",
+    "ベアラートークン認証はhttps://のURLにのみ送信する設計でセキュリティを確保しており、TLSバックエンドにはOpenSSLを使用している",
+    "リソースは最大30秒キャッシュされ、ツール呼び出し時にはサーバー側キャッシュをクリアする仕組みでデータ整合性を保っている"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンしてルートディレクトリに移動する（TLSに必要なCコンパイラ・pkg-config・OpenSSLヘッダを事前にインストールしておく）",
+      "`cargo build --workspace --locked --release` でリリースビルドを実行する",
+      "FUSEでマウントする場合は `mcpfs-fusefs mount <server-url> <mountpoint>` を実行する（フォアグラウンドで動作する）",
+      "使い終わったら `fusermount3 -u <mountpoint>` でアンマウントする",
+      "テストを実行する場合は `cargo test --workspace --locked` を使う（FUSEテストには /dev/fuse と fusermount3 が必要）"
+    ],
+    "commands": [
+      "cargo build --workspace --locked --release",
+      "mcpfs-fusefs mount <server-url> <mountpoint>",
+      "fusermount3 -u <mountpoint>",
+      "mcpfs-virtiofs",
+      "cargo test --workspace --locked"
+    ]
+  }
+}

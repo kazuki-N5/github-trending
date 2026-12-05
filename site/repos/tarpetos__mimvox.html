@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tarpetos/mimvox | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎙️</div><div>
+<h1>tarpetos/mimvox</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-06（Trendshift 17位）</span>
+<a class="gh" href="https://github.com/tarpetos/mimvox" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="tarpetos__mimvox" data-repo="tarpetos/mimvox" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">自分の声をクローンして60以上の言語でTTS・動画吹き替えができる完全ローカルアプリ</p>
+<h3>何ができるか</h3><ul><li>自分の声をクローンし、60以上の言語でテキストを音声に変換（TTS）できる。</li><li>動画の音声を別の言語に自分の声でダビング（吹き替え）でき、元の音楽はそのまま保持される。</li><li>ドキュメントからオーディオブックを作成できる。</li><li>ローカルHTTP APIとMCPサーバーを提供し、外部プログラムやAIアシスタントから音声合成を呼び出せる。</li><li>OmniVoiceとRVCモデルを使ったボイストレーニング機能で、より精度の高い声のコピーを作れる。</li><li>ネイティブ英語アクセントオプションとウクライナ語アクセント補助機能を備えている。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 完全ローカルで動作しクラウドへデータを送信しないプライバシー重視の設計が、音声データの扱いに敏感なユーザーの関心を集めていると考えられる。<span class="guess">推測</span> AIを使った音声クローニング技術への一般的な関心の高まりに加え、ClaudeなどのAIアシスタントとMCP（Model Context Protocol）で連携できる点が開発者に注目されている可能性がある。<span class="guess">推測</span> Rustで書かれたことでパフォーマンスと安全性を重視するコミュニティからの関心も期待できる。</p>
+<h3>どんな人に役立つか</h3><p>自分の声でポッドキャストや動画ナレーションを作りたいコンテンツクリエイターや動画制作者、音声合成をアプリに組み込みたい開発者、プライバシーを重視しつつAI音声技術を試したいエンジニアに適している。</p>
+<h3>技術的なポイント</h3><ul><li>RustとCargoで開発されたデスクトップアプリで、高いパフォーマンスとメモリ安全性を持つ。</li><li>OmniVoice（ゼロショット音声合成）とRVC（Retrieval-based Voice Conversion、音声変換技術）モデルを使って声をクローンする。</li><li>NVIDIA GPU（CUDA）、AMD GPU（ROCm）、Apple Silicon（MPS）でGPUアクセラレーションをサポートし、CPUのみでも動作する。</li><li>NLLB-200（Meta製の多言語翻訳モデル）を使って60以上の言語間の翻訳と音声合成を実現している。</li><li>OpenAI互換の音声APIエンドポイントを提供するローカルHTTPサーバーを内蔵しており、既存のOpenAIクライアントライブラリがそのまま使える。</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHubの最新リリースページからOSに合ったインストーラ（Windows: setup.exe、macOS: .dmg、Linux: .AppImage または .deb）をダウンロードする。</li><li>Mimvoxを起動し、必要なコンポーネントを選択して「Run setup」を押すと、音声エンジンとモデルが自動的にインストールされる（約13〜33 GB）。</li><li>「Record」タブで自分の声を録音し、プリセットを選ぶか独自テキストを貼り付けて「Train」でボイスモデルを作成する。</li><li>「Speak」タブでテキストを入力して「Speak」ボタンを押すと、クローンした自分の声で音声が生成される。</li><li>ソースからビルドする場合は、リポジトリをクローンしてセットアップスクリプトを実行し、cargoでアプリをビルドする。</li></ol>
+<pre><code>git clone https://github.com/tarpetos/mimvox.git
+cd mimvox
+./setup.sh          # Linux and macOS
+.\setup.cmd         # Windows
+cd crates/desktop &amp;&amp; cargo run --release
+curl http://127.0.0.1:8765/v1/audio/speech -H &quot;Content-Type: application/json&quot; -d &#x27;{&quot;model&quot;: &quot;mimvox&quot;, &quot;voice&quot;: &quot;My voice&quot;, &quot;input&quot;: &quot;Hello! This is my own voice.&quot;}&#x27; -o hello.mp3</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-tarpetos__mimvox">2026-12-06</a>
+<span class="src trendshift">Trendshift 17位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

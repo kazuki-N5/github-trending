@@ -1,0 +1,29 @@
+{
+  "repo": "seeARMS/keystone",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "UniFi Protect向けの無料オープンソース仮想AIキー・AIポート",
+  "features": [
+    "自然言語や写真でカメラ映像をローカル検索できる「Find Anything」機能をCPU上で動作させる。",
+    "OllamaやLM Studio、OpenAI互換サーバーなどのビジョンモデルを使ってイベントの説明文を自動生成する。",
+    "仮想AIポートとして最大10台のHD ONVIFカメラ（Reolink・Amcrest等）に人物・車両・動物・荷物・音声のスマート検知を追加する。",
+    "顔認識・ライセンスプレート認識・音声文字起こし機能をオプションで有効化できる。",
+    "Home AssistantのWebhookとMQTT連携をサポートし、スマートホームと統合できる。"
+  ],
+  "why": "推測: Ubiquiti社の有料AI Key（約799ドル）とAI Port（約199ドル）の代替として既存ハードウェア上でローカル実行できるため、コスト削減の観点から注目されている。クラウドにデータを送信せずローカルモデルで動作するためプライバシー保護の面でも評価されている。推測: 高価な専用デバイスを購入せずに同等のAI機能を得られる点が、UniFi Protectユーザーの間で広く支持されている。",
+  "whoFor": "UniFi Protectを利用しているホームオートメーション愛好家や、高価なAI KeyやAI Portの代替を探しているユーザーに最適。ReoLinkやAmcrestなどの汎用ONVIFカメラにAI検知機能を追加したい方にも適している。",
+  "tech": [
+    "OllamaやLM StudioなどのOpenAI互換ローカルLLMサーバーを使って映像解析・キャプション生成を行う（LLM＝大規模言語モデル）。",
+    "ONVIFプロトコル（IPカメラの標準規格）対応カメラをScryptedと連携させ、UniFi Protectに仮想AIポートとして接続する。",
+    "Intel OpenVINO/VA-API・NVIDIA CUDA・AMD MIGraphX・Apple CoreMLなど複数のGPUバックエンドに対応し、ハードウェアアクセラレーションを活用できる。",
+    "ポート8088のローカルステータスダッシュボードで動作状況を確認でき、Home Assistant OS・Docker Compose・Proxmox LXC・macOS Homebrew等多様な環境にインストール可能。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Home Assistant OS、Docker Compose、Proxmox LXC、Debian/Ubuntu、Unraid、macOS Homebrewの中から自分の環境に合ったインストール方法を選ぶ。",
+      "インストール後、ブラウザでポート8088のローカルステータスダッシュボードにアクセスして動作を確認する。",
+      "Protect 7.4以降の場合、各カメラの「Basic Understanding」設定で使用する機能を有効化する。"
+    ],
+    "commands": []
+  }
+}

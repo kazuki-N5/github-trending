@@ -1,0 +1,38 @@
+{
+  "repo": "gamingwithhomie/larp",
+  "language": "HLSL",
+  "readme": true,
+  "oneLiner": "Xbox SeriesタイトルをWindows上で動かすD3D12互換レイヤー",
+  "features": [
+    "マウス・キーボード操作およびDualSense/DualShock 4コントローラーのネイティブサポートにより、様々な入力デバイスで操作できる。",
+    "内蔵MODローダーを通じてカスタムMODを読み込み、ゲーム体験を拡張できる。",
+    "HDR10出力をサポートし、対応ディスプレイで高品質な映像表現が可能。",
+    "9言語対応のUIを備え、多言語環境でも利用しやすい。",
+    "`larp zip-logs`コマンドでログを自動収集し、バグ報告を簡単に行える。",
+    "Windows（NVIDIA/AMD向け）およびLinux/Proton向けのビルドを提供し、複数の環境に対応している。"
+  ],
+  "why": "推測: Xbox Seriesタイトルを自己所有のコピーでPCプレイしたいユーザーの需要から注目を集めていると思われる。推測: 公式PC版が存在しないタイトルをGPL-3.0ライセンスのオープンソースで実現している点が、互換レイヤー技術に関心を持つコミュニティの関心を引いていると考えられる。コミュニティによる継続的な機能追加（コントローラー対応、HDR、MODローダーなど）が進んでいる点も評価されている。",
+  "whoFor": "Xbox Seriesゲームを自己所有のコピーでPC上にてプレイしたいユーザーや、D3D12互換レイヤー・グラフィックスAPI変換技術に興味を持つ開発者・研究者向け。ゲームのMOD開発者にとっても内蔵MODローダーを活用する場として有用。",
+  "tech": [
+    "HLSLシェーダーを用いたD3D12（DirectX 12）互換レイヤーとして実装されており、Xbox Series向けのグラフィックス命令をWindows PC上で実行できる形に変換する。",
+    "コアロジックはRustで記述されており、Windows 10/11 x64環境向けにビルドされる。RustはC/C++に近い性能を持つシステムプログラミング言語。",
+    "NVIDIA GPUでは初回セットアップ時に`nv-profile`コマンドでシェーダーヒープサイズを設定するなど、GPUベンダーごとの固有最適化が含まれている。",
+    "ビルドにはRust、Visual Studio 2022 C++ビルドツール、Windows SDKが必要で、`configure.cmd`でゲームパスを設定する構成管理の仕組みを持つ。"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubのReleasesページからFULL版zipをダウンロードし、任意のフォルダに展開する。",
+      "`configure.cmd`を実行して、自己所有ゲームのフォルダパスを設定する。",
+      "VRAMに応じて`series-s.cmd`（低VRAM向け）または`series-x.cmd`（高VRAM向け）でゲームを起動する。",
+      "NVIDIA GPUを使用している場合は、初回のみ`nv-profile`コマンドを実行してシェーダーヒープサイズを設定する。",
+      "ラップトップで内蔵グラフィックスも搭載している場合は、Windowsのグラフィックス設定でこのアプリを「高パフォーマンス」に設定する。"
+    ],
+    "commands": [
+      "configure.cmd",
+      "series-s.cmd",
+      "series-x.cmd",
+      "nv-profile",
+      "larp zip-logs"
+    ]
+  }
+}

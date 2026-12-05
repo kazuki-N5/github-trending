@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RinDig/icm-architect | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🛠️</div><div>
+<h1>RinDig/icm-architect</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-06（Trendshift 1位）</span>
+<a class="gh" href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="rindig__icm-architect" data-repo="RinDig/icm-architect" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">フォルダ構造でエージェントアーキテクチャを設計するスキル</p>
+<h3>何ができるか</h3><ul><li>Buildモードでは、説明文からICMワークスペース（エージェントが動作するフォルダ構造）を自動生成する。</li><li>Restructureモードでは、既存のフォルダ・リポジトリ・Vaultを分析してICM形式に再構築する。</li><li>ファイルをcatalog・contract・factory・product・deadの5種に分類し、移行計画を提案してから実行する。</li><li>Pipeline・Record library・Knowledge bundle・Context map・System mapの5つの構造パターンを組み合わせて使える。</li><li>「ウォークテスト」で品質を保証する。記憶を持たないエージェントがファイルだけで作業できるかを検証する手法。</li><li>Claude Code・Codex・Gemini CLIなど複数のエージェントに対応したスキルとしてインストールできる。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> マルチエージェントシステムを単一エージェントで実現できる軽量なアーキテクチャとして注目されている。プレーンなフォルダとMarkdownだけで実装されるためベンダーロックインがなく、どのLLMエージェントでも利用できる点が評価されている。ICMの手法はarXivに論文（2603.16021）として公開されており、学術的な裏付けがある点も関心を集めている。</p>
+<h3>どんな人に役立つか</h3><p>LLMエージェントを使ってワークフローを自動化したい開発者や、複雑なプロジェクトをエージェントフレンドリーな形に整理したいエンジニア・リサーチャーに向いている。Claude CodeやCodex、Gemini CLIなどのエージェントを業務に活用している人が対象。</p>
+<h3>技術的なポイント</h3><ul><li>ICM（Interpretable Context Methodology）という手法を採用しており、フォルダの番号でシーケンス（順序）を、フォルダ階層でスコープ（文脈の範囲）を表現する。</li><li>エントリーファイルとしてAGENTS.mdを使用し、プレーンなMarkdownとフォルダ構造のみで実装されるためツール非依存。</li><li>Python 3スクリプトでリンクチェック・グラフ表示・インデックス生成・引用検証などのユーティリティ機能を提供する。</li><li>SKILL.mdにメソッドを記述する形式で、Claude Code（~/.claude/skills/）やCodex・Gemini CLI（~/.agents/skills/）など複数の環境で動作する。</li></ul>
+<h3>試し方</h3>
+<ol><li>icm-architectフォルダをエージェントのスキルディレクトリにコピーする（Claude Codeなら~/.claude/skills/、Codex・Gemini CLIなら~/.agents/skills/）。</li><li>Claude appsの場合はzipファイルとしてアップロードしてインストールする。</li><li>その他のモデルにはicm-architectフォルダ全体またはSKILL.mdのテキストを直接渡す。</li></ol>
+<pre><code>cp -r icm-architect ~/.claude/skills/
+cp -r icm-architect ~/.agents/skills/</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-rindig__icm-architect">2026-12-06</a>
+<span class="src trendshift">Trendshift 1位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gamingwithhomie/larp | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎮</div><div>
+<h1>gamingwithhomie/larp</h1>
+<div class="meta"><span>HLSL</span>
+<span>初掲載 2026-12-06（Trendshift 8位）</span>
+<a class="gh" href="https://github.com/gamingwithhomie/larp" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="gamingwithhomie__larp" data-repo="gamingwithhomie/larp" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Xbox SeriesタイトルをWindows上で動かすD3D12互換レイヤー</p>
+<h3>何ができるか</h3><ul><li>マウス・キーボード操作およびDualSense/DualShock 4コントローラーのネイティブサポートにより、様々な入力デバイスで操作できる。</li><li>内蔵MODローダーを通じてカスタムMODを読み込み、ゲーム体験を拡張できる。</li><li>HDR10出力をサポートし、対応ディスプレイで高品質な映像表現が可能。</li><li>9言語対応のUIを備え、多言語環境でも利用しやすい。</li><li>`larp zip-logs`コマンドでログを自動収集し、バグ報告を簡単に行える。</li><li>Windows（NVIDIA/AMD向け）およびLinux/Proton向けのビルドを提供し、複数の環境に対応している。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Xbox Seriesタイトルを自己所有のコピーでPCプレイしたいユーザーの需要から注目を集めていると思われる。<span class="guess">推測</span> 公式PC版が存在しないタイトルをGPL-3.0ライセンスのオープンソースで実現している点が、互換レイヤー技術に関心を持つコミュニティの関心を引いていると考えられる。コミュニティによる継続的な機能追加（コントローラー対応、HDR、MODローダーなど）が進んでいる点も評価されている。</p>
+<h3>どんな人に役立つか</h3><p>Xbox Seriesゲームを自己所有のコピーでPC上にてプレイしたいユーザーや、D3D12互換レイヤー・グラフィックスAPI変換技術に興味を持つ開発者・研究者向け。ゲームのMOD開発者にとっても内蔵MODローダーを活用する場として有用。</p>
+<h3>技術的なポイント</h3><ul><li>HLSLシェーダーを用いたD3D12（DirectX 12）互換レイヤーとして実装されており、Xbox Series向けのグラフィックス命令をWindows PC上で実行できる形に変換する。</li><li>コアロジックはRustで記述されており、Windows 10/11 x64環境向けにビルドされる。RustはC/C++に近い性能を持つシステムプログラミング言語。</li><li>NVIDIA GPUでは初回セットアップ時に`nv-profile`コマンドでシェーダーヒープサイズを設定するなど、GPUベンダーごとの固有最適化が含まれている。</li><li>ビルドにはRust、Visual Studio 2022 C++ビルドツール、Windows SDKが必要で、`configure.cmd`でゲームパスを設定する構成管理の仕組みを持つ。</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHubのReleasesページからFULL版zipをダウンロードし、任意のフォルダに展開する。</li><li>`configure.cmd`を実行して、自己所有ゲームのフォルダパスを設定する。</li><li>VRAMに応じて`series-s.cmd`（低VRAM向け）または`series-x.cmd`（高VRAM向け）でゲームを起動する。</li><li>NVIDIA GPUを使用している場合は、初回のみ`nv-profile`コマンドを実行してシェーダーヒープサイズを設定する。</li><li>ラップトップで内蔵グラフィックスも搭載している場合は、Windowsのグラフィックス設定でこのアプリを「高パフォーマンス」に設定する。</li></ol>
+<pre><code>configure.cmd
+series-s.cmd
+series-x.cmd
+nv-profile
+larp zip-logs</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-06.html#d-gamingwithhomie__larp">2026-12-06</a>
+<span class="src trendshift">Trendshift 8位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
