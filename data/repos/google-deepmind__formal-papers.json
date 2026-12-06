@@ -1,0 +1,38 @@
+{
+  "repo": "google-deepmind/formal-papers",
+  "language": "Lean",
+  "readme": true,
+  "oneLiner": "AIが生成した数学・CS論文のLean 4形式証明コレクション",
+  "features": [
+    "数学・コンピュータサイエンス論文をLean 4で機械検証可能な形式に変換したものを公開している。",
+    "未証明の重要定理を`@[megatheorem]`タグで明示し、依存する結果も追跡できる仕組みを持つ。",
+    "共通の補題・定義を再利用できる共有ライブラリ「PaperLib」を提供し、形式化の重複作業を減らす。",
+    "`lake exe axioms`や`#print axioms`コマンドで各論文の公理依存関係を確認できる。",
+    "論文ごとに独立したLakeパッケージとして管理され、疎なクローンで必要な論文だけ取得できる。"
+  ],
+  "why": "推測: AI（大規模言語モデル）を使って論文の自動形式化（autoformalization）を大規模に行う試みとして注目されている。未証明の仮定を明示的なタグで管理し、ライブラリの成熟とともに段階的に排除できる設計は、AI生成コードの信頼性管理として新しいモデルを示している。",
+  "whoFor": "定理証明支援系（Lean 4）や形式検証に興味のある研究者・学生向け。数学論文の内容をコンピュータで厳密に検証したい人や、AI駆動の自動形式化技術を研究・活用したい人にも有用。",
+  "tech": [
+    "Lean 4とビルドツールLakeを使って定理証明・ライブラリ管理を行う。",
+    "Mathlib・TauCeti・cslib・cslib-frontierなどの既存Lean 4ライブラリの上に構築されている。",
+    "未証明定理はLeanのprivate axiomとして実装し、証明が完成次第axiomを除去できる設計になっている。",
+    "Python 3.10以上で動くスクリプトでPaperLibのトピック別検索が可能。",
+    "elan（Leanツールチェーンマネージャー）でLeanのバージョン管理を行う。"
+  ],
+  "tryIt": {
+    "steps": [
+      "elanをインストールしてLean 4の環境を準備する。",
+      "`formal-papers-2024`リポジトリを対象論文（例: `arxiv/2407.14091`）だけ疎なクローンで取得する。",
+      "`lake exe cache get`でビルドキャッシュを取得する。",
+      "`lake build`でビルドし、証明が通ることを確認する。",
+      "PaperLibを使う場合は`formal-papers`をクローンして`scripts/bootstrap.sh`を実行し、`scripts/search_paper_lib.py`で検索する。"
+    ],
+    "commands": [
+      "lake exe cache get",
+      "lake build",
+      "lake exe axioms",
+      "lake exe runLinter",
+      "python scripts/search_paper_lib.py --topics Analysis"
+    ]
+  }
+}

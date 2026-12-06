@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BetterDB-inc/monitor | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>BetterDB-inc/monitor</h1>
+<div class="meta"><span>TypeScript</span>
+<span>初掲載 2026-12-07（Trendshift 13位）</span>
+<a class="gh" href="https://github.com/BetterDB-inc/monitor" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="betterdb-inc__monitor" data-repo="BetterDB-inc/monitor" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">ValkeyとRedisを対象にしたリアルタイム監視・スローログ分析ツール</p>
+<h3>何ができるか</h3><ul><li>スローログ・コマンドパターン・クライアント活動・レイテンシの履歴データを保持・分析できる</li><li>Valkey 8.x専用のCOMMANDLOG、クラスタースロット統計、スレッド別I/Oメトリクスを取得できる</li><li>MONITORキャプチャセッションによるホットキー追跡とクラスタートポロジー・スロットビューを表示できる</li><li>異常検知・キー分析・セマンティックキャッシュインテリジェンスなどProプラン機能が早期アクセス中は無料で使える</li><li>ベクター検索とOpenTelemetryトレース取り込みによるAIオブザーバビリティに対応している</li><li>MCPサーバー（60ツール）・Prometheusエンドポイント（100以上のメトリクス）・REST APIなど豊富な連携手段を提供している</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> ValkeyはRedisから派生した新興OSSで、専用のモニタリングツールがまだ少ないため注目されている。<span class="guess">推測</span> スローログや異常検知、AIオブザーバビリティまで統合した総合的な監視ツールであり、早期アクセス期間中はProプランも無料で試せることから関心が高まっているとみられる。</p>
+<h3>どんな人に役立つか</h3><p>ValkeyまたはRedisをプロダクション環境でキャッシュ・DBとして運用しているバックエンドエンジニアやSRE（サイト信頼性エンジニア）に役立つ。クラスター構成での性能問題をトラブルシュートしたい人や、AIワークロードのキャッシュ観測を行いたい人にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>TypeScript製のpnpmワークスペース構成で、フロントエンドとバックエンドを一つのリポジトリで統合管理している</li><li>ストレージバックエンドとしてメモリ・PostgreSQL・Turso・SQLiteを選択でき、用途に応じて切り替えられる</li><li>PrometheusエンドポイントとOTLP（OpenTelemetry Protocol）エクスポートに対応し、既存の監視基盤と統合できる</li><li>オープンコアモデルを採用しており、コア機能はMITライセンス、商用機能はproprietaryディレクトリに分離されている</li><li>SSHトンネルやTLS/mTLS（双方向TLS認証）をサポートし、オフライン署名JWTによるエアギャップ環境でのライセンス検証も可能</li></ul>
+<h3>試し方</h3>
+<ol><li>Node.js 20以上がインストールされた環境を用意する</li><li>以下のnpxコマンドを実行してモニターを起動する</li><li>ブラウザで http://localhost:3001 を開いてダッシュボードを確認する</li></ol>
+<pre><code>npx @betterdb/monitor</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-07.html#d-betterdb-inc__monitor">2026-12-07</a>
+<span class="src trendshift">Trendshift 13位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "repo": "okimesem1983/blender-ai-mcp-addon",
+  "language": "",
+  "readme": true,
+  "oneLiner": "BlenderにAIアシスタントとMCPサーバーを組み込む多機能アドオン",
+  "features": [
+    "チャットでBlenderのシーンを操作・編集できる会話型AIアシスタントを提供する。",
+    "OpenAI・Claude・Gemini・Ollamaなど複数のLLMプロバイダーに対応している。",
+    "オブジェクト作成・マテリアル設定・スクリプト実行など21種類のシーンツールを搭載している。",
+    "マネージャー・ワーカー・レビュアーに役割分担したエージェントチームモードで複雑なタスクを実行できる。",
+    "Streamable HTTPによる認証付きMCPサーバーを内蔵し、外部クライアントからBlenderを操作できる。",
+    "Poly Haven・Sketchfab・Poly Pizzaといったアセットサービスと連携できる。"
+  ],
+  "why": "推測: BlenderへのAI統合需要が高まる中、単一のアドオンで多様なLLMプロバイダーへの接続・MCP対応・マルチエージェントワークフローをまとめて実現している点が注目を集めている。外部のMCPクライアント（OpenCodeなど）からBlenderを制御できる仕組みは、AI駆動の3Dワークフロー自動化として新しいアプローチといえる。",
+  "whoFor": "BlenderをPythonスクリプトや自動化ツールと組み合わせて使いたい3Dクリエイターやエンジニア向け。AIを使ったモデリングやシーン管理の効率化を試したい人、またはMCPを通じてBlenderを外部エージェントから操作したい開発者にも適している。",
+  "tech": [
+    "Blender 4.2以上のPython APIである`bpy`を使ってBlender内部を操作する。",
+    "MCP（Model Context Protocol）のStreamable HTTP方式で認証付きサーバーを実装している。",
+    "OpenAI・Anthropic Claude・Google Gemini・Ollama・OpenRouterなど複数のLLMエンドポイントに対応している。",
+    "タスクは逐次実行され、ブロック時に1回だけ修正を試みるフォールバック機構を持つ。"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubのReleasesページから`mcp-for-blender-pro.zip`をダウンロードする（Windows x64向け）。",
+      "Blenderの環境設定（Preferences）のExtensionsメニューからZIPファイルをインストールする。",
+      "アドオンを有効化し、3Dビューポートのサイドバーに表示されるMCP Proパネルを開く。",
+      "使用するLLMプロバイダーを選択し、APIキーなどの接続情報とモデルを設定する。",
+      "チャット欄でBlenderへの指示を入力するか、Studioウィンドウを開いて作業する。"
+    ],
+    "commands": []
+  }
+}

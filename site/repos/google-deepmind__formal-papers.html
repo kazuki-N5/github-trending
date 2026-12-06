@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>google-deepmind/formal-papers | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧮</div><div>
+<h1>google-deepmind/formal-papers</h1>
+<div class="meta"><span>Lean</span>
+<span>初掲載 2026-12-07（Trendshift 18位）</span>
+<a class="gh" href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="google-deepmind__formal-papers" data-repo="google-deepmind/formal-papers" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AIが生成した数学・CS論文のLean 4形式証明コレクション</p>
+<h3>何ができるか</h3><ul><li>数学・コンピュータサイエンス論文をLean 4で機械検証可能な形式に変換したものを公開している。</li><li>未証明の重要定理を`@[megatheorem]`タグで明示し、依存する結果も追跡できる仕組みを持つ。</li><li>共通の補題・定義を再利用できる共有ライブラリ「PaperLib」を提供し、形式化の重複作業を減らす。</li><li>`lake exe axioms`や`#print axioms`コマンドで各論文の公理依存関係を確認できる。</li><li>論文ごとに独立したLakeパッケージとして管理され、疎なクローンで必要な論文だけ取得できる。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> AI（大規模言語モデル）を使って論文の自動形式化（autoformalization）を大規模に行う試みとして注目されている。未証明の仮定を明示的なタグで管理し、ライブラリの成熟とともに段階的に排除できる設計は、AI生成コードの信頼性管理として新しいモデルを示している。</p>
+<h3>どんな人に役立つか</h3><p>定理証明支援系（Lean 4）や形式検証に興味のある研究者・学生向け。数学論文の内容をコンピュータで厳密に検証したい人や、AI駆動の自動形式化技術を研究・活用したい人にも有用。</p>
+<h3>技術的なポイント</h3><ul><li>Lean 4とビルドツールLakeを使って定理証明・ライブラリ管理を行う。</li><li>Mathlib・TauCeti・cslib・cslib-frontierなどの既存Lean 4ライブラリの上に構築されている。</li><li>未証明定理はLeanのprivate axiomとして実装し、証明が完成次第axiomを除去できる設計になっている。</li><li>Python 3.10以上で動くスクリプトでPaperLibのトピック別検索が可能。</li><li>elan（Leanツールチェーンマネージャー）でLeanのバージョン管理を行う。</li></ul>
+<h3>試し方</h3>
+<ol><li>elanをインストールしてLean 4の環境を準備する。</li><li>`formal-papers-2024`リポジトリを対象論文（例: `arxiv/2407.14091`）だけ疎なクローンで取得する。</li><li>`lake exe cache get`でビルドキャッシュを取得する。</li><li>`lake build`でビルドし、証明が通ることを確認する。</li><li>PaperLibを使う場合は`formal-papers`をクローンして`scripts/bootstrap.sh`を実行し、`scripts/search_paper_lib.py`で検索する。</li></ol>
+<pre><code>lake exe cache get
+lake build
+lake exe axioms
+lake exe runLinter
+python scripts/search_paper_lib.py --topics Analysis</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-07.html#d-google-deepmind__formal-papers">2026-12-07</a>
+<span class="src trendshift">Trendshift 18位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

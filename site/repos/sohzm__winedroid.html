@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sohzm/winedroid | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>sohzm/winedroid</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-07（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/sohzm/winedroid" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="sohzm__winedroid" data-repo="sohzm/winedroid" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Android APKをOS起動なしにWeb・Linux・macOS・Windows上で動かす実験的互換レイヤー</p>
+<h3>何ができるか</h3><ul><li>Android APKファイルをAndroid OS不要で直接実行できる</li><li>DEXバイトコード（Androidアプリの実行形式）を解釈・実行しAndroidフレームワークの動作を再現する</li><li>Skiaレンダリングエンジンを使ってアプリのUIを描画する</li><li>デスクトップ版ではCranelift JIT（実行時コンパイル）により高速実行が可能</li><li>WebAssembly（Wasm）ビルドによりブラウザ上でも動作する</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Wine（WindowsアプリをLinuxで動かす仕組み）のAndroid版という斬新なアプローチが注目を集めている。ブラウザ上でAndroidアプリを動かせるライブデモも話題になっており、モバイル・デスクトップの境界を崩す試みとして関心を集めている。</p>
+<h3>どんな人に役立つか</h3><p>AndroidアプリをPCやブラウザで動かしたい開発者・研究者向け。モバイルアプリのデスクトップポーティングやテスト自動化に関心があるエンジニア、またはAndroid内部構造を学びたい人にも向く。</p>
+<h3>技術的なポイント</h3><ul><li>RustでDEXバイトコードを直接解釈・実行するインタープリタを実装している</li><li>デスクトップ向けにはCranelift（RustベースのJITコンパイラ）でネイティブコードに変換して高速化する</li><li>WebAssembly（Wasm）ビルドにはEmscriptenを使い、ブラウザ上での動作を実現している</li><li>Skiaグラフィックスライブラリでレンダリングし、LinuxではX11またはWaylandセッションを利用する</li></ul>
+<h3>試し方</h3>
+<ol><li>最新のstable版Rustツールチェーンとネイティブのビルドツール（C/C++）をインストールする</li><li>Linuxの場合はpkg-config・FreeType・Fontconfigの開発パッケージを追加インストールし、X11またはWaylandセッションを用意する</li><li>cargo build --release --locked --bin winedroidでビルドする</li><li>ビルドしたバイナリにAPKファイルのパスを引数として渡して実行する</li></ol>
+<pre><code>cargo build --release --locked --bin winedroid
+scripts/build_web.sh
+scripts/validate.sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-07.html#h-sohzm__winedroid">2026-12-07 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>13 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

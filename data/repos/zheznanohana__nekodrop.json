@@ -1,0 +1,30 @@
+{
+  "repo": "zheznanohana/nekodrop",
+  "language": "C++",
+  "readme": true,
+  "oneLiner": "WindowsノートPC内蔵Wi-FiカードでAirDropを使えるようにするアプリ",
+  "features": [
+    "内蔵Wi-Fiカードのみを使ってWindowsでApple AirDropのファイル送受信ができる（USBドングル・仮想マシン・Mac不要）",
+    "同時モード（Concurrent mode）により、インターネット接続を維持したままAirDropを使える",
+    "AirDropのほか、Android MTA v2・Xiaomi・Google Quick Share・Huawei Share・LocalSendなど複数のファイル転送プロトコルに対応している",
+    "ユーザーモードドライバーを採用しており、Windowsのセキュアブートを無効化せずに動作する",
+    "エクスプローラー右クリックメニューからの送信・レーダービュー・ドラッグ&ドロップなど使いやすいUI機能を備えている"
+  ],
+  "why": "推測: MacやiPhone専用と思われがちなAirDropがWindowsの内蔵Wi-Fiカードで動くという意外性と実用性から注目されている。推測: USBドングルや仮想マシン不要でセキュアブートも無効化不要という敷居の低さと、Intel AX201で約53 MB/sという実用的な転送速度を達成している点が話題の一因とみられる。",
+  "whoFor": "WindowsとiPhone・Macが混在する環境でファイルを手軽にやり取りしたいユーザーに役立つ。Intel・Realtek RTL8852CE・MediaTek MT7902などの対応Wi-Fiカードを搭載したノートPCユーザーが主な対象で、特に追加ハードウェアなしにAirDropを使いたい人に適している。",
+  "tech": [
+    "C++で実装されたユーザーモードドライバーにより、カーネルモードドライバーやセキュアブート無効化なしでWi-Fiカードを制御している",
+    "内蔵Wi-Fiカードを「同時モード」で動作させることで、通常のWi-Fiインターネット接続とピアツーピアのAirDrop通信を1枚のカードで並行実行している",
+    "Intel・Realtek RTL8852CE・MediaTek MT7902など複数のWi-Fiチップセット向けに個別対応を実装しており、5段階（Diamond〜Bronze）の互換性評価表を公開している",
+    "Apple AirDropプロトコルを始め、Android MTA v2・Google Quick Share・Huawei Shareなど複数の近距離ファイル転送プロトコルを単一アプリに統合している"
+  ],
+  "tryIt": {
+    "steps": [
+      "対応Wi-Fiカードを搭載したWindows 10 2004以降またはWindows 11（x64）のPCを用意する",
+      "万が一に備え、インストール前にWindowsの復元ポイントを作成しておく",
+      "GitHubリリースページからインストーラーをダウンロードして実行する",
+      "問題が発生した場合は付属のロールバックユーティリティで元の状態に戻せる"
+    ],
+    "commands": []
+  }
+}

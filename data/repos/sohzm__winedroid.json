@@ -1,0 +1,34 @@
+{
+  "repo": "sohzm/winedroid",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "Android APKをOS起動なしにWeb・Linux・macOS・Windows上で動かす実験的互換レイヤー",
+  "features": [
+    "Android APKファイルをAndroid OS不要で直接実行できる",
+    "DEXバイトコード（Androidアプリの実行形式）を解釈・実行しAndroidフレームワークの動作を再現する",
+    "Skiaレンダリングエンジンを使ってアプリのUIを描画する",
+    "デスクトップ版ではCranelift JIT（実行時コンパイル）により高速実行が可能",
+    "WebAssembly（Wasm）ビルドによりブラウザ上でも動作する"
+  ],
+  "why": "推測: Wine（WindowsアプリをLinuxで動かす仕組み）のAndroid版という斬新なアプローチが注目を集めている。ブラウザ上でAndroidアプリを動かせるライブデモも話題になっており、モバイル・デスクトップの境界を崩す試みとして関心を集めている。",
+  "whoFor": "AndroidアプリをPCやブラウザで動かしたい開発者・研究者向け。モバイルアプリのデスクトップポーティングやテスト自動化に関心があるエンジニア、またはAndroid内部構造を学びたい人にも向く。",
+  "tech": [
+    "RustでDEXバイトコードを直接解釈・実行するインタープリタを実装している",
+    "デスクトップ向けにはCranelift（RustベースのJITコンパイラ）でネイティブコードに変換して高速化する",
+    "WebAssembly（Wasm）ビルドにはEmscriptenを使い、ブラウザ上での動作を実現している",
+    "Skiaグラフィックスライブラリでレンダリングし、LinuxではX11またはWaylandセッションを利用する"
+  ],
+  "tryIt": {
+    "steps": [
+      "最新のstable版Rustツールチェーンとネイティブのビルドツール（C/C++）をインストールする",
+      "Linuxの場合はpkg-config・FreeType・Fontconfigの開発パッケージを追加インストールし、X11またはWaylandセッションを用意する",
+      "cargo build --release --locked --bin winedroidでビルドする",
+      "ビルドしたバイナリにAPKファイルのパスを引数として渡して実行する"
+    ],
+    "commands": [
+      "cargo build --release --locked --bin winedroid",
+      "scripts/build_web.sh",
+      "scripts/validate.sh"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "repo": "bilalgursen/liquid-glass",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "バネ物理演算とWebGL2でガラス屈折エフェクトを実現したオープンソースのReactコンポーネント集",
+  "features": [
+    "ボタン・タブ・スライダー・ダイアログなど20種類以上のUIコントロールをガラス風デザインで提供する",
+    "WebGL2によるリアルタイムレンズ屈折エフェクトで、背景コンテンツが歪んで透けて見える",
+    "バネ物理演算（スプリングフィジクス）によるなめらかなアニメーションが全コンポーネントに組み込まれている",
+    "shadcn/ui互換のCLIでワンコマンドインストール、またはソースをコピーして使えるゼロ依存設計も選べる",
+    "AIコーディングエージェント向けにllms.txtとnpx skillsインターフェースが用意されている"
+  ],
+  "why": "推測: AppleのvisionOSやmacOS 26で注目された「Liquid Glass」デザインのオープンソース実装として関心を集めている。WebGL2でガラス屈折を忠実に再現した技術的完成度が高く評価されており、Reactエコシステムで手軽に利用できる点も普及を後押ししているとみられる。AIエージェント向けのスキルやllms.txtも同梱し、AI時代の開発スタイルにも対応している。",
+  "whoFor": "モダンなガラス風UIをReactアプリに組み込みたいフロントエンド開発者に向いている。コンポーネントのソースをそのままコピーして使う設計のため、外部依存を最小限に抑えたいプロジェクトにも適している。React 19とTailwind CSS v4を採用したプロジェクトが前提条件となる。",
+  "tech": [
+    "WebGL2でリアルタイムにレンズ屈折エフェクトをレンダリングしており、背景が実際に歪んで見える",
+    "React 19とTailwind CSS v4を使って構築されており、@/エイリアスが必要",
+    "一部コンポーネントは@ui-sdk/coreと@ui-sdk/reactパッケージに依存している",
+    "shadcn/ui互換のレジストリ形式で配布されており、npx shadcnコマンドで追加できる",
+    "ViteでビルドされCloudflare Pagesでホスティングされており、英語・トルコ語の多言語対応もある"
+  ],
+  "tryIt": {
+    "steps": [
+      "React 19とTailwind CSS v4が設定されたプロジェクトを用意する（@/エイリアスの設定も必要）",
+      "shadcn CLIコマンドでコンポーネントをインストールする",
+      "コンポーネントをimportしてJSX内で使用する"
+    ],
+    "commands": [
+      "npx shadcn@latest add https://liquidglass.onemorethink.dev/r/liquid-glass.json",
+      "import { GlassButton } from '@/components/liquid-glass'"
+    ]
+  }
+}

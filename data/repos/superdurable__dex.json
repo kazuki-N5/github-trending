@@ -1,0 +1,37 @@
+{
+  "repo": "superdurable/dex",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "AIエージェント向けの軽量な耐久実行（Durable Execution）プラットフォーム",
+  "features": [
+    "クラッシュやデプロイをまたいでワークフローを継続実行できる",
+    "オブジェクトストレージ（S3等）のみで動作し、DBやメッセージキューが不要",
+    "各ステップの結果を保存して再開するため、コードの再実行（リプレイ）が不要",
+    "AIモデルやツール呼び出しをステップとして保存し、耐久性のあるエージェントを構築できる",
+    "400以上のコネクタ（Stripe・Gmailなど）とストリームによるリアルタイム出力をサポートしている",
+    "Dex WebでステップのI/Oを可視化し、過去の任意の地点から再実行するタイムトラベルが可能"
+  ],
+  "why": "推測: リプレイ不要かつ外部依存サービスなしという設計が、AIエージェント普及期の軽量インフラとして注目されている。シングルバイナリ（約22MB）で動作し、スタンバイによる高可用性も備えている。iWFのオリジナル作者によるフォークという経緯も信頼性の裏付けとして注目を集めている。",
+  "whoFor": "AIエージェントや長時間ワークフローを構築する開発者向け。クラッシュやネットワーク障害を意識せずビジネスロジックに集中したいチームや、既存のTemporalやiWFに依存コストを感じているエンジニアに向く。",
+  "tech": [
+    "Rustで実装されたシングルバイナリ（約22MB）として動作し、外部依存サービスが不要",
+    "ローカルキャッシュにRocksDB（高速KVストア）、永続化にオブジェクトストレージへのコマンドログを使用する",
+    "バックグラウンドでスナップショットをアップロードし、スタンバイが約11秒以内に引き継ぐ高可用構成を実現している",
+    "Python・Go・TypeScript・Rust・JavaのSDKを提供し、多言語から利用できる"
+  ],
+  "tryIt": {
+    "steps": [
+      "Homebrewでdexcliをインストールする",
+      "dexcli devコマンドでローカルのDex ServerとDex Webを起動する",
+      "docs.superdurable.ioのQuick Startを参照して最初のFlowを作成・実行する"
+    ],
+    "commands": [
+      "brew install superdurable/tap/dexcli",
+      "dexcli dev",
+      "pip install dex-python-sdk",
+      "go get github.com/superdurable/dex/sdk-go@latest",
+      "npm install @superdurable/dex",
+      "cargo add dex-sdk"
+    ]
+  }
+}
