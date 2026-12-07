@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zhojyu/nedo | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>zhojyu/nedo</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-08（Trendshift 19位）</span>
+<a class="gh" href="https://github.com/zhojyu/nedo" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="zhojyu__nedo" data-repo="zhojyu/nedo" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">ニューラルネットワークによる変形可能物体（布・弾性体）シミュレータ</p>
+<h3>何ができるか</h3><ul><li>衣服・多層ガーメント・体積弾性体など多様な変形可能素材のシミュレーションに対応</li><li>人体モーションへのガーメント追従やFrankaロボットによる折り畳みなど複雑な相互作用を再現</li><li>RTX 4090で98分・自己教師あり50万ステップ学習済みの事前学習チェックポイントを提供</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> ニューラルネットワークを用いた高精度・高速な変形可能物体シミュレーションはコンピュータグラフィックスやロボティクス研究で注目領域であり、学術論文と実装を同時に公開したことで研究者コミュニティの関心を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>コンピュータグラフィックス・布シミュレーション・物理ベースアニメーションを研究・開発する研究者やエンジニア向け。ガーメントシミュレーションやキャラクターアニメーションの高速化に取り組む開発者にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>Python・CUDA 12・YAMLシーン設定とニューラルネットワーク（.pt チェックポイント）による推論実装</li><li>CUDAグラフを用いたソルバー高速化と衝突検出（BVH・DAT）・縫合エネルギーを含むモジュール設計</li></ul>
+<h3>試し方</h3>
+<ol><li>NVIDIA GPU（CUDA 12）環境でCondaを使って環境を構築する</li><li>サンプルデータと事前学習済みチェックポイントをダウンロードする</li><li>任意のシーン設定で推論を実行し、レンダリングスクリプトで動画を生成する</li></ol>
+<pre><code>conda env create -f environment.yml &amp;&amp; conda activate nedo
+python infer.py --config examples/configs/two-layers.yaml --weights checkpoints/2026-12-05.pt --output outputs/two-layers
+python render.py outputs/two-layers</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-08.html#d-zhojyu__nedo">2026-12-08</a>
+<span class="src trendshift">Trendshift 19位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

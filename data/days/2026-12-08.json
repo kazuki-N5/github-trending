@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-08",
+  "collectedAt": "2026-12-08T07:07:31+09:00",
+  "entries": [
+    {
+      "repo": "larpcity/larp",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lukasz-madon/awesome-remote-job",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "MiniMax-AI/MFlashKV",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thesysdev/openui",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "bilalgursen/liquid-glass",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ibelick/skills",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Making things with agents.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "TomorrowX6/AliceHub",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "AliceSoft System 1–4 多平台原生启动器",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "xikhar/pixelcore",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "zhojyu/nedo",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Minglink/dsh-jailbreak-workflow",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness (dsh-workflow-lite 0.11.0): canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+        "source": "hatena",
+        "desc": "Independent PHOTON reconstruction and .photon tools.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 8,
+        "sourceRank": 1
+      },
+      {
+        "repo": "frkcn/terminal-app",
+        "source": "hatena",
+        "desc": "Run native macOS apps inside a terminal pane",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 5,
+        "sourceRank": 2
+      },
+      {
+        "repo": "nekomimianko/vlm-judged-pen-trace",
+        "source": "hatena",
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      },
+      {
+        "repo": "yzrkbys/burn-inspector",
+        "source": "hatena",
+        "desc": "Local-first inspector & cleanser for subtle horizontal chromatic stripes / generation burn in AI images (WebGPU, Electron)",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 4
+      }
+    ]
+  }
+}

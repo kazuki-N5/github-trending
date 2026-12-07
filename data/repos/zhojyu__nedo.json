@@ -1,0 +1,29 @@
+{
+  "repo": "zhojyu/nedo",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "ニューラルネットワークによる変形可能物体（布・弾性体）シミュレータ",
+  "features": [
+    "衣服・多層ガーメント・体積弾性体など多様な変形可能素材のシミュレーションに対応",
+    "人体モーションへのガーメント追従やFrankaロボットによる折り畳みなど複雑な相互作用を再現",
+    "RTX 4090で98分・自己教師あり50万ステップ学習済みの事前学習チェックポイントを提供"
+  ],
+  "why": "推測: ニューラルネットワークを用いた高精度・高速な変形可能物体シミュレーションはコンピュータグラフィックスやロボティクス研究で注目領域であり、学術論文と実装を同時に公開したことで研究者コミュニティの関心を集めていると考えられる。",
+  "whoFor": "コンピュータグラフィックス・布シミュレーション・物理ベースアニメーションを研究・開発する研究者やエンジニア向け。ガーメントシミュレーションやキャラクターアニメーションの高速化に取り組む開発者にも適している。",
+  "tech": [
+    "Python・CUDA 12・YAMLシーン設定とニューラルネットワーク（.pt チェックポイント）による推論実装",
+    "CUDAグラフを用いたソルバー高速化と衝突検出（BVH・DAT）・縫合エネルギーを含むモジュール設計"
+  ],
+  "tryIt": {
+    "steps": [
+      "NVIDIA GPU（CUDA 12）環境でCondaを使って環境を構築する",
+      "サンプルデータと事前学習済みチェックポイントをダウンロードする",
+      "任意のシーン設定で推論を実行し、レンダリングスクリプトで動画を生成する"
+    ],
+    "commands": [
+      "conda env create -f environment.yml && conda activate nedo",
+      "python infer.py --config examples/configs/two-layers.yaml --weights checkpoints/2026-12-05.pt --output outputs/two-layers",
+      "python render.py outputs/two-layers"
+    ]
+  }
+}

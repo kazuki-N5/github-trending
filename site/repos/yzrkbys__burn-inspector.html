@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yzrkbys/burn-inspector | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🖼️</div><div>
+<h1>yzrkbys/burn-inspector</h1>
+<div class="meta">
+<span>初掲載 2026-12-08（はてなブックマーク 4位）</span>
+<a class="gh" href="https://github.com/yzrkbys/burn-inspector" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="yzrkbys__burn-inspector" data-repo="yzrkbys/burn-inspector" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AI生成画像の水平色縞バンディングをローカルで検出・除去するWebGPU製ツール</p>
+<h3>何ができるか</h3><ul><li>WebGPUコンピュートシェーダーによる高速処理（1672×941で約160ms）で、エッジを保護しながらYCbCr空間でバイラテラルフィルタリングを適用</li><li>動画（MP4/WebM/MOV）のフレーム単位検査と全フレームクリーンアップ、WebCodecsによるH.264エンコードで音声も保持</li><li>オプションでOllama上のMolmo 3を使ったAIローカル深部除去に対応し、顔・テキスト保護マスクで重要部分を温存</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> AI画像生成ツールの普及にともない、生成物に現れる水平色縞バンディングが品質問題として認識され始めており、完全ローカルで動作するプライバシー重視の修正ツールとして注目されていると考えられる。WebGPUとWebCodecsを組み合わせた最新Web技術の活用も関心を集める要因だろう。</p>
+<h3>どんな人に役立つか</h3><p>AI画像生成ツールを使うクリエイターや、生成画像・動画の品質改善を求めるデジタルアーティストに向いている。画像をサーバーに送りたくないプライバシー重視のユーザーや、ElectronアプリをmacOSで手軽に使いたい方にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>WebGPUコンピュートシェーダーとCPU Web Workerのフォールバックで、ブラウザとElectronの両環境で動作</li><li>依存ライブラリゼロのカスタムMP4マクサーとWebCodecsでH.264エンコードを実現し、ffmpegがあれば元音声もロスレス保持</li></ul>
+<h3>試し方</h3>
+<ol><li>依存パッケージをインストールしてWebアプリとして起動する</li><li>ブラウザでhttp://127.0.0.1:4187を開き、画像または動画をドロップして検査・クリーンアップする</li></ol>
+<pre><code>npm install &amp;&amp; npm start
+npm run build:mac</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-08.html#h-yzrkbys__burn-inspector">2026-12-08 はてブ</a>
+<span class="src hatena">はてなブックマーク 4位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

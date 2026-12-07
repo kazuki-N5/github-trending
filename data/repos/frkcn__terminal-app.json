@@ -1,0 +1,27 @@
+{
+  "repo": "frkcn/terminal-app",
+  "language": "",
+  "readme": true,
+  "oneLiner": "ターミナルのペイン内でネイティブmacOSアプリをそのまま動かせるSwift製ツール",
+  "features": [
+    "Calculator、TextEdit、VS Codeなど任意のmacOSアプリをターミナルペインで実行し、マウス・キーボード・スクロールも完全対応",
+    "AIエージェントやスクリプトからスクリーンショット取得・UIコントロール操作・テキスト入力などを自動化できるCLIを提供",
+    "Rex、Ghostty、kittyの各ターミナルに対応し、Electronを一切使わないネイティブSwift実装"
+  ],
+  "why": "推測: AIエージェントがターミナルからGUIアプリを直接操作できるというユニークなアプローチが注目を集めていると考えられる。CGVirtualDisplayなどmacOSのプライベートAPIを活用した実装の珍しさと、エージェント自動化との親和性の高さが開発者の興味を引いているのだろう。",
+  "whoFor": "ターミナル中心のワークフローでmacOSアプリを操作したいエンジニアや、Claude CodeなどのAIエージェントにGUIアプリを自動操作させたい開発者に向いている。RexやGhosttyユーザーが特に恩恵を受けられる。",
+  "tech": [
+    "CGVirtualDisplay（CoreGraphicsプライベートAPI）で不可視の仮想ディスプレイを生成し、各ペインを独立した画面として管理",
+    "Kittyグラフィックスプロトコル・ScreenCaptureKit・Accessibility APIを組み合わせて描画と入力ルーティングを実現"
+  ],
+  "tryIt": {
+    "steps": [
+      "インストールスクリプトまたはHomebrewでインストールする",
+      "terminal-app openコマンドでアプリを起動する"
+    ],
+    "commands": [
+      "curl -fsSL https://raw.githubusercontent.com/frkcn/terminal-app/main/scripts/install.sh | sh",
+      "terminal-app open Calculator"
+    ]
+  }
+}

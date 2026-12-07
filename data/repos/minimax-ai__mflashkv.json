@@ -1,0 +1,27 @@
+{
+  "repo": "MiniMax-AI/MFlashKV",
+  "language": "C++",
+  "readme": true,
+  "oneLiner": "GPUカーネルからNVMe SSDへ直接4KiBブロックアクセスできるアクセラレータライブラリ",
+  "features": [
+    "CUDAウォープがRoCEv2 RC QPを経由してNVMeに直接I/Oを発行（Hopper以降対応）",
+    "AscendアクセラレータからUDMAキューを通じたNVMe直接アクセスもサポート",
+    "mflashkv_target.ko カーネルモジュールでNVMeコントローラーを専有・制御"
+  ],
+  "why": "MiniMax AIが発表した論文（docs/MFlashKV-MiniMax.pdf）に基づく実装で、AI推論時のKVキャッシュをGPUからSSDへ低遅延でオフロードする用途が注目されている。推測: LLMのKVキャッシュ管理が大規模推論の課題となっている中、GPU⇔SSD間の帯域を最大化するアプローチとして研究者・インフラエンジニアの関心を集めていると考えられる。",
+  "whoFor": "大規模LLM推論インフラを構築するMLエンジニアやシステムプログラマに向いている。特にGPUメモリが不足する長文コンテキスト処理でSSDをKVキャッシュストレージとして活用したい場面に有効。",
+  "tech": [
+    "NVIDIA DOCA GPUNetIOによるGPUからのRDMA直接I/O（CUDA Hopper必須）",
+    "NVMeコントローラーをLinuxカーネルドライバから切り離し専有する独自ターゲットモジュール"
+  ],
+  "tryIt": {
+    "steps": [
+      "CUDA / DOCA 3.4（CUDAの場合）またはCANN / ACLSHMEM（Ascendの場合）をセットアップする",
+      "make -j cuda DEPTH=256 でビルドし、mflashkv_target.ko をロードしてターゲットを初期化する"
+    ],
+    "commands": [
+      "make -j cuda DEPTH=256",
+      "make target TRANSPORT=verbs"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "repo": "larpcity/larp",
+  "language": "HLSL",
+  "readme": true,
+  "oneLiner": "Xbox Series タイトルをWindows上でD3D12で動かす互換レイヤー",
+  "features": [
+    "11言語ローカライズ対応・マウス＆キーボードコントロール（F10エディタ付き）",
+    "DLSS / FSR / フレーム生成オプション対応",
+    "mods/ フォルダによるMODローダー機能を内蔵"
+  ],
+  "why": "推測: Xbox Series 専用タイトルをPC（Windows）で動かすという需要は根強く、GPL-3.0でソースが公開されたことで改造・検証が容易になった点が注目を集めていると考えられる。VIctoryをベースに多言語対応やコントローラーサポートが追加された完成度の高さも評価されている。",
+  "whoFor": "Xbox Series タイトルのPC移植に興味がある自作PC・ゲームMOD愛好家や、互換レイヤーの実装を学びたいグラフィクスプログラマーに向いている。ゲームファイルは別途自前で用意する必要がある。",
+  "tech": [
+    "Direct3D 12 / DXGI を介したXbox Series グラフィクスAPIの再実装",
+    "Rust + Visual Studio 2022 C++ Build Tools でビルドするクロスコンパイル構成"
+  ],
+  "tryIt": {
+    "steps": [
+      "Releases ページから FULL zip をダウンロードして展開する",
+      "configure.cmd を実行してゲームフォルダを指定し、series-s.cmd または series-x.cmd で起動する"
+    ],
+    "commands": [
+      "configure.cmd",
+      "series-x.cmd"
+    ]
+  }
+}

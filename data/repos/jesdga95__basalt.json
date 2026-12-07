@@ -1,0 +1,29 @@
+{
+  "repo": "jesdga95/basalt",
+  "language": "C++",
+  "readme": true,
+  "oneLiner": "NVIDIA Blackwell GPU向けに最適化したローカルLLM推論エンジン",
+  "features": [
+    "VRAM不足のエキスパート部分をシステムRAMにオフロードしてMoEモデルを大規模に実行",
+    "OpenAI互換およびAnthropic互換APIサーバーを提供し既存ツールとの統合が容易",
+    "PDF・テキスト・画像・動画入力に対応し、投機的デコードによる高速化も利用可能"
+  ],
+  "why": "推測: NVIDIA Blackwellアーキテクチャ（DGX SparkやRTX Spark）向けに特化したローカル推論エンジンとして、新世代GPUを所有するユーザーが大規模モデルをローカルで動かしたいニーズに応える点が注目されていると考えられる。",
+  "whoFor": "NVIDIA BlackwellのGPUを持つ開発者やLLM愛好者向け。DGX Sparkユーザーや、クラウドAPIを使わずに大規模言語モデルをローカル実行したい人に適している。",
+  "tech": [
+    "C++とCUDA（CUDA 13）でBlackwellアーキテクチャ向けに最適化し、CMakeとNinjaでビルド",
+    "MoEモデルのエキスパートをシステムRAMにオフロードするVRAM超過対応の推論実装"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubリリースページから事前ビルドアーカイブをダウンロードする（またはソースからビルドする）",
+      "Pythonの依存パッケージをインストールし、Hugging Faceからモデルファイルをダウンロードする",
+      "basalt_config.jsonを設定してサーバーを起動する"
+    ],
+    "commands": [
+      "pip install -r requirements.txt",
+      "hf download jesdga/Qwen3.8-Flash-Next-Basalt Qwen3.8-FN-NVFP4-DQ6_K.basalt --local-dir models",
+      "bin/basalt serve --config basalt_config.json"
+    ]
+  }
+}

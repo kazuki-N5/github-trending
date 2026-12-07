@@ -1,0 +1,27 @@
+{
+  "repo": "Minglink/dsh-jailbreak-workflow",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "LLMの安全性研究向けジェイルブレイクプロンプトをビジュアル設計するワークフローツール",
+  "features": [
+    "React Flowベースのキャンバスエディタでプロンプトフローを視覚的に設計できる",
+    "DeepSeek Harness、Claude Code、OpenAI Codex、Grokなど複数のAIホストに対応",
+    "ワークフローをSKILL.mdとしてエクスポートし、スタンドアロンのスキルとして再利用可能"
+  ],
+  "why": "推測: LLMの安全性評価やアライメント境界の研究に特化したビジュアルツールの需要が高まっており、複数AIホストへの対応と共有ストレージ機能が研究者の注目を集めていると考えられる。MCP（Model Context Protocol）を活用したプラグイン設計が最新のLLMエコシステムにフィットしている点も関心を集める要因だろう。",
+  "whoFor": "AIの安全性研究者や、授権された範囲でLLMのレッドチーミング・整合性評価を行うエンジニアを対象とする。複数のAIプラットフォームを横断して安全性テストのワークフローを管理したい研究チームに特に有用。",
+  "tech": [
+    "React FlowとSSE（Server-Sent Events）によるリアルタイムキャンバスUI",
+    "MCPサーバー（stdio）経由でAIホストと連携し、ワークフローをプランプロンプトへコンパイル"
+  ],
+  "tryIt": {
+    "steps": [
+      "Claude Codeにプラグインとして追加する",
+      "スタンドアロンのスタジオモードで起動して試す"
+    ],
+    "commands": [
+      "claude mcp add jailbreak-workflow -- npx -y @minglink/dsh-jailbreak-workflow mcp",
+      "npx -y @minglink/dsh-jailbreak-workflow studio"
+    ]
+  }
+}

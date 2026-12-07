@@ -1,0 +1,27 @@
+{
+  "repo": "nekomimianko/vlm-judged-pen-trace",
+  "language": "",
+  "readme": true,
+  "oneLiner": "VLMの判断を使ってマンガ画像を自然なペン描線のベクターデータへ変換するパイプライン",
+  "features": [
+    "決定論的トレーサーがスケルトン化とスプライン近似で下書きの線を生成し、VLMエージェントが判断ファイル（ops.json）を書いて最終クリーンアップを指示",
+    "CLIP STUDIO PAINT用の.clipファイルを出力し、ラスター塗りつぶし・ベクター主線・オーバードロー線を別レイヤーで生成",
+    "バッチ処理スクリプトでフォルダ全体を並列処理でき、品質メトリクスのCSVも自動生成"
+  ],
+  "why": "マンガのデジタルトレース作業はこれまで手作業が多かったが、VLM（視覚言語モデル）が座標ではなく意味的な判断のみを下すというハイブリッドアプローチが新しい。Claude Code用のスキルファイルが同梱されており、AIエージェントとの連携を前提にした設計が注目点となっている。",
+  "whoFor": "マンガや線画のベクタートレース作業を効率化したいイラストレーターや漫画家、またはAIエージェントを使った画像処理パイプラインに興味のあるエンジニアに向いている。CLIP STUDIO PAINTユーザーに特に有用。",
+  "tech": [
+    "scikit-imageによるスケルトン化とOpenCVによるレイヤー分離後、スプライン近似で制御点の少ない滑らかな曲線を生成",
+    "VLMはops.jsonに操作指示のみを書き、座標は書かない設計で確定的なapply_ops.pyが最終出力を生成"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンし、仮想環境を作成して依存ライブラリをインストールする",
+      "trace_v3.pyで線をトレースし、ops.jsonを書いてapply_ops.pyで最終出力を生成する"
+    ],
+    "commands": [
+      "python -m pip install -r requirements.txt",
+      "python v3/trace_v3.py input.png -o out/job && python v3/apply_ops.py out/job out/job/ops.json"
+    ]
+  }
+}

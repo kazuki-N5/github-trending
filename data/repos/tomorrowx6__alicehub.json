@@ -1,0 +1,27 @@
+{
+  "repo": "TomorrowX6/AliceHub",
+  "language": "C",
+  "readme": true,
+  "oneLiner": "AliceSoft System 1〜4ゲームをAndroid・iOS・Switch・Linuxで動かすOSSランチャー",
+  "features": [
+    "System 1〜4を自動判別して対応エンジン（system3-sdl2 / xsystem35 / xsystem4）を切り替え",
+    "ZIP / RAR / 7z / ISO / MDF からのゲームインポートとセーブデータのバックアップ・移行",
+    "翻訳パッチ・MODの適用とワンクリック元ファイル復元に対応"
+  ],
+  "why": "推測: AliceSoft の旧作ゲームをスマートフォンやNintendo Switchでプレイしたいという需要に応えた希少なOSSプロジェクトとして注目されている。SDL2ベースのマルチプラットフォーム設計と翻訳パッチ対応が、非英語圏のユーザーにも支持されている要因と考えられる。",
+  "whoFor": "AliceSoft の旧作ゲームを所持しており、Android・iOS・Nintendo Switch・Linuxでプレイしたいレトロゲームファンに向いている。ゲームファイルは別途自前で用意する必要がある。",
+  "tech": [
+    "SDL2を共通バックエンドとしてAndroid / iOS / Switch / Linux向けにネイティブビルドを実現",
+    "xsystem4・system3-sdl2・xsystem35 の3エンジンをゲームフォルダの内容で自動選択"
+  ],
+  "tryIt": {
+    "steps": [
+      "対象プラットフォーム向けパッケージ（APK / IPA / NROなど）をリリースページからダウンロードしてインストールする",
+      "アプリを起動してゲームフォルダまたはアーカイブをインポートし、ゲームを選んで起動する"
+    ],
+    "commands": [
+      "adb install AliceHub.apk",
+      "adb push GameFolder /sdcard/AliceHub/games/"
+    ]
+  }
+}

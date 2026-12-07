@@ -1,0 +1,27 @@
+{
+  "repo": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+  "language": "",
+  "readme": true,
+  "oneLiner": "富士通PHOTON論文の独立実装：GGUFモデルを.photonバンドルに変換して推論する",
+  "features": [
+    "GGUFテキストモデルを.photonバンドルへ変換し、テンソルの再量子化なしに元の重みを保持",
+    "CPU・CUDA・Metal（Apple Silicon）・Vulkanに対応したクロスプラットフォーム推論エンジン",
+    "ストリーミングレスポンス対応のチャットインターフェースとシングルプロンプトモードを搭載"
+  ],
+  "why": "富士通AIラボが発表したPHOTON論文（ACL 2026）の実装として、研究者やエンジニアがローカル環境で試せる独立実装が注目されている。公式ではなく有志によるリビルド版という点が、オープンソースコミュニティへの貢献として評価されていると考えられる。",
+  "whoFor": "PHOTONの推論技術をローカル環境で検証したいAI研究者や、GGUFモデルをPHOTON形式で動かしてみたいエンジニア向け。実験的なα版のため、動作検証や貢献に興味あるコントリビューターにも適している。",
+  "tech": [
+    "Python 3.11+とC/C++17で実装し、llama.cppの固定リビジョンをバックエンドに使用",
+    "PyTorchまたはネイティブバックエンドでヒエラルキー重みを較正し、元のGGUF重みは変更しない設計"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンし、仮想環境を作成してllama.cppをビルドする",
+      "build.pyでPhotonCoreをビルドし、shino-engineでGGUFを変換してチャットする"
+    ],
+    "commands": [
+      "python build.py --llama-source ../llama.cpp --llama-lib ../llama.cpp/build/bin",
+      "./shino-engine chat <bundle.photon>"
+    ]
+  }
+}
