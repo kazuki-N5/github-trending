@@ -1,0 +1,36 @@
+{
+  "repo": "samox73/jotter",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "ターミナルで動くJupyterノートブックTUI（vim操作・インラインプロット対応）",
+  "features": [
+    "`.ipynb` ファイルをターミナルから開き・編集・実行でき、Jupyter形式のまま保存する",
+    "matplotlibの図をターミナル内にインライン表示し、LaTeXをTeX環境なしでレンダリングする",
+    "vim風のキーバインドとNeovimの埋め込みに対応したモーダルセルエディタを備える",
+    "virtualenv・uv・conda・pixiなどの仮想環境を自動検出してJupyterカーネルに接続する",
+    "アトミック保存・自動保存・クラッシュ回復など、データ安全性の仕組みを持つ",
+    "Jupytextのパーセント形式（`.py`スクリプト）でノートブックを保存しgit差分を最小化できる"
+  ],
+  "why": "推測: Jupyterノートブックをブラウザなしでターミナルから使いたいというニーズに応えており、vim操作とインラインプロット表示を両立した点が注目を集めていると考えられる。Rustで実装されているためキーストローク遅延が非常に低く、快適な操作感が評価されている可能性がある。",
+  "whoFor": "ターミナル環境でデータサイエンスや機械学習を行うエンジニアや研究者に向いている。vim/Neovimを使い慣れた開発者がJupyterノートブックを快適に操作したい場合に特に有用で、SSHリモート環境での作業にも適している。",
+  "tech": [
+    "Rustで実装されており、非常に低いキーストローク遅延を実現している",
+    "ターミナルグラフィクスにkitty graphics protocol・sixel・iTerm2プロトコルを使ってインライン画像を描画する",
+    "LaTeXをTeX環境なしで独自にレンダリングし、数式表示をターミナル内で行う",
+    "`src/percent.rs` でjupytext互換のパーセント形式（`.py`スクリプト形式）を再実装し、出力をgit管理から除外できる"
+  ],
+  "tryIt": {
+    "steps": [
+      "`cargo install jotter-tui --locked` でインストールする（uv: `uv tool install jotter-tui`、Nix: `nix run github:samox73/jotter`でも可）",
+      "コードを実行するにはJupyterカーネルが必要なので `pip install ipykernel` でプロジェクト環境に用意する",
+      "`jotter notebook.ipynb` でノートブックを開き、`?` キーでキーバインド一覧を確認する"
+    ],
+    "commands": [
+      "cargo install jotter-tui --locked",
+      "nix run github:samox73/jotter -- notebook.ipynb",
+      "uv tool install jotter-tui",
+      "pip install ipykernel",
+      "jotter notebook.ipynb"
+    ]
+  }
+}

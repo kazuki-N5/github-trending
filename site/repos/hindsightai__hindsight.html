@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hindsightai/hindsight | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧠</div><div>
+<h1>hindsightai/hindsight</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-09（Trendshift 2位）</span>
+<a class="gh" href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="hindsightai__hindsight" data-repo="hindsightai/hindsight" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">エージェントが経験から学び続けるオープンソースのメモリシステム</p>
+<h3>何ができるか</h3><ul><li>retain（保存）・recall（想起）・reflect（熟考）の3操作でエージェントにメモリを付与できる</li><li>セマンティック・キーワード・グラフ・時系列の4戦略を並列実行し、相互ランク融合で検索結果を統合する</li><li>関連する事実をバックグラウンドで自動統合し、新しい証拠が来ると信念（belief）を上書きではなく更新する</li><li>ユーザー・エージェント・プロジェクト単位で隔離できる「バンク（bank）」に記憶を格納する</li><li>Claude Code・Cursor・LangGraph など60以上のコーディングエージェントやフレームワークと連携できる</li><li>PII（個人情報）やシークレットを45パターンで検出・削除するMemory Defenseポリシーを備える</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> LongMemEvalベンチマークで最先端の成績を報告し、バージニア工科大学とThe Washington Postが独立して再現したことで注目を集めた。コーディングエージェントが急増するなか、エージェントに「過去の文脈を覚え続ける」能力を手軽に追加できる点が評価されている。</p>
+<h3>どんな人に役立つか</h3><p>AIエージェントや対話システムを開発するエンジニアで、ユーザーごとに記憶を持たせたいケースに役立つ。LangGraphやOpenAI Agents SDKなど既存フレームワークをそのまま使いながら永続メモリを追加したい場合にも適している。</p>
+<h3>技術的なポイント</h3><ul><li>ストレージにPostgreSQLとpgvector（ベクトル検索拡張）を使い、埋め込み・グラフ・全文検索を一つのDBで実現している</li><li>独自の小型モデル（0.8B・114M・112M）を用意しており、LLM呼び出し回数を減らすDecision Modelとして機能する</li><li>BM25（キーワード検索）とベクトル検索を相互ランク融合（Reciprocal Rank Fusion）で統合し、クロスエンコーダーで再ランク付けする</li><li>MCP（Model Context Protocol）サーバーを内蔵しており、コーディングエージェントからretain/recall/reflectをツールとして呼び出せる</li><li>Docker・Kubernetes（Helm）・ベアメタル（pip）・埋め込み（in-process）など複数のデプロイ形態をサポートする</li></ul>
+<h3>試し方</h3>
+<ol><li>Dockerでサーバーを起動する（APIはポート8888、UIはポート9999）</li><li>Pythonクライアントをインストールする: pip install hindsight-client</li><li>client.retain() でメモリを保存し、client.recall() で検索できることを確認する</li></ol>
+<pre><code>docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest
+pip install hindsight-client</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-09.html#d-hindsightai__hindsight">2026-12-09</a>
+<span class="src trendshift">Trendshift 2位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

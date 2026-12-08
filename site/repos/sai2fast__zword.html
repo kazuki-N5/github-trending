@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sai2fast/zword | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔍</div><div>
+<h1>sai2fast/zword</h1>
+<div class="meta"><span>Rust</span>
+<span>初掲載 2026-12-09（Trendshift 12位）</span>
+<a class="gh" href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="sai2fast__zword" data-repo="sai2fast/zword" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AIエージェントのためのRust製高速バイナリ逆コンパイルエンジン（出典追跡付き）</p>
+<h3>何ができるか</h3><ul><li>1万2千関数のバイナリ全体を7秒以下で逆コンパイルできる</li><li>MCP（Model Context Protocol）サーバーとして複数のAIエージェントが同時に使用できる</li><li>逆コンパイル結果の各行に元の機械語命令とバイトアドレス（出典）が付く</li><li>ELF・PE・Mach-OなどのバイナリフォーマットとAArch64・x86-64など9種類以上のアーキテクチャに対応する</li><li>GhidraやIDAとの相互運用（関数名・コメントの交換）が可能</li><li>ランタイム不要の2バイナリ構成（ターミナル用の`zword`とMCPサーバー用の`zword-mcp`）</li></ul>
+<h3>なぜ注目されているか</h3><p>Ghidra（無料の定番リバースエンジニアリングツール）と比べて速度・メモリ消費・出力品質すべてで優れているとする独自ベンチマークをREADMEに掲載しており注目を集めている。MCPサーバーとしてネイティブ動作するため、AIコーディングエージェント（Claude Codeなど）から直接バイナリ解析できる点が、AIを活用したセキュリティ研究・マルウェア解析ワークフローへの需要に合致している。<span class="guess">推測</span> Rustで書かれた新興ツールとして、既存の重厚なリバースエンジニアリングツールの代替を求めるセキュリティコミュニティの関心を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>マルウェア解析・CTF（セキュリティ競技）・ファームウェア解析などでバイナリを逆コンパイルしたいセキュリティエンジニアや研究者に役立つ。AIエージェントにバイナリ解析能力を持たせたい開発者、特にClaudeやCursorのようなMCP対応ツールを使う人に向いている。AppleのIPSWやAndroid APKなどモバイル・組み込みファームウェアを解析するエンジニアにも適している。</p>
+<h3>技術的なポイント</h3><ul><li>Rustで実装されており、ランタイム不要の単一バイナリとして配布される</li><li>MCP（Model Context Protocol）をネイティブサポートし、AIエージェントがツール呼び出しでバイナリを解析できる</li><li>逆コンパイル結果の各ステートメントに元の機械語命令を対応付ける出典付き出力機構を持つ</li><li>x86-64・AArch64・RISC-V・PowerPC・MIPSなど多様なCPUアーキテクチャの機械語をC擬似コードに変換するデコンパイラエンジンを内蔵する</li><li>.NET CIL・Android DEX・Java・WebAssemblyなどのマネージドコード（仮想マシン上で動く中間言語）の逆コンパイルにも対応する</li></ul>
+<h3>試し方</h3>
+<ol><li>Rust 1.98以上を用意する（`rustup update stable`などで最新版に更新）</li><li>リポジトリをクローンして`cargo install`でビルドする</li><li>`zword-mcp setup`を実行してClaude CodeやCursorに自動登録する</li><li>ターミナルで`zword --help`を実行して利用可能なコマンドを確認する</li></ol>
+<pre><code>cargo install --locked --path . --bin zword --bin zword-mcp
+zword-mcp setup
+zword --help</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-09.html#d-sai2fast__zword">2026-12-09</a>
+<span class="src trendshift">Trendshift 12位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

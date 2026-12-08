@@ -1,0 +1,42 @@
+{
+  "repo": "shengshu-ai/Vidu-S3",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "リアルタイムでアバターアニメーションと動画編集ができるオープンソースAI動画生成システム",
+  "features": [
+    "アバター機能：人物の肖像写真からリップシンク・体の動きを含むリアルタイムアニメーションを生成できる",
+    "編集機能：テキストプロンプトや参照画像を使って、ライブカメラ映像や録画動画をリアルタイムで変換できる",
+    "複数の家庭用GPUで1080p動画をリアルタイムストリーミング配信できる",
+    "Pro（大規模MoEモデル）とMini（小規模密結合モデル）の2種類のバックボーンを選択できる",
+    "ブラウザクライアント（S3-Studio）から操作でき、モデル切り替えやライブ再生が可能",
+    "オフラインCLIでも動作し、カスタム入力（音声・画像・プロンプト）を指定したバッチ生成ができる"
+  ],
+  "why": "推測: 超大規模MoE（1328億パラメータ）をリアルタイムストリーミングで動かすオープンソース実装は珍しく、技術的な注目度が高い。推測: リアルタイムのアバター・動画編集をオープンソースで提供することで、商用サービスに頼らず自前で高品質な動画生成システムを構築できる点が開発者に評価されていると考えられる。",
+  "whoFor": "大規模な動画生成AIを自分のサーバーで動かしたい研究者やエンジニア向け。リアルタイムアバターや動画編集機能を自社サービスに組み込みたい開発者にも適している。高性能GPU（8枚推奨）を持つ組織での本番運用を想定している。",
+  "tech": [
+    "MoE（Mixture of Experts：複数の専門モデルを組み合わせる手法）アーキテクチャを採用し、132.8Bパラメータのうち23.6Bだけを推論時に使うことで効率化している",
+    "SageAttention・FlashAttentionという高速なAttention実装を使って、大規模モデルのリアルタイム推論を実現している",
+    "S3-Director・S3-Engine・S3-Studioという3コンポーネント構成で、動画指示・推論・ブラウザUI を分離している",
+    "WebCodecs H.264を使ってブラウザへのリアルタイムH.264ストリーミングを行っている",
+    "wav2vec2で音声処理、T5Gemma・VLM（視覚言語モデル）でキャプション生成を行うマルチモーダル構成になっている"
+  ],
+  "tryIt": {
+    "steps": [
+      "Python 3.14とcondaが使えるLinux GPUサーバー（NVIDIA GPU 4〜8枚）を用意する",
+      "condaで仮想環境を作成し依存パッケージをインストールする",
+      "Hugging FaceでVidu S3モデルへのアクセス申請を行い、hf auth loginで認証する",
+      "スタジオ起動スクリプトを実行し、ブラウザでlocalhost:8000を開いて操作する",
+      "CLIでオフライン生成する場合はrun_avatar.shまたはrun_editing.shを使う"
+    ],
+    "commands": [
+      "conda create -n vidu-s3 python=3.14 pip -y",
+      "conda activate vidu-s3",
+      "git clone https://github.com/shengshu-ai/Vidu-S3.git",
+      "cd Vidu-S3",
+      "pip install -r requirements.txt",
+      "bash scripts/start-all.sh --local",
+      "bash scripts/run_avatar.sh --variant mini",
+      "bash scripts/run_editing.sh --variant mini"
+    ]
+  }
+}

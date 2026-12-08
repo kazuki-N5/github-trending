@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-09",
+  "collectedAt": "2026-12-09T07:07:50+09:00",
+  "entries": [
+    {
+      "repo": "microsoft/FreeHand",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "larpcity/larp",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "usemoss/moss",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "andrew-babo/muse4ai",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Muse4AI — let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "MiniMax-AI/MFlashKV",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "sai2fast/zword",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lukasz-madon/awesome-remote-job",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "shengshu-ai/Vidu-S3",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "QwinkleTee/fastsh",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "tnayuki/dockless",
+        "source": "hatena",
+        "desc": "Linux arm64 containers on macOS behind the Docker Engine API, one Hypervisor.framework VM each",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 9,
+        "sourceRank": 1
+      },
+      {
+        "repo": "lexifina/lean-us-law",
+        "source": "hatena",
+        "desc": "US federal and state law in force, in Lean 4 · Part of global law",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 2
+      },
+      {
+        "repo": "kuraneko1/gemini-desktop-commander-mcp",
+        "source": "hatena",
+        "desc": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      },
+      {
+        "repo": "samox73/jotter",
+        "source": "hatena",
+        "desc": "A fast Jupyter notebook TUI with vim keys, inline plots and rendered LaTeX",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 4
+      }
+    ]
+  }
+}

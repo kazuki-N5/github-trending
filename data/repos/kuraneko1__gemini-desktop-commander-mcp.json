@@ -1,0 +1,33 @@
+{
+  "repo": "kuraneko1/gemini-desktop-commander-mcp",
+  "language": "",
+  "readme": true,
+  "oneLiner": "GeminiのカスタムMCPとして自宅PCのDesktop CommanderをOAuth認証プロキシ経由で接続する構成",
+  "features": [
+    "自宅PCのDesktop Commander（ファイル操作・ターミナル実行など全25ツール）をGeminiのチャットから利用できる",
+    "OAuth 2.0認証を単一のPythonファイルで実装した認証プロキシが代行し、Gemini側の複雑な設定を不要にする",
+    "一度接続すれば長期間（トークン有効期限30日）使え、2回目以降の承認はボタン一つで完了する",
+    "Linux・macOS・Windows全3OSでCI検証済みで、各OS向けのサービス登録（systemd・launchd・タスクスケジューラ）に対応する",
+    "前段のリバースプロキシで特定パスだけを転送する設定ができ、既存のWebサービスと共存できる"
+  ],
+  "why": "推測: GeminiのカスタムアプリMCP機能とDesktop Commanderを組み合わせた実践的な構成例として注目されていると考えられる。OAuth 2.0認証という難しい仕組みを単一Pythonファイルで解決しているシンプルさと、3OS対応の実用性が評価されていると推測される。",
+  "whoFor": "自宅PCのファイル操作やコマンド実行をGeminiのチャットから行いたいエンジニア向け。Tailscaleをすでに使っているか導入できるユーザーで、AIからローカル環境を操作する構成を試したい人に役立つ。",
+  "tech": [
+    "Tailscale Funnelを使ってローカル環境のプロキシをHTTPS経由で外部に安全に公開し、ローカルサービス自体は外部に直接さらさない設計になっている",
+    "OAuth 2.0認証プロキシをPythonの単一ファイルで実装し、GeminiとDesktop Commanderの間の認証仲介を担う",
+    "supergateway（stdioプロトコルをHTTPに変換するミドルウェア）を経由してDesktop CommanderのMCPツールをHTTPS越しに提供する",
+    "systemd（Linux）・launchd（macOS）・Windowsタスクスケジューラを使ってプロキシをOSサービスとして常駐起動させる"
+  ],
+  "tryIt": {
+    "steps": [
+      "Tailscaleを導入し、自分の公開ホスト名を確認する",
+      "OSに応じたサービス登録手順（Linux: systemd、macOS: launchd、Windows: タスクスケジューラ）でサービスを起動する",
+      "自動生成されたowner_codeを確認する",
+      "Tailscale Funnelでプロキシを外部に公開し、疎通を確認する",
+      "付属のテストスクリプトで全フローを検証する",
+      "Geminiの「設定」→「パーソナル インテリジェンス」→「アプリ連携」→「カスタムアプリ」でMCPのURLを登録する",
+      "owner_codeで承認し、チャット上で@アプリ名とメンションして使い始める"
+    ],
+    "commands": []
+  }
+}

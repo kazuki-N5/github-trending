@@ -1,0 +1,37 @@
+{
+  "repo": "andrew-babo/muse4ai",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "AIエージェントがMuseで画像・動画を生成できるWindowsブリッジアプリ",
+  "features": [
+    "Muse（画像・動画生成サービス）の各アカウントを「AIの従業員」として管理し、MCP・REST・CLIからタスクを割り当てられる",
+    "Claude・ChatGPT・Cursorなど任意のAIエージェントから33種のMCPツールや19種のCLIコマンドを通じてMuseを操作できる",
+    "従業員ごとにアイデンティティ・記憶・スキルをファイルとして保持し、30世代分のスナップショットを自動バックアップする",
+    "複数Museアカウントの並行管理、リモートアクセス用トンネル設定、エージェントごとのAPIキーと権限管理に対応する",
+    "バッチ処理で多数のプロンプトを一括実行し、キューのリアルタイムステータスとプレビューを確認できる"
+  ],
+  "why": "推測: AIエージェントが画像・動画生成サービスを直接制御するニーズが高まる中、MCP対応の橋渡しツールとして注目されている。推測: Claude CodeやCursorなどのAIコーディング環境から自然言語でMuseを操作できる点が、開発者コミュニティの関心を集めていると思われる。",
+  "whoFor": "AIエージェント（Claude・ChatGPT等）を使って自動的に画像や動画を生成したいエンジニアや研究者に適している。MCP（Model Context Protocol）やREST APIを介してMuseを制御したい開発者や、複数のMuseアカウントをチームとして管理したいユーザーにも役立つ。",
+  "tech": [
+    "TypeScriptとNode.js 22+で実装されており、ネイティブモジュール不要のElectronデスクトップアプリとして動作する",
+    "MCP（Model Context Protocol）サーバーを内蔵し、`http://127.0.0.1:47821/mcp` でAIエージェントと通信する",
+    "REST APIはOpenAPI仕様（`/v1/openapi.json`）を公開しており、`read`・`generate`・`staff` の3段階の累積権限モデルを採用している",
+    "エージェントごとに `msk_...` 形式のAPIキーを発行し、自分が作成したタスクのみ参照できる分離設計になっている",
+    "GitHub Actionsでテスト・型チェック・依存関係スキャン・シークレットスキャン・SHA-256検証を毎プッシュおよび毎週自動実行する"
+  ],
+  "tryIt": {
+    "steps": [
+      "Windows用インストーラーをダウンロードし、「詳細情報」→「実行」を選んでインストールする（コード署名なしのため警告が出る）",
+      "アプリを起動し、「Accounts」→「Add account」からMuseアカウントにサインインする",
+      "「Employees」→「Create employee」から従業員を作成し、@scriptwriter などのハンドルを設定する",
+      "「Settings」→「API & agent」でMCPエージェントを `http://127.0.0.1:47821/mcp` に向け、表示される6桁コードで承認する"
+    ],
+    "commands": [
+      "npm install",
+      "npm test",
+      "npm run build && npm start",
+      "muse4ai login",
+      "muse4ai assign <employee> \"<task>\""
+    ]
+  }
+}

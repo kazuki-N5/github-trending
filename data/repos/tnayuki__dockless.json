@@ -1,0 +1,37 @@
+{
+  "repo": "tnayuki/dockless",
+  "language": "",
+  "readme": true,
+  "oneLiner": "LinuxカーネルなしでmacOSに直接Dockerコンテナを動かす軽量ランタイム",
+  "features": [
+    "Docker CLI・Compose・devcontainersを変更なしでそのまま使ってLinux arm64コンテナを実行できる",
+    "Alpineコンテナが約0.2秒で起動し、VMのブートを待つ必要がない",
+    "アイドル状態のPostgresコンテナが約160MB（Docker Desktopの約3.5GBと比べて大幅に少ない）で動作する",
+    "バインドマウントでMac上のファイルに直接アクセスでき、エディタの変更をinotifyで検知してホットリロードが動作する",
+    "コンテナのファイルシステムはAPFS（Appleファイルシステム）クローンとして実装されており、多数のコンテナでもディスク使用量を抑えられる",
+    "launchdによるオンデマンド起動で、クライアント接続時に自動起動・アイドル時に自動停止する"
+  ],
+  "why": "推測: LinuxカーネルやVMなしでDockerコンテナをApple Siliconで直接実行するアプローチが新しく、起動速度とメモリ効率がDocker Desktopを大幅に上回る点が開発者の注目を集めている。推測: Docker Desktop・OrbStack・colimaといった既存ツールが全てフルLinuxカーネルのVMを必要とする中で、VM不要という根本的に異なる実装が技術的に興味深い選択肢として注目されている。",
+  "whoFor": "Apple SiliconのMacで開発する人で、Docker Desktopの重さや遅さ・ライセンスコストに不満を感じている開発者に特に向いている。PostgreSQL・MySQL・Redisなどの一般的な開発用コンテナをローカルで素早く動かしたい人や、コンテナのリソース消費を抑えたい人にも役立つ。ただし現時点では実験的プロトタイプであり、本番環境や強いセキュリティ分離が必要な用途には適していない。",
+  "tech": [
+    "Hypervisor.framework（macOSの仮想化API）を使ってLinuxカーネルなしのVMを1コンテナごとに作成し、ゲストプログラムのシステムコール（EL0例外）をホスト側のdklプロセスで処理する",
+    "LinuxシステムコールをDarwinの等価な呼び出しに変換する（epoll→kqueue、eventfd→パイプ、inotify→FSEvents など）",
+    "APFSのクローン機能を使ってコンテナのファイルシステムをイメージからコピーオンライト方式で作成し、ディスクの重複を最小化する",
+    "Seatbelt（macOSのサンドボックス機構）でdklプロセス自体のファイルアクセスやネットワークアクセスを制限してセキュリティを強化する"
+  ],
+  "tryIt": {
+    "steps": [
+      "Apple SiliconのMac（macOS 26以降）にbrewでインストールする",
+      "launchdサービスを登録してdklサーバーを有効化する",
+      "DockerコンテキストをdocklessのUnixソケットに向けて切り替える",
+      "通常のdockerコマンドでコンテナを実行する"
+    ],
+    "commands": [
+      "brew install --cask tnayuki/dockless/dockless",
+      "dkl service install",
+      "docker context create dockless --docker host=unix://$HOME/.dockless/docker.sock",
+      "docker context use dockless",
+      "docker run --rm -it alpine:3.22 sh"
+    ]
+  }
+}

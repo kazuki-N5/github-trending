@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shengshu-ai/Vidu-S3 | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎬</div><div>
+<h1>shengshu-ai/Vidu-S3</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-09（Trendshift 16位）</span>
+<a class="gh" href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="shengshu-ai__vidu-s3" data-repo="shengshu-ai/Vidu-S3" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">リアルタイムでアバターアニメーションと動画編集ができるオープンソースAI動画生成システム</p>
+<h3>何ができるか</h3><ul><li>アバター機能：人物の肖像写真からリップシンク・体の動きを含むリアルタイムアニメーションを生成できる</li><li>編集機能：テキストプロンプトや参照画像を使って、ライブカメラ映像や録画動画をリアルタイムで変換できる</li><li>複数の家庭用GPUで1080p動画をリアルタイムストリーミング配信できる</li><li>Pro（大規模MoEモデル）とMini（小規模密結合モデル）の2種類のバックボーンを選択できる</li><li>ブラウザクライアント（S3-Studio）から操作でき、モデル切り替えやライブ再生が可能</li><li>オフラインCLIでも動作し、カスタム入力（音声・画像・プロンプト）を指定したバッチ生成ができる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 超大規模MoE（1328億パラメータ）をリアルタイムストリーミングで動かすオープンソース実装は珍しく、技術的な注目度が高い。<span class="guess">推測</span> リアルタイムのアバター・動画編集をオープンソースで提供することで、商用サービスに頼らず自前で高品質な動画生成システムを構築できる点が開発者に評価されていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>大規模な動画生成AIを自分のサーバーで動かしたい研究者やエンジニア向け。リアルタイムアバターや動画編集機能を自社サービスに組み込みたい開発者にも適している。高性能GPU（8枚推奨）を持つ組織での本番運用を想定している。</p>
+<h3>技術的なポイント</h3><ul><li>MoE（Mixture of Experts：複数の専門モデルを組み合わせる手法）アーキテクチャを採用し、132.8Bパラメータのうち23.6Bだけを推論時に使うことで効率化している</li><li>SageAttention・FlashAttentionという高速なAttention実装を使って、大規模モデルのリアルタイム推論を実現している</li><li>S3-Director・S3-Engine・S3-Studioという3コンポーネント構成で、動画指示・推論・ブラウザUI を分離している</li><li>WebCodecs H.264を使ってブラウザへのリアルタイムH.264ストリーミングを行っている</li><li>wav2vec2で音声処理、T5Gemma・VLM（視覚言語モデル）でキャプション生成を行うマルチモーダル構成になっている</li></ul>
+<h3>試し方</h3>
+<ol><li>Python 3.14とcondaが使えるLinux GPUサーバー（NVIDIA GPU 4〜8枚）を用意する</li><li>condaで仮想環境を作成し依存パッケージをインストールする</li><li>Hugging FaceでVidu S3モデルへのアクセス申請を行い、hf auth loginで認証する</li><li>スタジオ起動スクリプトを実行し、ブラウザでlocalhost:8000を開いて操作する</li><li>CLIでオフライン生成する場合はrun_avatar.shまたはrun_editing.shを使う</li></ol>
+<pre><code>conda create -n vidu-s3 python=3.14 pip -y
+conda activate vidu-s3
+git clone https://github.com/shengshu-ai/Vidu-S3.git
+cd Vidu-S3
+pip install -r requirements.txt
+bash scripts/start-all.sh --local
+bash scripts/run_avatar.sh --variant mini
+bash scripts/run_editing.sh --variant mini</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-09.html#d-shengshu-ai__vidu-s3">2026-12-09</a>
+<span class="src trendshift">Trendshift 16位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

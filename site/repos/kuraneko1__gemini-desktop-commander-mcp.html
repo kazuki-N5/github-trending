@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kuraneko1/gemini-desktop-commander-mcp | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>kuraneko1/gemini-desktop-commander-mcp</h1>
+<div class="meta">
+<span>初掲載 2026-12-09（はてなブックマーク 3位）</span>
+<a class="gh" href="https://github.com/kuraneko1/gemini-desktop-commander-mcp" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="kuraneko1__gemini-desktop-commander-mcp" data-repo="kuraneko1/gemini-desktop-commander-mcp" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">GeminiのカスタムMCPとして自宅PCのDesktop CommanderをOAuth認証プロキシ経由で接続する構成</p>
+<h3>何ができるか</h3><ul><li>自宅PCのDesktop Commander（ファイル操作・ターミナル実行など全25ツール）をGeminiのチャットから利用できる</li><li>OAuth 2.0認証を単一のPythonファイルで実装した認証プロキシが代行し、Gemini側の複雑な設定を不要にする</li><li>一度接続すれば長期間（トークン有効期限30日）使え、2回目以降の承認はボタン一つで完了する</li><li>Linux・macOS・Windows全3OSでCI検証済みで、各OS向けのサービス登録（systemd・launchd・タスクスケジューラ）に対応する</li><li>前段のリバースプロキシで特定パスだけを転送する設定ができ、既存のWebサービスと共存できる</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> GeminiのカスタムアプリMCP機能とDesktop Commanderを組み合わせた実践的な構成例として注目されていると考えられる。OAuth 2.0認証という難しい仕組みを単一Pythonファイルで解決しているシンプルさと、3OS対応の実用性が評価されていると推測される。</p>
+<h3>どんな人に役立つか</h3><p>自宅PCのファイル操作やコマンド実行をGeminiのチャットから行いたいエンジニア向け。Tailscaleをすでに使っているか導入できるユーザーで、AIからローカル環境を操作する構成を試したい人に役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>Tailscale Funnelを使ってローカル環境のプロキシをHTTPS経由で外部に安全に公開し、ローカルサービス自体は外部に直接さらさない設計になっている</li><li>OAuth 2.0認証プロキシをPythonの単一ファイルで実装し、GeminiとDesktop Commanderの間の認証仲介を担う</li><li>supergateway（stdioプロトコルをHTTPに変換するミドルウェア）を経由してDesktop CommanderのMCPツールをHTTPS越しに提供する</li><li>systemd（Linux）・launchd（macOS）・Windowsタスクスケジューラを使ってプロキシをOSサービスとして常駐起動させる</li></ul>
+<h3>試し方</h3>
+<ol><li>Tailscaleを導入し、自分の公開ホスト名を確認する</li><li>OSに応じたサービス登録手順（Linux: systemd、macOS: launchd、Windows: タスクスケジューラ）でサービスを起動する</li><li>自動生成されたowner_codeを確認する</li><li>Tailscale Funnelでプロキシを外部に公開し、疎通を確認する</li><li>付属のテストスクリプトで全フローを検証する</li><li>Geminiの「設定」→「パーソナル インテリジェンス」→「アプリ連携」→「カスタムアプリ」でMCPのURLを登録する</li><li>owner_codeで承認し、チャット上で@アプリ名とメンションして使い始める</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-09.html#h-kuraneko1__gemini-desktop-commander-mcp">2026-12-09 はてブ</a>
+<span class="src hatena">はてなブックマーク 3位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

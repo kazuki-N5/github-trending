@@ -1,0 +1,35 @@
+{
+  "repo": "usemoss/moss",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "低遅延なLLM推論と組み込み検索を提供するホスト型APIサービス",
+  "features": [
+    "組み込み検索機能：リクエストにインデックス名を指定するだけで、モデルが回答する前にそのインデックスを自動検索する",
+    "低遅延モデル：独自モデル moss/fastlane-1 は検索と同じマシン上で動作し、高速な応答を実現する",
+    "OpenAI互換API：既存のOpenAI SDKのベースURLとキーを変更するだけで利用できる",
+    "ブラウザタスク：クラウド上のブラウザでエージェントを動作させる機能を提供する",
+    "主要フレームワーク連携：Vercel AI SDK・LangChain・LiveKit・Pipecatなどとの統合をサポートする",
+    "評価レシピ：独自の質問セットで回答品質・レイテンシ・コストを計測できる"
+  ],
+  "why": "推測：CALLMリーダーボード（会話AIベンチマーク）で31モデル中1位を記録しており、高精度かつ中央値242msという低遅延が注目を集めていると考えられる。推測：OpenAI互換APIにより既存プロジェクトから乗り換えやすい点も、開発者コミュニティでの関心を高めている要因と思われる。",
+  "whoFor": "自社データに基づいた回答を必要とするリアルタイムエージェントや音声エージェントを開発している人に向いている。すでにOpenAI SDKを使っているチームが最小限の変更で試せるため、乗り換えを検討している開発者にも適している。",
+  "tech": [
+    "リクエスト→インデックス検索→モデル応答（またはツール呼び出し）という3ステップのパイプラインで動作する",
+    "Python・JavaScript・Elixir・Swift・GoのSDKを提供しており、各言語から利用できる",
+    "SDKはInference APIを介さずにインデックスをプロセス内で直接検索することもできる",
+    "ライセンスはSDKの大部分がPolyForm Shield 1.0.0、一部はBSD 2-Clauseを採用している"
+  ],
+  "tryIt": {
+    "steps": [
+      "プロジェクトにサインアップし、MOSS_PROJECT_IDとMOSS_PROJECT_KEYを環境変数に設定する",
+      "PythonのSDKをインストールする（pip install moss）かNode.jsのSDKをインストールする（npm install @moss-js/moss）",
+      "moss/fastlane-1モデルを指定してAPIを呼び出す",
+      "検索機能を試す場合はexamples/inference/grounded-answerにある seed.py でデモインデックスを作成し、リクエストにindexesパラメータを追加する"
+    ],
+    "commands": [
+      "pip install moss",
+      "npm install @moss-js/moss",
+      "uv run seed.py"
+    ]
+  }
+}

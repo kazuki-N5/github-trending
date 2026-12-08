@@ -1,0 +1,34 @@
+{
+  "repo": "hindsightai/hindsight",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "エージェントが経験から学び続けるオープンソースのメモリシステム",
+  "features": [
+    "retain（保存）・recall（想起）・reflect（熟考）の3操作でエージェントにメモリを付与できる",
+    "セマンティック・キーワード・グラフ・時系列の4戦略を並列実行し、相互ランク融合で検索結果を統合する",
+    "関連する事実をバックグラウンドで自動統合し、新しい証拠が来ると信念（belief）を上書きではなく更新する",
+    "ユーザー・エージェント・プロジェクト単位で隔離できる「バンク（bank）」に記憶を格納する",
+    "Claude Code・Cursor・LangGraph など60以上のコーディングエージェントやフレームワークと連携できる",
+    "PII（個人情報）やシークレットを45パターンで検出・削除するMemory Defenseポリシーを備える"
+  ],
+  "why": "推測: LongMemEvalベンチマークで最先端の成績を報告し、バージニア工科大学とThe Washington Postが独立して再現したことで注目を集めた。コーディングエージェントが急増するなか、エージェントに「過去の文脈を覚え続ける」能力を手軽に追加できる点が評価されている。",
+  "whoFor": "AIエージェントや対話システムを開発するエンジニアで、ユーザーごとに記憶を持たせたいケースに役立つ。LangGraphやOpenAI Agents SDKなど既存フレームワークをそのまま使いながら永続メモリを追加したい場合にも適している。",
+  "tech": [
+    "ストレージにPostgreSQLとpgvector（ベクトル検索拡張）を使い、埋め込み・グラフ・全文検索を一つのDBで実現している",
+    "独自の小型モデル（0.8B・114M・112M）を用意しており、LLM呼び出し回数を減らすDecision Modelとして機能する",
+    "BM25（キーワード検索）とベクトル検索を相互ランク融合（Reciprocal Rank Fusion）で統合し、クロスエンコーダーで再ランク付けする",
+    "MCP（Model Context Protocol）サーバーを内蔵しており、コーディングエージェントからretain/recall/reflectをツールとして呼び出せる",
+    "Docker・Kubernetes（Helm）・ベアメタル（pip）・埋め込み（in-process）など複数のデプロイ形態をサポートする"
+  ],
+  "tryIt": {
+    "steps": [
+      "Dockerでサーバーを起動する（APIはポート8888、UIはポート9999）",
+      "Pythonクライアントをインストールする: pip install hindsight-client",
+      "client.retain() でメモリを保存し、client.recall() で検索できることを確認する"
+    ],
+    "commands": [
+      "docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
+      "pip install hindsight-client"
+    ]
+  }
+}
