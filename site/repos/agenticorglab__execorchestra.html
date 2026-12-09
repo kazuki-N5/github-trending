@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgenticOrgLab/ExecOrchestra | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🤖</div><div>
+<h1>AgenticOrgLab/ExecOrchestra</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-10（Trendshift 5位）</span>
+<a class="gh" href="https://github.com/AgenticOrgLab/ExecOrchestra" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="agenticorglab__execorchestra" data-repo="AgenticOrgLab/ExecOrchestra" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">ツール・モデル・エージェントを組み合わせた異種リソースの実行オーケストレーションフレームワーク</p>
+<h3>何ができるか</h3><ul><li>Direct・Localized・Extendedの3つの実行モードでワークフローを柔軟に構成できる</li><li>ツールが明示的な操作を担い、モデルやエージェントが生成・判断・インタラクションを担う役割分担がある</li><li>実行ログ・中間成果物・結果を記録し、進捗確認やデバッグを支援する</li><li>XBenchデモが同梱されており、すぐに動作を試せる</li><li>マルチエージェントの軌跡データセット「CoEvoke」が関連リソースとして提供されている</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 複数のAIモデルやツールを組み合わせた複雑なワークフローを構築・管理する需要が高まっている。ExecOrchestraはその実行基盤として、異なるリソースのルーティングとオーケストレーションを体系化しており、研究・開発コミュニティからの注目を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>AIエージェントや多段階ワークフローを研究・開発するエンジニアや研究者向け。特に複数のLLMとツールを連携させたパイプラインを構築したい人に役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>OpenAI互換のLLM APIとQwen3-Embedding-4Bを埋め込みサービスとして使用する</li><li>DockerコンテナにツールをパッケージングしてLinux x86-64環境で実行する</li><li>Conda環境とPython 3.11以上を前提とした構成になっている</li><li>run.shスクリプトでクエリファイル・入力ディレクトリ・実行ディレクトリを指定してタスクを起動する</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンし、Conda環境を作成する</li><li>Dockerツールイメージをビルドする</li><li>埋め込みモデルを準備する</li><li>APIキーを含む.envファイルを設定する</li><li>scripts/run.shにクエリファイルと入出力ディレクトリを指定して実行する</li></ol>
+<pre><code>bash scripts/run.sh --query query.txt --input input_dir --run run_dir</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-10.html#d-agenticorglab__execorchestra">2026-12-10</a>
+<span class="src trendshift">Trendshift 5位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

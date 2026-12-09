@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>google/anneal | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>google/anneal</h1>
+<div class="meta"><span>Lean</span>
+<span>初掲載 2026-12-10（Trendshift 2位）</span>
+<a class="gh" href="https://github.com/google/anneal" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="google__anneal" data-repo="google/anneal" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">RustプログラムをLean 4で形式検証し、unsafeコードの正しさを証明するツール</p>
+<h3>何ができるか</h3><ul><li>Rustプログラム・仕様（Lean 4モジュール）・証明を受け取り、何が証明済みか・仮定かを示すレシートを出力する</li><li>cargo anneal verifyコマンドでcargo checkと同様の手順で形式検証を実行できる</li><li>unsafeコード特有の前提条件など型システムで表現できない性質を検証できる</li><li>証明はLean 4の小さなカーネルで検査されるため、未信頼タクティクが誤った定理を通過することはない</li><li>cargo anneal skillコマンドでバンドルされたスキルドキュメントを表示できる</li></ul>
+<h3>なぜ注目されているか</h3><p>Rustの安全サブセットはメモリ安全を保証するが、unsafeコードには型検査で捕捉できないバグが残る。Annealはその隙間を形式証明で埋めるアプローチとして注目されており、MIRセマンティクスをlean-miriやMiniRustとCIで継続的に突き合わせている点も信頼性の根拠となっている。</p>
+<h3>どんな人に役立つか</h3><p>unsafeコードを含むRustライブラリや組み込みシステムの開発者、形式手法を実践的なRust開発に取り入れたい研究者に役立つ。アルファ段階のためバグ発見ツールとして有用だが、完全な正しさのオラクルとしてはまだ使えない。</p>
+<h3>技術的なポイント</h3><ul><li>Lean 4の証明カーネルを用いて検証の信頼ベース（MIRキャプチャ・境界監査・レシート整合性・MIRセマンティクスモデル）を最小化している</li><li>RustのMIR（Mid-level Intermediate Representation）中間表現をベースに検証を行う</li><li>MIRセマンティクスをrustcおよびMiriと差分テストしてCIで継続的に確認している</li><li>BSD-2-Clause・Apache-2.0・MITのトリプルライセンスで提供されている</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンしてRustおよびLean 4の環境を用意する</li><li>検証したいRustプログラムにLean 4の仕様モジュールと証明を追加する</li><li>cargo anneal verifyを実行してレシートを確認する</li></ol>
+<pre><code>cargo anneal verify
+cargo anneal skill</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-10.html#d-google__anneal">2026-12-10</a>
+<span class="src trendshift">Trendshift 2位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
