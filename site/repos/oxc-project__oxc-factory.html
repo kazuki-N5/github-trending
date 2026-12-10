@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oxc-project/oxc-factory | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🤖</div><div>
+<h1>oxc-project/oxc-factory</h1>
+<div class="meta">
+<span>初掲載 2026-12-11（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/oxc-project/oxc-factory" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="oxc-project__oxc-factory" data-repo="oxc-project/oxc-factory" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AIエージェントがOSSプロジェクトの日常メンテを自律的に行うソフトウェアファクトリー</p>
+<h3>何ができるか</h3><ul><li>依存関係・ツールチェーンを毎週自動アップグレードし、破損を修正してPRを作成する（bump-depsエージェント）</li><li>バグ報告を自動で再現・原因調査し、修正PRを開いてfeatureリクエストをコードオーナーに割り振る（triageエージェント）</li><li>PRを自動レビューし、承認済みのものをマージする（reviewエージェント）</li><li>方向性Issueをタスクボードに変換し、依存順にタスクをスケジューリングする（planエージェント）</li><li>単一タスクのコードを自律的にビルド・PR作成・レビュー対応まで行う（buildエージェント）</li><li>PRをキューで順番にリベースしてreviewエージェントに渡す（rebaseエージェント）</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> OSSプロジェクトの依存更新・バグトリアージ・PRレビューなどの反復作業をAIが完全自律で行う仕組みは新しく、メンテナーの負担を大幅に削減できる点が注目される。<span class="guess">推測</span> Cloudflare Workers上で動作するため、サーバー不要でスケーラブルに運用できる点も関心を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>OSSプロジェクトのメンテナーや、AIを活用した開発自動化に興味があるエンジニアに役立つ。依存関係の更新やPRレビューなどの定型作業を自動化したいチームに向いている。</p>
+<h3>技術的なポイント</h3><ul><li>Cloudflare Workers上で動作し、サーバーレスでエージェントを実行する</li><li>Durable Objects（Cloudflareの永続状態管理）を使い、リポジトリ・Issue・PRごとに1エージェントを保持する</li><li>Cloudflare Workflows（耐久性・再開可能なステップ実行）でジョブを管理する</li><li>Workers AIのAI Gatewayを通じてDeepSeek V4.1 Flash / GLM-5.3モデルを使用する</li><li>Containers（Linuxサンドボックス）をgitとVite+込みで提供し、スナップショットから復元して高速起動する</li></ul>
+<h3>試し方</h3>
+<ol><li>GitHubアプリを作成し、Contents・Pull requests・Issues・Workflowsへの読み書き権限を付与して秘密鍵を生成する</li><li>CloudflareのAPIトークン（デプロイ用・読み取り用・AI Gateway用）を作成する</li><li>必要なシークレットと変数をリポジトリまたはOrganizationに追加する</li><li>イベント配信を設定し（relayワークフローまたはGitHub App webhook）、両方は使わない</li><li>auto-mergeを有効化し、mainブランチにciチェックを必須化して、必要なラベルを作成する</li><li>ActionsタブからDeployワークフローを実行する</li></ol>
+<pre><code>vpx cf workflows instances create bump-deps --body &#x27;{&quot;instance_id&quot;:&quot;bump-manual-&lt;id&gt;&quot;,&quot;params&quot;:{&quot;date&quot;:&quot;&lt;YYYY-MM-DD&gt;&quot;,&quot;__agentName&quot;:&quot;&lt;owner/repo&gt;&quot;,&quot;__agentBinding&quot;:&quot;BUMP_AGENT&quot;,&quot;__workflowName&quot;:&quot;BUMP_WORKFLOW&quot;}}&#x27;
+vpx cf workflows instances get &lt;run-id&gt; --workflow-name &lt;agent&gt;
+vpx apps/factory/scripts/logs.ts [run-id] [-v]
+vp run ready
+vpx apps/factory/scripts/eval.ts --model &lt;id&gt;
+vp run dev</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-11.html#h-oxc-project__oxc-factory">2026-12-11 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>11 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

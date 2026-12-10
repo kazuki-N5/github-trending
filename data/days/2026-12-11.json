@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-11",
+  "collectedAt": "2026-12-11T07:09:36+09:00",
+  "entries": [
+    {
+      "repo": "tiann/iDroid",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "bilalgursen/liquid-glass",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "google/anneal",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Formal verification for Rust programs in Lean 4",
+      "language": "Lean",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "language": "Kotlin",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "QwenLM/Qwen-SVG",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "facebookresearch/universal-brain",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "language": "Jupyter Notebook",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "language": "HLSL",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "githubnext/projections",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Review code changes (without reviewing code)",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "oxc-project/oxc-factory",
+        "source": "hatena",
+        "desc": "Software Factory",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 11,
+        "sourceRank": 1
+      },
+      {
+        "repo": "goccy/go-linux",
+        "source": "hatena",
+        "desc": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 10,
+        "sourceRank": 2
+      },
+      {
+        "repo": "higesho/jp-localization-skill",
+        "source": "hatena",
+        "desc": "英語の PC ゲームを日本語化するパッチ作りの手順書（Claude 用スキル）",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      },
+      {
+        "repo": "natsumeaurlia/Tasklog",
+        "source": "hatena",
+        "desc": "Self-hosted project management for Cloudflare Workers, D1 and R2: issues, boards, Gantt charts, wiki and files.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 4
+      }
+    ]
+  }
+}

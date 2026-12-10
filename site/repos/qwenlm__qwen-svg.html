@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QwenLM/Qwen-SVG | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🖼️</div><div>
+<h1>QwenLM/Qwen-SVG</h1>
+<div class="meta">
+<span>初掲載 2026-12-11（Trendshift 15位）</span>
+<a class="gh" href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="qwenlm__qwen-svg" data-repo="QwenLM/Qwen-SVG" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">SVGコードで画像・動画・テキスト・音声を統一表現するマルチモーダル生成モデル</p>
+<h3>何ができるか</h3><ul><li>CodeImage/CodeVideo：SVGの`&lt;path&gt;`要素・グラデーション・アニメーションで画像や動画を生成できる</li><li>CodeLanguage：`&lt;text&gt;`要素や筆順に沿ったベクターパスで多言語テキストを描画できる</li><li>CodeAudio：音声・効果音・音楽をSVGの`&lt;cosine&gt;`・`&lt;band&gt;`要素として格納し、JavaScriptで再生できる</li><li>単一SVGファイルに映像・アニメーション・字幕・音声を統合して出力できる</li><li>生成されたコードはそのまま読んで編集・実行できるため、潜在空間に隠れた「ブラックボックス生成」と対比される透明な表現方式を採用している</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 画像・動画・音声をそれぞれ別のパイプラインで扱う従来のマルチモーダルAIと異なり、SVGというひとつのコード形式で全モダリティを統一した点が新規性として注目されている。<span class="guess">推測</span> 生成物がそのまま編集可能なコードであるため、解釈性や制御性の観点からAI研究コミュニティに話題を呼んだと考えられる。</p>
+<h3>どんな人に役立つか</h3><p>マルチモーダル生成・制御可能な生成・AI解釈性を研究する研究者や開発者に向いている。SVGを使ってインタラクティブなコンテンツを作りたいクリエイターにも参考になる。</p>
+<h3>技術的なポイント</h3><ul><li>SVG（Scalable Vector Graphics）：XML形式のベクター画像フォーマットで、パス・グラデーション・アニメーションを記述できる</li><li>CodeAudioはMDCT（Modified Discrete Cosine Transform、変形離散コサイン変換）に基づく「C-DCT」でオーディオ係数を量子化し、107行のJavaScriptで73,168サンプルの音声波形を再構成する</li><li>音声は16kHzサンプリング・64msウィンドウ・32msホップで処理され、`gainOffsetDb`で窓ごとのゲインを管理する</li><li>CSSの`@keyframes`やSVGの`&lt;animateTransform&gt;`でアニメーションを実装している</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリからサンプルのSVGファイルをダウンロードする</li><li>ブラウザでそのSVGファイルを開くと映像・アニメーション・音声が再生される</li><li>音声の自動再生がブロックされた場合はシーンをクリックすると音が鳴る</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-11.html#d-qwenlm__qwen-svg">2026-12-11</a>
+<span class="src trendshift">Trendshift 15位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

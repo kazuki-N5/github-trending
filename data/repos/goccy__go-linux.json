@@ -1,0 +1,38 @@
+{
+  "repo": "goccy/go-linux",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "Goプロセス内でLinuxカーネルを動かし、rootやデーモン不要でOCIコンテナを実行するライブラリ",
+  "features": [
+    "Goのライブラリ呼び出し1つで独立したLinuxマシン（カーネル・プロセス・ファイルシステム・ネットワーク）を起動できる",
+    "DockerレジストリやDocker saveアーカイブからOCIコンテナイメージを実行できる",
+    "コンテナイメージを//go:embedで単一のGoバイナリに組み込んで配布できる",
+    "Docker Engine APIをプロセス内で提供し、docker CLIやtestcontainers-goと連携できる",
+    "ホスト側のGo関数をゲストプロセスとしてネイティブ速度で実行できる（linux.Program）",
+    "動作中のマシン（プロセスを含む）をスナップショット保存・高速復元できる（復元は46ms程度）"
+  ],
+  "why": "推測: rootレスかつデーモン不要でコンテナを動かせる仕組みへの需要が高まる中、Go単体でLinuxカーネルをエミュレートするという斬新なアプローチが注目を集めたと考えられる。推測: Goのテストや組み込みユースケースでDockerデーモンなしにコンテナを使いたい開発者にとって実用的な選択肢となっている。",
+  "whoFor": "Goアプリケーションにコンテナ実行機能を組み込みたい開発者、CI環境やサンドボックスでrootやDockerデーモンなしにLinuxプログラムを動かしたいエンジニア、testcontainers-goなどをより軽量に使いたいバックエンド開発者に向いている。",
+  "tech": [
+    "LinuxカーネルをWebAssembly（wasm）経由でGoコードに変換するwasm2goツールを使用し、64ビットARMプロセッサをエミュレートしている",
+    "arm64ホスト上ではJITコンパイル（実行時にネイティブコードへ変換）をオプションで有効にでき、実行速度を最大6倍改善できる",
+    "OCIイメージはlinux/arm64バリアントが必須で、amd64専用イメージは実行できない",
+    "BusyBox（軽量なLinuxコマンド集）を含むinitramfs（初期RAMファイルシステム）をカーネルと同梱している",
+    "ゼロ値のConfigはホストへのアクセスをすべて遮断するセキュアデフォルト設計を採用している"
+  ],
+  "tryIt": {
+    "steps": [
+      "Go 1.25.12以上をインストールする",
+      "golinuxコマンドをインストールする",
+      "golinux run -t alpine:3.22 でAlpineコンテナをインタラクティブに起動して試す",
+      "Goコードから使う場合はlinux.New(linux.Config{})でVMを作成しvm.Exec()でコマンドを実行する"
+    ],
+    "commands": [
+      "go install github.com/goccy/go-linux/cmd/golinux@latest",
+      "golinux run -t alpine:3.22",
+      "golinux run -e GREETING=hi alpine:3.22 sh -c 'echo \"$GREETING\"'",
+      "golinux run -p 6379:6379 redis:7-alpine",
+      "golinux save -o redis.img redis:7-alpine"
+    ]
+  }
+}

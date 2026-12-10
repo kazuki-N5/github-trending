@@ -1,0 +1,29 @@
+{
+  "repo": "githubnext/projections",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "コードを直接読まずに、コードベースの変更を高レベルで把握するプロトタイプツール",
+  "features": [
+    "コードベースの任意の時点（コミット）や変更（プルリクエスト）を、構造化されたJSONとして抽出できる",
+    "「Extractor（抽出器）→Comparator（比較器）→Renderer（表示器）」の3段階で処理し、変更を視覚化できる",
+    "比較ルールにCEL（Common Expression Language：共通式言語）を使ったカスタムルールを記述できる",
+    "公開APIの破壊的変更・CIパイプラインの依存関係・セキュリティポリシーなどの組み込みサンプルが付属している",
+    "コーディングエージェント（AIプログラミング支援ツール）にコードベースの見取り図を提供する用途にも活用できる"
+  ],
+  "why": "推測: コードレビューで全行を読む代わりに、変更の「意味」を高レベルで確認するアプローチが注目されている。GitHub Next（GitHubの研究開発部門）の実験的プロジェクトであり、AIコーディングエージェントとの連携も想定した新しいワークフローの提案として関心を集めていると考えられる。",
+  "whoFor": "コードレビューを効率化したいエンジニアリングチームや、全行を読まずに変更の影響範囲を把握したい開発者に役立つ。TypeScript・Rust・.NETなど複数言語環境でExtractorを使いたいチームや、CIパイプラインに変更検証を組み込みたい開発組織にも適している。",
+  "tech": [
+    "TypeScriptとRustで実装されており、Extractorはユーザーが管理する環境（自前サーバーやCI）で動作する",
+    "比較ルールにCEL（Common Expression Language：Googleが開発した式言語）を採用し、柔軟なカスタム検証を記述できる",
+    "RendererはReactなどのJavaScriptフレームワークを使い、ブラウザ上に抽出・比較結果を表示する",
+    "GitHub Actionsのカスタムアクションとして提供されており、CIパイプラインへの組み込みに対応している"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリのSETUP.mdを参照するか、エージェント（AIアシスタント）にSETUP.mdに従ってプロジェクトを設定させる",
+      "docs/setup/quick-start.md のクイックスタートガイドを参照して最初のProjectionを作成する",
+      "docs/setup/first-projection.md のガイドに従い、自分のコードベース向けのProjectionを設定する"
+    ],
+    "commands": []
+  }
+}

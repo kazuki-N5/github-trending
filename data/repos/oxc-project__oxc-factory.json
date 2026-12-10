@@ -1,0 +1,41 @@
+{
+  "repo": "oxc-project/oxc-factory",
+  "language": "",
+  "readme": true,
+  "oneLiner": "AIエージェントがOSSプロジェクトの日常メンテを自律的に行うソフトウェアファクトリー",
+  "features": [
+    "依存関係・ツールチェーンを毎週自動アップグレードし、破損を修正してPRを作成する（bump-depsエージェント）",
+    "バグ報告を自動で再現・原因調査し、修正PRを開いてfeatureリクエストをコードオーナーに割り振る（triageエージェント）",
+    "PRを自動レビューし、承認済みのものをマージする（reviewエージェント）",
+    "方向性Issueをタスクボードに変換し、依存順にタスクをスケジューリングする（planエージェント）",
+    "単一タスクのコードを自律的にビルド・PR作成・レビュー対応まで行う（buildエージェント）",
+    "PRをキューで順番にリベースしてreviewエージェントに渡す（rebaseエージェント）"
+  ],
+  "why": "推測: OSSプロジェクトの依存更新・バグトリアージ・PRレビューなどの反復作業をAIが完全自律で行う仕組みは新しく、メンテナーの負担を大幅に削減できる点が注目される。推測: Cloudflare Workers上で動作するため、サーバー不要でスケーラブルに運用できる点も関心を集めていると考えられる。",
+  "whoFor": "OSSプロジェクトのメンテナーや、AIを活用した開発自動化に興味があるエンジニアに役立つ。依存関係の更新やPRレビューなどの定型作業を自動化したいチームに向いている。",
+  "tech": [
+    "Cloudflare Workers上で動作し、サーバーレスでエージェントを実行する",
+    "Durable Objects（Cloudflareの永続状態管理）を使い、リポジトリ・Issue・PRごとに1エージェントを保持する",
+    "Cloudflare Workflows（耐久性・再開可能なステップ実行）でジョブを管理する",
+    "Workers AIのAI Gatewayを通じてDeepSeek V4.1 Flash / GLM-5.3モデルを使用する",
+    "Containers（Linuxサンドボックス）をgitとVite+込みで提供し、スナップショットから復元して高速起動する"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHubアプリを作成し、Contents・Pull requests・Issues・Workflowsへの読み書き権限を付与して秘密鍵を生成する",
+      "CloudflareのAPIトークン（デプロイ用・読み取り用・AI Gateway用）を作成する",
+      "必要なシークレットと変数をリポジトリまたはOrganizationに追加する",
+      "イベント配信を設定し（relayワークフローまたはGitHub App webhook）、両方は使わない",
+      "auto-mergeを有効化し、mainブランチにciチェックを必須化して、必要なラベルを作成する",
+      "ActionsタブからDeployワークフローを実行する"
+    ],
+    "commands": [
+      "vpx cf workflows instances create bump-deps --body '{\"instance_id\":\"bump-manual-<id>\",\"params\":{\"date\":\"<YYYY-MM-DD>\",\"__agentName\":\"<owner/repo>\",\"__agentBinding\":\"BUMP_AGENT\",\"__workflowName\":\"BUMP_WORKFLOW\"}}'",
+      "vpx cf workflows instances get <run-id> --workflow-name <agent>",
+      "vpx apps/factory/scripts/logs.ts [run-id] [-v]",
+      "vp run ready",
+      "vpx apps/factory/scripts/eval.ts --model <id>",
+      "vp run dev"
+    ]
+  }
+}

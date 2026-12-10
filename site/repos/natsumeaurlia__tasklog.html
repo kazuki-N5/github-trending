@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>natsumeaurlia/Tasklog | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>natsumeaurlia/Tasklog</h1>
+<div class="meta"><span>TypeScript</span>
+<span>初掲載 2026-12-11（はてなブックマーク 4位）</span>
+<a class="gh" href="https://github.com/natsumeaurlia/Tasklog" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="natsumeaurlia__tasklog" data-repo="natsumeaurlia/Tasklog" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Cloudflare上で動くセルフホスト型プロジェクト管理ツール（イシュー・ボード・ガントチャート・Wiki・ファイル共有）</p>
+<h3>何ができるか</h3><ul><li>カンバンボードやガントチャートでイシュー（課題）を視覚的に管理できる</li><li>ドキュメント・Wikiをリッチテキストで作成し、全文検索や版履歴も利用できる</li><li>Cloudflare R2（クラウドストレージ）でファイルを管理し、パスワード付き共有リンクを発行できる</li><li>GitHubと連携してコミットやプルリクエストをイシューに自動リンクできる</li><li>REST API・CLIツール・MCP（AIエージェント接続プロトコル）でAIや外部ツールから操作できる</li><li>TOTP二要素認証・OpenID Connect SSO・SCIM自動プロビジョニングなどの企業向けセキュリティ機能を備える</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Cloudflare WorkersとD1・R2だけで動くため、月5ドル程度の低コストでフル機能のプロジェクト管理基盤を自前で持てる点が注目されていると思われる。<span class="guess">推測</span> JiraやBacklogの高コストに悩む小規模チームの代替として、Backlogデータの移行ツールも内蔵している点が評価されている可能性がある。</p>
+<h3>どんな人に役立つか</h3><p>コストを抑えてセルフホストのプロジェクト管理ツールを使いたい小規模チームや個人開発者に向いている。AIエージェントやCLIでタスク管理を自動化したいエンジニアにも活用できる。Backlogからの移行を検討しているチームにも移行ツールが用意されている。</p>
+<h3>技術的なポイント</h3><ul><li>TypeScriptで全体を実装し、Cloudflare Workers（サーバーレス実行環境）上で動作する</li><li>データベースにCloudflare D1（SQLiteベースのエッジDB）、ファイル保存にCloudflare R2（S3互換オブジェクトストレージ）を使用する</li><li>WebフレームワークにHono（軽量なCloudflare Workers向けフレームワーク）を採用し、CSRFやセキュリティヘッダーを組み込んでいる</li><li>Viteのプラグインとして動くVoid（バンドラー）でルート単位のコード分割を行い、初期JSを69.5KB（gzip後20.7KB）に抑えている</li><li>OpenAPI 3.1仕様のREST APIとMCPサーバーを提供し、AIエージェントからの操作にも対応している</li></ul>
+<h3>試し方</h3>
+<ol><li>Node.js 22以上をインストールする（macOS/LinuxまたはWSL経由のWindows）</li><li>Cloudflareアカウントを用意し、wranglerでログインする</li><li>tasklog-cliのdeployコマンドを実行してWorker・D1・R2を自動作成しデプロイする</li><li>最初にサインアップしたユーザーが管理者になる</li></ol>
+<pre><code>npx wrangler login
+npx tasklog-cli@latest deploy</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-11.html#h-natsumeaurlia__tasklog">2026-12-11 はてブ</a>
+<span class="src hatena">はてなブックマーク 4位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

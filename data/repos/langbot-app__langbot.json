@@ -1,0 +1,34 @@
+{
+  "repo": "langbot-app/LangBot",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "多チャットアプリに対応したAIエージェントボット開発・運用プラットフォーム",
+  "features": [
+    "Discord・Telegram・LINE・QQ・WeChat・Slackなど10以上のチャットプラットフォームへの接続に対応している",
+    "OpenAI・Claude・Gemini・DeepSeekなど主要AIモデルや、OllamaでローカルLLMを切り替えて利用できる",
+    "チャット・AIエージェント・ワークフローの3モードでボットの動作を設定でき、ビジュアルキャンバスでフローを作成できる",
+    "社内ドキュメントやFAQを学習させてボットに回答させるナレッジベース機能を持つ",
+    "レート制限・アクセス制御・発言ログ・使用量モニタリングなど本番運用向け機能が揃っている",
+    "プラグイン・MCPサーバー・スキルのマーケットプレイスで機能拡張でき、独自プラグインをPythonで開発できる"
+  ],
+  "why": "推測: IMプラットフォームが多様化する中、1つのダッシュボードで複数のチャットアプリを管理できる点が注目を集めていると思われる。MCP（Model Context Protocol）サーバーや`lbctl` CLIを備えAIエージェントからボットを自動制御できる機能も、開発者コミュニティで話題になっていると推測される。",
+  "whoFor": "WeChat・LINEなどのチャットアプリ上でカスタマーサポートや社内FAQボットを構築したい企業・開発者に最適。DiscordやSlackのコミュニティ管理を自動化したいコミュニティ運営者にも役立つ。セルフホストでデータを自社管理したい場合にも対応している。",
+  "tech": [
+    "Pythonベースで実装されており、ワンコマンドインストーラー（`lbctl` CLI）で管理者権限なしに環境構築できる",
+    "MCP（Model Context Protocol）エンドポイントを内蔵し、AIエージェントからAPIキー認証でボットを制御できる",
+    "DockerおよびKubernetes、Railway、Zeaburなどのクラウドプラットフォームへのデプロイに対応している",
+    "Dify・n8n・Langflow・Cozeなどのノーコード・ローコードAIサービスとの統合にも対応している"
+  ],
+  "tryIt": {
+    "steps": [
+      "macOS/Linuxのターミナルで以下のインストールコマンドを実行し、`lbctl` CLIをセットアップする",
+      "インストール完了後、ブラウザで http://localhost:5300 を開いてダッシュボードにアクセスする",
+      "ダッシュボードでチャットプラットフォーム（Discord等）のBot TokenとAIモデルのAPIキーを設定してボットを作成する"
+    ],
+    "commands": [
+      "curl -fsSL https://langbot.app/install.sh | bash",
+      "git clone https://github.com/langbot-app/LangBot",
+      "cd LangBot/docker && docker compose --profile all up -d"
+    ]
+  }
+}

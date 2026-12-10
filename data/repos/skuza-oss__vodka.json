@@ -1,0 +1,33 @@
+{
+  "repo": "skuza-oss/vodka",
+  "language": "HLSL",
+  "readme": true,
+  "oneLiner": "Windows向けXbox Series互換レイヤー＆デスクトップランチャー（larpフォーク）",
+  "features": [
+    "GUIランチャーまたはPowerShellコマンドラインからゲームを起動できる",
+    "DLSS（深層学習スーパーサンプリング）アップスケーリングとFSR（AMD製アップスケーリング）に対応している",
+    "RTX 20/30/40シリーズではDLSSフレーム生成（MFG-Unlocker内蔵）を利用できる",
+    "modsフォルダからModを読み込めるほか、ウルトラワイド画面サポート（VI-Ultrawide）が内蔵されている",
+    "マウス＆キーボード操作をゲーム内エディターで設定でき、モーションブラーや被写界深度などの映像エフェクトを個別にオフにできる",
+    "オフラインシェーダー事前コンパイル（プレウォーミング）により初回起動時の読み込みを短縮できる"
+  ],
+  "why": "推測: larpをベースにしたXbox Series互換レイヤーの中で、DLSS・FSRといった最新アップスケーリング技術や独自のフレーム生成アンロッカーを統合した点が注目を集めている。ベンチマーク結果でLarpCity比での性能向上が示されており、実用性の高さがユーザーに評価されていると考えられる。",
+  "whoFor": "NVIDIA RTX GPUを搭載したWindows PCでXbox Series向けゲームを高品質・高フレームレートで動かしたいユーザー向け。ウルトラワイドモニターやModを活用したいゲーマーにも適している。",
+  "tech": [
+    "Direct3D 12（D3D12）とShader Model 6.6を使用し、HLSLシェーダーで動作する互換レイヤーを実装している",
+    "Agility SDK 1.620.2に依存し、最新のD3D12機能を利用している",
+    "DLSS Streamline・FidelityFXなどのランタイムをランチャーからインストール可能な構造になっている",
+    "RustとVisual Studio Build Tools、DXC（DirectX Shader Compiler）を使ってソースからビルドできる",
+    "AVX2対応CPUが必要であり、SIMD命令による高速処理を前提とした設計になっている"
+  ],
+  "tryIt": {
+    "steps": [
+      "リリースZIPのSHA-256ハッシュを確認する",
+      "ZIPを書き込み可能なフォルダに展開する",
+      "GUIランチャーを起動し、DLSS・Streamline・FidelityFXなどのランタイムをインストールする",
+      "PC Setupチェッカーで動作要件（RTX GPU・AVX2・SM 6.6など）を確認する",
+      "GUIランチャーまたはPowerShellコマンドラインからゲームを起動する"
+    ],
+    "commands": []
+  }
+}

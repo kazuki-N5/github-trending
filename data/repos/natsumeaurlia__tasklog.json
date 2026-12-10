@@ -1,0 +1,35 @@
+{
+  "repo": "natsumeaurlia/Tasklog",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "Cloudflare上で動くセルフホスト型プロジェクト管理ツール（イシュー・ボード・ガントチャート・Wiki・ファイル共有）",
+  "features": [
+    "カンバンボードやガントチャートでイシュー（課題）を視覚的に管理できる",
+    "ドキュメント・Wikiをリッチテキストで作成し、全文検索や版履歴も利用できる",
+    "Cloudflare R2（クラウドストレージ）でファイルを管理し、パスワード付き共有リンクを発行できる",
+    "GitHubと連携してコミットやプルリクエストをイシューに自動リンクできる",
+    "REST API・CLIツール・MCP（AIエージェント接続プロトコル）でAIや外部ツールから操作できる",
+    "TOTP二要素認証・OpenID Connect SSO・SCIM自動プロビジョニングなどの企業向けセキュリティ機能を備える"
+  ],
+  "why": "推測: Cloudflare WorkersとD1・R2だけで動くため、月5ドル程度の低コストでフル機能のプロジェクト管理基盤を自前で持てる点が注目されていると思われる。推測: JiraやBacklogの高コストに悩む小規模チームの代替として、Backlogデータの移行ツールも内蔵している点が評価されている可能性がある。",
+  "whoFor": "コストを抑えてセルフホストのプロジェクト管理ツールを使いたい小規模チームや個人開発者に向いている。AIエージェントやCLIでタスク管理を自動化したいエンジニアにも活用できる。Backlogからの移行を検討しているチームにも移行ツールが用意されている。",
+  "tech": [
+    "TypeScriptで全体を実装し、Cloudflare Workers（サーバーレス実行環境）上で動作する",
+    "データベースにCloudflare D1（SQLiteベースのエッジDB）、ファイル保存にCloudflare R2（S3互換オブジェクトストレージ）を使用する",
+    "WebフレームワークにHono（軽量なCloudflare Workers向けフレームワーク）を採用し、CSRFやセキュリティヘッダーを組み込んでいる",
+    "Viteのプラグインとして動くVoid（バンドラー）でルート単位のコード分割を行い、初期JSを69.5KB（gzip後20.7KB）に抑えている",
+    "OpenAPI 3.1仕様のREST APIとMCPサーバーを提供し、AIエージェントからの操作にも対応している"
+  ],
+  "tryIt": {
+    "steps": [
+      "Node.js 22以上をインストールする（macOS/LinuxまたはWSL経由のWindows）",
+      "Cloudflareアカウントを用意し、wranglerでログインする",
+      "tasklog-cliのdeployコマンドを実行してWorker・D1・R2を自動作成しデプロイする",
+      "最初にサインアップしたユーザーが管理者になる"
+    ],
+    "commands": [
+      "npx wrangler login",
+      "npx tasklog-cli@latest deploy"
+    ]
+  }
+}

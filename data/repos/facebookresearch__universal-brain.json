@@ -1,0 +1,38 @@
+{
+  "repo": "facebookresearch/universal-brain",
+  "language": "Jupyter Notebook",
+  "readme": true,
+  "oneLiner": "EEG・MEG・iEEG・fMRI・fNIRS の5種類の脳計測デバイスに対応した単一の基盤モデル",
+  "features": [
+    "EEG（脳波）、MEG（脳磁図）、iEEG（頭蓋内脳波）、fMRI（機能的磁気共鳴画像）、fNIRS（近赤外分光）の5種類のデバイスから得た脳信号を1つのモデルで処理できる",
+    "約11万3千時間分の脳計測データで事前学習しており、マスクされた脳信号の再構成とテキスト・音声・画像・動画などの刺激予測を同時に学習する",
+    "NeuralBench（74タスク・60モデルと比較したベンチマーク）で全デバイスのタスクにおいて1位を獲得している",
+    "`pip install universal-brain` で簡単にインストールでき、Hugging Face Hub から重みを自動ダウンロードして利用できる",
+    "xtiny（1.6Mパラメータ）からlarge（308Mパラメータ）まで複数のモデルサイズを提供しており、用途に応じて選択できる",
+    "NeuralBench による評価コマンドや事前学習用スクリプトも同梱されており、研究目的での再利用が可能"
+  ],
+  "why": "推測: 脳計測デバイスはそれぞれ異なる信号特性を持つため、従来は別々のモデルが必要だったが、このモデルは1つのアーキテクチャで5種類を統一的に扱える点が画期的だと考えられる。推測: モデルサイズ・計算量に応じて性能がスケールすることが示されており、大規模言語モデルと同様のスケーリング則が脳信号にも成立する可能性を示唆している点でも注目されている。",
+  "whoFor": "脳計測データを用いた神経科学・NeuroAI（神経情報学と人工知能の融合分野）の研究者に適している。複数の脳計測モダリティを横断した研究や、脳信号デコーディング（脳の信号から刺激や行動を推定する手法）のベースラインモデルを探している開発者にも有用。",
+  "tech": [
+    "各デバイス専用の入力レイヤーを持ち、それ以降は共通のTransformerエンコーダで処理するアーキテクチャを採用している",
+    "fMRIは91kのfs_LR grayordinates（脳表面の標準座標系）、その他のデバイスはチャンネルの3D位置情報をトークンに組み込む設計になっている",
+    "刺激の特徴量にはLlama-3.2-3B（テキスト）、w2v-BERT 2.0（音声）、DINOv2-large（画像）から抽出した5,120次元ベクトルを使用している",
+    "コードはMITライセンス、モデルの重みはCC BY-NC 4.0（非商用限定）で提供されている"
+  ],
+  "tryIt": {
+    "steps": [
+      "Python 3.12以上の環境を用意する",
+      "`pip install universal-brain` でライブラリをインストールする（依存ライブラリ neuroai 0.5.0 も自動でインストールされる）",
+      "`load_processor` と `load_encoder` でモデルとプロセッサを読み込む（初回は Hugging Face Hub から重みが自動ダウンロードされる）",
+      "脳信号データを `(windows, channels, samples)` の形式のテンソルとして渡し、埋め込みベクトルを取得する",
+      "取得した埋め込みを線形プローブなどの下流タスクに利用する"
+    ],
+    "commands": [
+      "pip install universal-brain",
+      "pip install -e \".[dev]\"",
+      "pytest universal_brain",
+      "pip install neuralbench",
+      "neuralbench eeg lite -m universal_brain_eeg -w frozen_no-agg_attentive lpft_no-agg_attentive"
+    ]
+  }
+}

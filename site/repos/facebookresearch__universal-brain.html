@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>facebookresearch/universal-brain | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔎</div><div>
+<h1>facebookresearch/universal-brain</h1>
+<div class="meta"><span>Jupyter Notebook</span>
+<span>初掲載 2026-12-11（Trendshift 16位）</span>
+<a class="gh" href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="facebookresearch__universal-brain" data-repo="facebookresearch/universal-brain" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">EEG・MEG・iEEG・fMRI・fNIRS の5種類の脳計測デバイスに対応した単一の基盤モデル</p>
+<h3>何ができるか</h3><ul><li>EEG（脳波）、MEG（脳磁図）、iEEG（頭蓋内脳波）、fMRI（機能的磁気共鳴画像）、fNIRS（近赤外分光）の5種類のデバイスから得た脳信号を1つのモデルで処理できる</li><li>約11万3千時間分の脳計測データで事前学習しており、マスクされた脳信号の再構成とテキスト・音声・画像・動画などの刺激予測を同時に学習する</li><li>NeuralBench（74タスク・60モデルと比較したベンチマーク）で全デバイスのタスクにおいて1位を獲得している</li><li>`pip install universal-brain` で簡単にインストールでき、Hugging Face Hub から重みを自動ダウンロードして利用できる</li><li>xtiny（1.6Mパラメータ）からlarge（308Mパラメータ）まで複数のモデルサイズを提供しており、用途に応じて選択できる</li><li>NeuralBench による評価コマンドや事前学習用スクリプトも同梱されており、研究目的での再利用が可能</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 脳計測デバイスはそれぞれ異なる信号特性を持つため、従来は別々のモデルが必要だったが、このモデルは1つのアーキテクチャで5種類を統一的に扱える点が画期的だと考えられる。<span class="guess">推測</span> モデルサイズ・計算量に応じて性能がスケールすることが示されており、大規模言語モデルと同様のスケーリング則が脳信号にも成立する可能性を示唆している点でも注目されている。</p>
+<h3>どんな人に役立つか</h3><p>脳計測データを用いた神経科学・NeuroAI（神経情報学と人工知能の融合分野）の研究者に適している。複数の脳計測モダリティを横断した研究や、脳信号デコーディング（脳の信号から刺激や行動を推定する手法）のベースラインモデルを探している開発者にも有用。</p>
+<h3>技術的なポイント</h3><ul><li>各デバイス専用の入力レイヤーを持ち、それ以降は共通のTransformerエンコーダで処理するアーキテクチャを採用している</li><li>fMRIは91kのfs_LR grayordinates（脳表面の標準座標系）、その他のデバイスはチャンネルの3D位置情報をトークンに組み込む設計になっている</li><li>刺激の特徴量にはLlama-3.2-3B（テキスト）、w2v-BERT 2.0（音声）、DINOv2-large（画像）から抽出した5,120次元ベクトルを使用している</li><li>コードはMITライセンス、モデルの重みはCC BY-NC 4.0（非商用限定）で提供されている</li></ul>
+<h3>試し方</h3>
+<ol><li>Python 3.12以上の環境を用意する</li><li>`pip install universal-brain` でライブラリをインストールする（依存ライブラリ neuroai 0.5.0 も自動でインストールされる）</li><li>`load_processor` と `load_encoder` でモデルとプロセッサを読み込む（初回は Hugging Face Hub から重みが自動ダウンロードされる）</li><li>脳信号データを `(windows, channels, samples)` の形式のテンソルとして渡し、埋め込みベクトルを取得する</li><li>取得した埋め込みを線形プローブなどの下流タスクに利用する</li></ol>
+<pre><code>pip install universal-brain
+pip install -e &quot;.[dev]&quot;
+pytest universal_brain
+pip install neuralbench
+neuralbench eeg lite -m universal_brain_eeg -w frozen_no-agg_attentive lpft_no-agg_attentive</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-11.html#d-facebookresearch__universal-brain">2026-12-11</a>
+<span class="src trendshift">Trendshift 16位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
