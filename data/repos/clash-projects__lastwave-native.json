@@ -1,0 +1,31 @@
+{
+  "repo": "Clash-Projects/LastWave-Native",
+  "language": "Kotlin",
+  "readme": true,
+  "oneLiner": "BitPerfect再生やロスレス対応などオーディオマニア向け機能を持つAndroid用YouTube Musicクライアント",
+  "features": [
+    "ビット完全（Bit-Perfect）USB DAC出力と最大24ビットのロスレスFLACアドオンに対応し、高音質再生ができる。",
+    "15バンドのパラメトリックイコライザー・AutoEQプリセット・クロスフェード・AutoMix・テンポ/ピッチ調整などの高度なオーディオ加工機能を備える。",
+    "LRCLIBによるシンクド歌詞、ローマ字変換・翻訳、Spotify Canvasアニメーション背景を表示できる。",
+    "SpotifyとYouTube Musicのアカウントログインとプレイリスト同期、Apple Musicプレイリストのインポートに対応する。",
+    "Listen Together・Last.fmスクロブラー・Discord Rich Presenceなどのソーシャル機能を持つ。",
+    "Material 3 ExpressiveとLiquid Glass UIをサポートし、19種類のMonetテーマとAMOLEDモードで外観をカスタマイズできる。"
+  ],
+  "why": "YouTube Musicの公式アプリが高音質機能やカスタマイズ性に乏しいことへの不満から、オーディオマニア向けの高機能クライアントとして注目されている。推測: BitPerfect再生やFLACロスレス対応など他のオープンソース代替アプリにない機能の組み合わせが差別化要因として関心を集めていると思われる。",
+  "whoFor": "Androidで高音質なYouTube Music再生を求めるオーディオファン、及びSpotifyやApple Musicからの楽曲・プレイリスト移行を検討しているユーザーに向いている。ホームスクリーンウィジェットやAndroid Auto統合を重視するユーザーにも適する。",
+  "tech": [
+    "Android AudioTrackのExclusive Modeを利用したBit-Perfect USB DAC出力でOSのミキサーを迂回し、原音に近い再生を実現している。",
+    "CMakeとAndroid NDKを用いてネイティブC/C++コードをビルドし、低レイテンシのオーディオ処理を実現している。",
+    "Crowdin連携による多言語翻訳と、`./gradlew assembleRelease`でのリリースビルドをサポートしている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHub ReleasesページからStable APKをダウンロードしてAndroid 7.0以上のデバイスにインストールする。",
+      "アプリを開いてYouTube MusicまたはSpotifyアカウントでログインする。",
+      "設定からUSB DACの接続やEQ・ロスレスアドオンを有効化する。"
+    ],
+    "commands": [
+      "./gradlew assembleRelease"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "repo": "mksglu/context-mode",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "ツール出力をコンテキストから切り出してAIコーディングエージェントのコスト・速度を改善するローカルプラグイン",
+  "features": [
+    "フックがツール出力（大きなファイル読み込み・シェル出力・Webフェッチ）を傍受し、フルデータをローカルSQLiteに保存してエージェントには短い返答だけを渡す。",
+    "`ctx_search`ツールでインデックスに保存したデータを全文検索し、必要な部分だけをエージェントが取得できる。",
+    "`ctx_resume`でセッション圧縮（コンテキストウィンドウの圧縮）後もインデックスから状態を復元できる。",
+    "Claude Code・Codex・Gemini CLI・Copilot CLIなど11のAIコーディングエージェントに対応する。",
+    "`npm i -g context-mode && context-mode setup`の2コマンドで全エージェントへ一括インストールできる。",
+    "`ctx_doctor`でセットアップ状態の診断と修復を行える。"
+  ],
+  "why": "LLMのコンテキストウィンドウ消費を劇的に減らすことでAPI費用の節約と応答速度の向上が期待でき、作者の自己計測では中央値99.4%のバイト削減を報告している。推測: Claude CodeなどのAIエージェント利用が急増する中、コンテキスト効率化という実用的な課題への解決策として需要が高まっていると思われる。",
+  "whoFor": "Claude Code・Codex・Gemini CLIなどのAIコーディングエージェントを日常的に使う開発者で、API費用の節約や長い会話でのコンテキスト圧縮問題を解消したい人に向いている。大規模コードベースを扱うプロジェクトにも適している。",
+  "tech": [
+    "エージェントのフック機構を利用してツール出力を傍受し、MCP（Model Context Protocol）ツール経由でエージェントにインデックスアクセスを提供している。",
+    "SQLite FTS5（全文検索拡張）をローカルインデックスとして使い、すべてのデータをユーザーのPC上（`~/.context-mode`）に保存してプライバシーを守っている。",
+    "9つのMCPツール（`ctx_execute`・`ctx_batch`・`ctx_index`・`ctx_search`等）をエクスポーズし、エージェントがプログラマティックにインデックスを操作できる。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Node.js 24.15.0以上をインストールする。",
+      "`npm i -g context-mode`でグローバルインストールする。",
+      "`context-mode setup`でエージェントへの設定を自動適用する。",
+      "通常通りAIエージェントを使うと自動的にコンテキスト節約が始まる。"
+    ],
+    "commands": [
+      "npm i -g context-mode",
+      "context-mode setup",
+      "context-mode doctor"
+    ]
+  }
+}

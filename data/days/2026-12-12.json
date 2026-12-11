@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-12",
+  "collectedAt": "2026-12-12T07:09:32+09:00",
+  "entries": [
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "One command picks the strongest uncensored AI model your computer can run, then installs and tunes it in Ollama so you can chat offline.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "tiann/iDroid",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "language": "HLSL",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anshpay/simbox",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "QwenLM/Qwen-SVG",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Clash-Projects/LastWave-Native",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
+      "language": "Kotlin",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Zagitta/gpu-unlock",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": []
+  }
+}

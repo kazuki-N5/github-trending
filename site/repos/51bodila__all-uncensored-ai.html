@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51bodila/all-uncensored-ai | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>51bodila/all-uncensored-ai</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-12（Trendshift 1位）</span>
+<a class="gh" href="https://github.com/51bodila/all-uncensored-ai" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="51bodila__all-uncensored-ai" data-repo="51bodila/all-uncensored-ai" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">コマンド一つで自分のPCに最強の無検閲AIをローカル導入するCLIツール</p>
+<h3>何ができるか</h3><ul><li>ハードウェア（GPU/VRAM/RAM/空きディスク）を自動検査し、動かせる最強の無検閲モデルを推薦する。</li><li>OllamaとAIモデルを自動インストールし、メモリ量に合わせたコンテキストウィンドウ（8K〜64K）で`my-ai`プロファイルを構成する。</li><li>`uai test`コマンドで主流のAIが回答を避けがちな質問20問を試し、モデルの自由度を検証できる。</li><li>UGIリーダーボードのUGIスコア（回答の自由度）とNatInt（知識量）の2軸でモデルをランキング・比較できる。</li><li>`uai phone`コマンドとPHONE.mdでスマートフォン（PocketPal AI）向けモデルと手順を案内する。</li><li>チャット履歴はすべてローカルに保存され、外部サーバーには送信されない。</li></ul>
+<h3>なぜ注目されているか</h3><p>「無検閲AI」をローカルで動かす需要が高まる中、ハードウェア選定からインストール・設定までをワンコマンドで自動化した点が注目を集めている。OllamaのデフォルトContext（4,096トークン）が原因の「長い会話で記憶が消える」問題を自動修正する工夫も評価されている。<span class="guess">推測</span> プライバシーや検閲を気にするユーザー層が増える中で、手軽に始められるオールインワン構成が受け入れられていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>プライバシーを重視しつつ、商用AIサービスの制限を受けずにAIを試したい個人ユーザーや研究者に向いている。GPU付きPCを持つユーザーがローカルLLMを手っ取り早く試す入口としても使いやすい。</p>
+<h3>技術的なポイント</h3><ul><li>OllamaをバックエンドとしてLLMをローカル実行し、APIはlocalhost限定に制限することでプライバシーを担保している。</li><li>UGIリーダーボードのデータを参照してモデルを「自由度」と「知識量」の2軸でスコアリングする仕組みを持つ。</li><li>空きメモリ量からコンテキストウィンドウサイズを自動計算してOllamaのプロファイルに書き込み、4Kトラップを回避している。</li></ul>
+<h3>試し方</h3>
+<ol><li>macOS/Linuxのターミナルでインストールスクリプトを実行する。</li><li>`uai list`で利用可能なモデル一覧を確認する。</li><li>`uai chat`でAIとチャットを開始する。</li><li>`uai test`で20問テストを実行し、モデルの自由度を確認する。</li></ol>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash
+uai list
+uai chat
+uai test</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-12.html#d-51bodila__all-uncensored-ai">2026-12-12</a>
+<span class="src trendshift">Trendshift 1位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anshpay/simbox | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📱</div><div>
+<h1>anshpay/simbox</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-12（Trendshift 8位）</span>
+<a class="gh" href="https://github.com/anshpay/simbox" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="anshpay__simbox" data-repo="anshpay/simbox" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">LinuxでmacOSなしにiOS/watchOSシミュレーターやmacOS VMを動かすCLIオーケストレーター</p>
+<h3>何ができるか</h3><ul><li>x86sim経由でx86_64 Linux上にiOS/iPadOS/watchOS/tvOS 27.2の未変更シミュレーターをVM不要で実行できる。</li><li>Metal-over-VulkanバックエンドでSwiftUI・XCTest・React Native・FlutterのビルドとLLDBデバッグに対応する。</li><li>reims-vgpu・QEMU/KVMベースのmacOS 26/27ゲストをvGPUつきで提供し、スタンバイからの復帰が高速（中央値316ms）と主張する。</li><li>NVIDIA・AMD（RADV）・Intel GPU、CPUのみのソフトウェアVulkanフォールバックをサポートする。</li><li>`simbox iphone`コマンドでLinux上にiPhoneシミュレーション環境を素早く起動できる。</li></ul>
+<h3>なぜ注目されているか</h3><p>macOSを持たずにiOSアプリ開発環境をLinuxに構築したいという需要は根強く、VM不要での高速起動を主張するアプローチが注目されている。<span class="guess">推測</span> Apple Silicon以降のmacOS移行コストを避けたいLinuxユーザーやCI/CD環境向けの用途として関心を集めていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>Macを持たずにiOS/iPadOSアプリの開発・テストをしたいLinuxユーザーやCI環境の管理者に向いている。React NativeやFlutterなどクロスプラットフォーム開発者がLinux上でAppleプラットフォームのテストをしたい場合にも役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>x86simというARM64 Apple SimulatorをLinux x86_64上で実行するバックエンドを利用している。</li><li>Metal APIをVulkan API（RADV経由）に変換するグラフィックスレイヤーを介してAppleのGPU APIを再現している。</li><li>QEMU/KVMとAmbrosia（reims-vgpu）を組み合わせ、仮想GPUつきのmacOS KVMゲストを構築している。</li></ul>
+<h3>試し方</h3>
+<ol><li>Python 3.12以上をインストールし、リポジトリをクローンする。</li><li>`pip install -e .`で依存関係をインストールする。</li><li>Xcodeとシミュレーターランタイムを別途入手し、`simbox native setup`を実行する。</li><li>`simbox dev`または`simbox native run`でシミュレーターを起動する。</li></ol>
+<pre><code>git clone https://github.com/anshpay/simbox &amp;&amp; cd simbox
+pip install -e .
+simbox native setup
+simbox dev
+simbox vm</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-12.html#d-anshpay__simbox">2026-12-12</a>
+<span class="src trendshift">Trendshift 8位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mksglu/context-mode | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧩</div><div>
+<h1>mksglu/context-mode</h1>
+<div class="meta"><span>JavaScript</span>
+<span>初掲載 2026-12-12（Trendshift 15位）</span>
+<a class="gh" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="mksglu__context-mode" data-repo="mksglu/context-mode" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">ツール出力をコンテキストから切り出してAIコーディングエージェントのコスト・速度を改善するローカルプラグイン</p>
+<h3>何ができるか</h3><ul><li>フックがツール出力（大きなファイル読み込み・シェル出力・Webフェッチ）を傍受し、フルデータをローカルSQLiteに保存してエージェントには短い返答だけを渡す。</li><li>`ctx_search`ツールでインデックスに保存したデータを全文検索し、必要な部分だけをエージェントが取得できる。</li><li>`ctx_resume`でセッション圧縮（コンテキストウィンドウの圧縮）後もインデックスから状態を復元できる。</li><li>Claude Code・Codex・Gemini CLI・Copilot CLIなど11のAIコーディングエージェントに対応する。</li><li>`npm i -g context-mode &amp;&amp; context-mode setup`の2コマンドで全エージェントへ一括インストールできる。</li><li>`ctx_doctor`でセットアップ状態の診断と修復を行える。</li></ul>
+<h3>なぜ注目されているか</h3><p>LLMのコンテキストウィンドウ消費を劇的に減らすことでAPI費用の節約と応答速度の向上が期待でき、作者の自己計測では中央値99.4%のバイト削減を報告している。<span class="guess">推測</span> Claude CodeなどのAIエージェント利用が急増する中、コンテキスト効率化という実用的な課題への解決策として需要が高まっていると思われる。</p>
+<h3>どんな人に役立つか</h3><p>Claude Code・Codex・Gemini CLIなどのAIコーディングエージェントを日常的に使う開発者で、API費用の節約や長い会話でのコンテキスト圧縮問題を解消したい人に向いている。大規模コードベースを扱うプロジェクトにも適している。</p>
+<h3>技術的なポイント</h3><ul><li>エージェントのフック機構を利用してツール出力を傍受し、MCP（Model Context Protocol）ツール経由でエージェントにインデックスアクセスを提供している。</li><li>SQLite FTS5（全文検索拡張）をローカルインデックスとして使い、すべてのデータをユーザーのPC上（`~/.context-mode`）に保存してプライバシーを守っている。</li><li>9つのMCPツール（`ctx_execute`・`ctx_batch`・`ctx_index`・`ctx_search`等）をエクスポーズし、エージェントがプログラマティックにインデックスを操作できる。</li></ul>
+<h3>試し方</h3>
+<ol><li>Node.js 24.15.0以上をインストールする。</li><li>`npm i -g context-mode`でグローバルインストールする。</li><li>`context-mode setup`でエージェントへの設定を自動適用する。</li><li>通常通りAIエージェントを使うと自動的にコンテキスト節約が始まる。</li></ol>
+<pre><code>npm i -g context-mode
+context-mode setup
+context-mode doctor</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-12.html#d-mksglu__context-mode">2026-12-12</a>
+<span class="src trendshift">Trendshift 15位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

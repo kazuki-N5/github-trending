@@ -1,0 +1,35 @@
+{
+  "repo": "anshpay/simbox",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "LinuxでmacOSなしにiOS/watchOSシミュレーターやmacOS VMを動かすCLIオーケストレーター",
+  "features": [
+    "x86sim経由でx86_64 Linux上にiOS/iPadOS/watchOS/tvOS 27.2の未変更シミュレーターをVM不要で実行できる。",
+    "Metal-over-VulkanバックエンドでSwiftUI・XCTest・React Native・FlutterのビルドとLLDBデバッグに対応する。",
+    "reims-vgpu・QEMU/KVMベースのmacOS 26/27ゲストをvGPUつきで提供し、スタンバイからの復帰が高速（中央値316ms）と主張する。",
+    "NVIDIA・AMD（RADV）・Intel GPU、CPUのみのソフトウェアVulkanフォールバックをサポートする。",
+    "`simbox iphone`コマンドでLinux上にiPhoneシミュレーション環境を素早く起動できる。"
+  ],
+  "why": "macOSを持たずにiOSアプリ開発環境をLinuxに構築したいという需要は根強く、VM不要での高速起動を主張するアプローチが注目されている。推測: Apple Silicon以降のmacOS移行コストを避けたいLinuxユーザーやCI/CD環境向けの用途として関心を集めていると考えられる。",
+  "whoFor": "Macを持たずにiOS/iPadOSアプリの開発・テストをしたいLinuxユーザーやCI環境の管理者に向いている。React NativeやFlutterなどクロスプラットフォーム開発者がLinux上でAppleプラットフォームのテストをしたい場合にも役立つ。",
+  "tech": [
+    "x86simというARM64 Apple SimulatorをLinux x86_64上で実行するバックエンドを利用している。",
+    "Metal APIをVulkan API（RADV経由）に変換するグラフィックスレイヤーを介してAppleのGPU APIを再現している。",
+    "QEMU/KVMとAmbrosia（reims-vgpu）を組み合わせ、仮想GPUつきのmacOS KVMゲストを構築している。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Python 3.12以上をインストールし、リポジトリをクローンする。",
+      "`pip install -e .`で依存関係をインストールする。",
+      "Xcodeとシミュレーターランタイムを別途入手し、`simbox native setup`を実行する。",
+      "`simbox dev`または`simbox native run`でシミュレーターを起動する。"
+    ],
+    "commands": [
+      "git clone https://github.com/anshpay/simbox && cd simbox",
+      "pip install -e .",
+      "simbox native setup",
+      "simbox dev",
+      "simbox vm"
+    ]
+  }
+}
