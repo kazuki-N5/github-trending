@@ -1,0 +1,32 @@
+{
+  "repo": "anomalyco/darkline",
+  "language": "",
+  "readme": true,
+  "oneLiner": "Rust製の無料ネイティブPDFリーダー兼エディタ",
+  "features": [
+    "高速描画、タブ、テキスト選択と検索ができる。",
+    "スキャン画像向けのOCRに対応する。",
+    "ページ編集、マークアップ、フォーム、署名に対応する。",
+    "すべての機能がdarklineコマンドとしても使え、スクリプトやエージェントから操作できる。",
+    "AI機能は含まないと明記している。"
+  ],
+  "why": "推測: ネイティブで軽いPDFツールと、CLIで自動化できる点が評価された可能性がある。",
+  "whoFor": "PDFの閲覧・編集・署名を軽いアプリで行いたい人や、PDF処理を自動化したい開発者に向く。",
+  "tech": [
+    "Rustで書かれ、同作者のGUI基盤Rune上に構築されている。",
+    "GPU描画のほかCPUタイル描画に切り替えられる(READER_GPU=0)。",
+    "署名検証はローカルのシステムルート証明書で行う。",
+    "Nixでのビルドにも対応し、ライセンスはApache-2.0またはMIT。"
+  ],
+  "tryIt": {
+    "steps": [
+      "rustupのcargoでビルドする。Linuxではlibxkbcommon-devが必要。",
+      "ビルド後にアプリまたはCLIを実行する。"
+    ],
+    "commands": [
+      "cargo build --release",
+      "target/release/reader-desktop file.pdf",
+      "target/release/darkline info file.pdf --json"
+    ]
+  }
+}

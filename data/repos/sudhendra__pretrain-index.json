@@ -1,0 +1,31 @@
+{
+  "repo": "Sudhendra/pretrain-index",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "基盤モデルの事前学習技術を集めたMarkdown中心の知識ベース兼ライトグラフ",
+  "features": [
+    "354件の事前学習技術の仕様(一次情報に基づく)と、それらをつなぐ1,450本の関係エッジを収録している。",
+    "24のフロンティアラボのアクセラレータ構成やネットワーク構成などの資料を含む。",
+    "39件の主要モデルの学習レシピ(GPT-3、Llama、DeepSeekなど)をまとめている。",
+    "REST API(Scalarドキュメント付き)とリモートMCPサーバーで外部から参照できる。"
+  ],
+  "why": "推測: LLM事前学習のノウハウを体系的に整理し、AIエージェントから使える形(API/MCP)で公開している点が評価された可能性がある。",
+  "whoFor": "LLMの事前学習手法を調べたい研究者・学生や、AIエージェントに知識を与えたい開発者に向く。",
+  "tech": [
+    "Node.js 22.12以上の組み込みnode:sqliteとSQLite FTS5で全文検索を実現し、ネイティブビルドは不要。",
+    "1,104件の出典をarXivやDOIで自動検証するスクリプトがある。",
+    "Cloudflare Pages上でAPIとMCPを公開している。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Node.js 22.12以上を用意する。",
+      "依存関係をインストールし、検証後にサーバーを起動する。"
+    ],
+    "commands": [
+      "npm install",
+      "npm run check",
+      "npm test",
+      "npm start"
+    ]
+  }
+}

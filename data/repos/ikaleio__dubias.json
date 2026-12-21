@@ -1,0 +1,30 @@
+{
+  "repo": "Ikaleio/dubias",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "LLMの出力する数字の偏りから、APIの裏のモデルを見分けるツール",
+  "features": [
+    "モデルに1〜355の整数を約300個挙げさせ、その偏りを指紋として参照ライブラリと比較し、近いモデルを順位付けする。",
+    "Web版、CLI(fpd)、TypeScript/Rust/Go/PythonのSDKを提供する。",
+    "OpenAI Responses、Chat Completions、Anthropic Messagesに対応する。",
+    "GPT、Claude、Gemini、Grok、Qwen、DeepSeekなどの参照サンプルを閲覧・エクスポートできる。"
+  ],
+  "why": "推測: APIの提供元が宣伝と別のモデルにすり替える問題への関心が高く、数百個の整数だけで判別できる手軽さが注目された可能性がある。",
+  "whoFor": "サードパーティのLLM APIが本物のモデルを使っているか確かめたい人や、モデル判別の仕組みに興味がある人に向く。",
+  "tech": [
+    "「ランダムに選んで」と頼んでも、モデルごとに好む数字や末尾の桁に偏りが出ることを利用している。",
+    "CLIとSDKは同じスコアリング方式を共有する。",
+    "任意のトークナイザープローブも使える。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Webサイト lm.ikale.io で返答を貼り付けるかAPIモードで試せる。",
+      "CLIはbunxやnpxで直接実行できる。"
+    ],
+    "commands": [
+      "bunx --bun lmfpd@latest -b https://api.example.com/v1 -k sk-xxx -m gpt-6-astra",
+      "npm install lmfpd-sdk",
+      "pip install lmfpd"
+    ]
+  }
+}

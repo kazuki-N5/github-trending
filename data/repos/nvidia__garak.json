@@ -1,0 +1,28 @@
+{
+  "repo": "NVIDIA/garak",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "LLMの脆弱性を自動で探るNVIDIA製のスキャナ",
+  "features": [
+    "プロンプトインジェクション、情報漏えい、ジェイルブレイク、幻覚、有害表現など190以上のプローブ(攻撃テスト)を備える。",
+    "素のモデルからガードレール付きアプリまで検査できる。",
+    "静的、動的、適応型のプローブを組み合わせる。",
+    "nmapやMetasploitのようなLLM版の診断ツールと位置づけている。"
+  ],
+  "why": "推測: LLM導入が広がる中で、レッドチーム(攻撃側の視点での検査)を自動化できる定番ツールとして需要が高まっているためと考えられる。",
+  "whoFor": "LLMアプリのセキュリティ検査をしたい開発者・セキュリティ担当者に向く。自分が許可を持つ対象にのみ使うこと。",
+  "tech": [
+    "Pythonで書かれたコマンドラインツールで、Linux、macOS、Windowsに対応する。",
+    "論文(arXiv 2406.11036)があり、Apache-2.0ライセンス。"
+  ],
+  "tryIt": {
+    "steps": [
+      "PyPIからインストールする。",
+      "最新版が必要ならGitHubから直接入れる。"
+    ],
+    "commands": [
+      "python -m pip install -U garak",
+      "python -m pip install -U git+https://github.com/NVIDIA/garak.git@main"
+    ]
+  }
+}

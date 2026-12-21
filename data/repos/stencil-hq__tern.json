@@ -1,0 +1,29 @@
+{
+  "repo": "stencil-hq/tern",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "Rust製の独自UIで動く、Electronを使わない多機能ターミナル",
+  "features": [
+    "セッションがウィンドウを閉じても残り、他の画面にも引き継げるマルチプレクサ型ターミナル。",
+    "Webビューやバンドル版Chromiumを使わず、DOM、CSSエンジン、文字整形、GPU描画をすべてRustで実装したと説明している。",
+    "Mermaid図、差分、数式、Webページをターミナル内に表示できる。",
+    "7プラットフォーム、13種のブロック、73種のコマンドレンズ、5種のGPUバックエンドをうたう。"
+  ],
+  "why": "推測: Electron製アプリの重さへの不満が強い中で、ネイティブで軽いターミナルを掲げた点と、見栄えの良い紹介画像が注目された可能性がある。",
+  "whoFor": "ターミナルを一日中使う開発者や、Rustによる独自GUIスタックに興味がある人に向く。",
+  "tech": [
+    "Stencil社独自のネイティブUIスタック(保持型DOM、CSSエンジン、GPUレンダラ)がRustで書かれている。",
+    "インストーラは署名付きマニフェストでダウンロードを検証し、自動更新を行うと説明している。",
+    "4種のSDKを提供するとある。"
+  ],
+  "tryIt": {
+    "steps": [
+      "macOS・Linuxはシェルスクリプト、WindowsはPowerShellでインストールする。",
+      "実行前にスクリプトの内容を確認すること。"
+    ],
+    "commands": [
+      "curl -fsSL https://stencil.so/tern.sh | sh",
+      "irm https://stencil.so/tern.ps1 | iex"
+    ]
+  }
+}

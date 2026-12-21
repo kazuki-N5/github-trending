@@ -1,0 +1,31 @@
+{
+  "repo": "simulacra-inc/chibi-tts",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "4.5Mパラメータの小型日本語音声合成(24kHz)",
+  "features": [
+    "テキストから24kHzの音声を生成する日本語TTS。",
+    "読みとアクセントは別モデルchibi-yomiが決める。",
+    "重みはint4で3.1MBと小さく、chibi-runtimeでブラウザ上でも動く。",
+    "yamatoとmioの2種類の声がある。"
+  ],
+  "why": "推測: 極小モデルでブラウザ上でも実時間の約100倍で動く点が注目された可能性がある。",
+  "whoFor": "軽量な音声合成をWebアプリや組み込みに使いたい人、小型モデルの学習手法に興味がある人に向く。",
+  "tech": [
+    "Transformerのテキストエンコーダと継続長予測器を含む4.5Mパラメータのモデル。",
+    "教師モデルの出力で学習する蒸留を使っている(READMEの比較実験より)。",
+    "音素誤り率は0.43%(yamato)/0.73%(mio)と報告されている。",
+    "WebAssembly(相対SIMD)でブラウザ実行する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンしてuvで依存関係を入れる。",
+      "Hugging Faceの重みを使い、README掲載のPythonコードで音声を生成する。"
+    ],
+    "commands": [
+      "git clone https://github.com/simulacra-inc/chibi-tts.git",
+      "cd chibi-tts",
+      "uv sync"
+    ]
+  }
+}
