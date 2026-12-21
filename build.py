@@ -165,6 +165,13 @@ def meta_line(e: dict, r: dict | None) -> str:
     return "".join(parts)
 
 
+def homepage_link(r: dict | None) -> str:
+    homepage = (r or {}).get("homepage")
+    if not homepage:
+        return ""
+    return f'<a class="gh" href="{esc(homepage)}" target="_blank" rel="noopener">公式サイト ↗</a>'
+
+
 # ---------- まとめ記事 ----------
 
 def day_page(d: dict, repos: dict, first: dict, emoji: dict) -> str:
@@ -188,7 +195,7 @@ def day_page(d: dict, repos: dict, first: dict, emoji: dict) -> str:
 <td>{esc(one)}</td><td>{'<span class="chip new">新規</span>' if new else '<span class="chip dup">既出</span>'}</td></tr>""")
             head = f"""<div class="rhead"><div class="emoji">{emoji[key]}</div><div>
 <div class="rank">{i + 1}</div><h2><a href="../repos/{key}.html">{esc(name)}</a></h2>
-<div class="meta">{meta_line(e, r)}<a class="gh" href="https://github.com/{esc(name)}" target="_blank" rel="noopener">GitHub ↗</a>{like_button(key, name)}</div></div></div>"""
+<div class="meta">{meta_line(e, r)}{homepage_link(r)}<a class="gh" href="https://github.com/{esc(name)}" target="_blank" rel="noopener">GitHub ↗</a>{like_button(key, name)}</div></div></div>"""
             if new:
                 cards.append(f"""<article class="repo full" id="{anchor}">{head}
 <div class="content">{repo_body(r, e)}</div>
@@ -231,7 +238,7 @@ def repo_page(key: str, repos: dict, appearances: list, first: dict, emoji: dict
 <h1>{esc(name)}</h1>
 <div class="meta">{f'<span>{esc((r or {}).get("language") or f.get("language"))}</span>' if (r or {}).get("language") or f.get("language") else ''}
 <span>初掲載 {f['date']}（{esc(label(f))}）</span>
-<a class="gh" href="https://github.com/{esc(name)}" target="_blank" rel="noopener">GitHub ↗</a>{like_button(key, name)}</div></div></div>
+{homepage_link(r)}<a class="gh" href="https://github.com/{esc(name)}" target="_blank" rel="noopener">GitHub ↗</a>{like_button(key, name)}</div></div></div>
 <div class="content">{repo_body(r, f)}</div>
 <h3 class="hist-title">掲載履歴</h3><ul class="history">{history}</ul>
 </article>
@@ -249,7 +256,8 @@ def index_page(days: list, repos: dict, emoji: dict) -> str:
             "weekly": bool(d.get("weekly")),
             "lists": [{"id": lst, "title": title, "entries": pick(entries)} for lst, title, entries in day_lists(d)],
         } for d in days],
-        "repos": {k: {"repo": r.get("repo"), "oneLiner": r.get("oneLiner", ""), "language": r.get("language", "")}
+        "repos": {k: {"repo": r.get("repo"), "oneLiner": r.get("oneLiner", ""), "language": r.get("language", ""),
+                      "homepage": r.get("homepage", "")}
                   for k, r in repos.items()},
         "emoji": emoji,
         "src": SRC, "listId": LIST_ID, "listName": LIST_NAME, "listPill": LIST_PILL,
@@ -270,6 +278,7 @@ const label = a => SRC[a.source] + (a.sourceRank ? ` ${a.sourceRank}位` : "");
 const score = e => e.users ? `${e.users} users` : e.stars ? `★ ${e.stars}` : "";
 const emojiOf = k => emoji[k] || "📦";
 const nameOf = (k, fb) => (repos[k] && repos[k].repo) || fb;
+const homepageOf = k => (repos[k] && repos[k].homepage) || "";
 
 const appearances = [];
 for (const d of days)
@@ -297,6 +306,7 @@ function card(e, date, list, pos) {
       <div class="meta"><span class="src ${e.source}">${esc(label(e))}</span>
         ${score(e) ? `<span>${esc(score(e))}</span>` : ""}
         ${dup ? `<span class="chip dup">既出</span><span>初掲載 ${fmt(f.date)}</span>` : '<span class="chip new">新規</span>'}
+        ${homepageOf(k) ? `<a class="gh" href="${esc(homepageOf(k))}" target="_blank" rel="noopener">公式サイト ↗</a>` : ""}
         <a class="gh" href="https://github.com/${esc(name)}" target="_blank" rel="noopener">GitHub ↗</a>${likeBtn(k, name)}</div>
     </div></article>`;
 }
@@ -361,6 +371,7 @@ function renderLikes() {
         <div class="meta">${isNaN(at) ? "" : `<span>いいね ${at.getMonth() + 1}/${at.getDate()}</span>`}
           ${lang ? `<span>${esc(lang)}</span>` : ""}
           ${list.length ? `<span>初掲載 ${fmt(list[0].date)}・${list.length}回掲載</span>` : ""}
+          ${homepageOf(k) ? `<a class="gh" href="${esc(homepageOf(k))}" target="_blank" rel="noopener">公式サイト ↗</a>` : ""}
           <a class="gh" href="https://github.com/${esc(name)}" target="_blank" rel="noopener">GitHub ↗</a>${likeBtn(k, name)}</div>
       </div></article>`;
     });

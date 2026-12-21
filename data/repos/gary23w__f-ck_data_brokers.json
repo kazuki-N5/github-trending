@@ -1,5 +1,6 @@
 {
   "repo": "gary23w/f-ck_data_brokers",
+  "homepage": "https://databrokers.dev/",
   "language": "Python",
   "readme": true,
   "oneLiner": "個人情報削除依頼をデータブローカーへ自動送信する依存なしPythonツール",
