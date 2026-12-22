@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>deepseek-ai/3FS | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>deepseek-ai/3FS</h1>
+<div class="meta"><span>C++</span>
+<span>初掲載 2026-12-23（Trendshift 20位）</span>
+<a class="gh" href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="deepseek-ai__3fs" data-repo="deepseek-ai/3FS" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AI学習・推論向けの高性能分散ファイルシステム Fire-Flyer File System</p>
+<h3>何ができるか</h3><ul><li>多数のSSDとRDMAネットワークを使い、共有ストレージとして高スループットを実現する。</li><li>CRAQ（連鎖複製）により強い一貫性を保つ。</li><li>FUSEとUSRBIO（ユーザー空間リングI/O）など複数のI/Oインターフェースを提供する。</li><li>データ準備、データローダー、チェックポイント、推論時のKVCache保存を想定している。</li><li>vnextブランチには消失訂正符号(EC)と専用のKVCacheクライアントが追加されている。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> DeepSeekが本番運用する大規模クラスタの実績（READMEの帯域幅の数値）と、LLM推論のKVCache保存という関心の高い用途が注目につながったと考えられる。</p>
+<h3>どんな人に役立つか</h3><p>大規模なAI学習・推論基盤、分散ストレージやHPCに関心がある研究者・インフラエンジニア。</p>
+<h3>技術的なポイント</h3><ul><li>メタデータサービスはステートレスで、FoundationDBなどのトランザクション対応KVストアを使う。</li><li>ビルドにはClang 18、CMake、Rustが必要で、Dockerのビルド環境が推奨されている。</li><li>対象ホストにはx86_64でSSE4.2とAVX2、またはARMv8-A(LSE)が必要。</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンしてサブモジュールを取得する。</li><li>推奨のDockerビルド環境を作ってその中でビルドする。</li></ol>
+<pre><code>git submodule update --init --recursive
+docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker
+docker run --rm -it -v &quot;$PWD&quot;:/workspace -w /workspace 3fs-build-env:dev bash</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-23.html#d-deepseek-ai__3fs">2026-12-23</a>
+<span class="src trendshift">Trendshift 20位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

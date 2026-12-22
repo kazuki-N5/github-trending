@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kitten/react-tla | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>kitten/react-tla</h1>
+<div class="meta">
+<span>初掲載 2026-12-23（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/kitten/react-tla" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="kitten__react-tla" data-repo="kitten/react-tla" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">TLA+の有界モデルでReactコードのバグを見つける検証ツール</p>
+<h3>何ができるか</h3><ul><li>TLA+（状態遷移を数学的に記述する形式仕様言語）の有界モデルでReactのライブラリやアプリの状態ロジックを検証する。</li><li>公開の利用者向け契約（consumer contracts）と、Reactの挙動を確認する適合性ハーネスを備える。</li><li>react-tla find や react-tla explain useState などのコマンドでAPIの挙動を調べられる。</li><li>READMEの例として、useSyncExternalStoreの2つのリーダーが古いスナップショットで一致し得る問題を紹介している。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 形式手法をReactの実用的なバグ探しに応用する珍しい試みだと考えられる。</p>
+<h3>どんな人に役立つか</h3><p>Reactのライブラリ作者や、状態管理・並行レンダリングの正しさを厳密に検証したい上級開発者。</p>
+<h3>技術的なポイント</h3><ul><li>TypeScriptとnpmパッケージ（@0no-co/react-tla）として提供される。</li><li>READMEはReact 19.3.1などのバージョン固定を前提にしている。</li><li>検証は有界（範囲を区切った）モデルなので、READMEでも範囲と限界の確認が促されている。</li></ul>
+<h3>試し方</h3>
+<ol><li>npmから開発依存としてインストールする。</li><li>react-tla find や explain でモデルを調べる。</li></ol>
+<pre><code>pnpm add -D @0no-co/react-tla react@19.3.1 react-dom@19.3.1 &quot;typescript@^6.0.3&quot;
+react-tla find
+react-tla explain useState --walk</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-23.html#h-kitten__react-tla">2026-12-23 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>3 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

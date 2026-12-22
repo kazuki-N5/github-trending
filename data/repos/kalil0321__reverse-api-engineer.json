@@ -1,0 +1,31 @@
+{
+  "repo": "kalil0321/reverse-api-engineer",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "Webサイトの通信を記録し、型付きAPIクライアントを自動生成するツール",
+  "features": [
+    "ウェブサイトと目的を指定すると、ブラウザの通信をHARファイルに記録する。",
+    "記録した通信をモデルが読み、Python・JavaScript・TypeScript・Goなど多数の言語でAPIクライアントを生成する。",
+    "人が操作するManualモードと、AIエージェントが閲覧するAgentモードを切り替えられる。",
+    "Claude Code、Codex、Cursor、OpenCode向けのskillとして導入できる。"
+  ],
+  "why": "推測: DevToolsでの通信解析とクライアント作成という面倒な作業を自動化できる点が、開発者に刺さったと考えられる。",
+  "whoFor": "公式APIが無いサイトのデータを扱いたい開発者や、自動化を効率化したい人。利用先の規約は各自で確認が必要。",
+  "tech": [
+    "HAR（HTTP通信の記録形式）を入力にして、LLMがエンドポイントを推定してコードを書く。",
+    "Agentモードは、PlaywrightやChrome DevToolsのMCPサーバー経由でブラウザを操作する。",
+    "Manualモードは任意でPlaywrightのChromiumを使う。"
+  ],
+  "tryIt": {
+    "steps": [
+      "pipまたはuvでインストールする。",
+      "reverse-api-engineerを起動し、取得したい内容を入力する。"
+    ],
+    "commands": [
+      "uv tool install reverse-api-engineer",
+      "pip install reverse-api-engineer",
+      "npx skills add kalil0321/reverse-api-engineer",
+      "reverse-api-engineer"
+    ]
+  }
+}

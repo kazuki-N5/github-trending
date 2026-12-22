@@ -1,0 +1,30 @@
+{
+  "repo": "kitten/react-tla",
+  "language": "",
+  "readme": true,
+  "oneLiner": "TLA+の有界モデルでReactコードのバグを見つける検証ツール",
+  "features": [
+    "TLA+（状態遷移を数学的に記述する形式仕様言語）の有界モデルでReactのライブラリやアプリの状態ロジックを検証する。",
+    "公開の利用者向け契約（consumer contracts）と、Reactの挙動を確認する適合性ハーネスを備える。",
+    "react-tla find や react-tla explain useState などのコマンドでAPIの挙動を調べられる。",
+    "READMEの例として、useSyncExternalStoreの2つのリーダーが古いスナップショットで一致し得る問題を紹介している。"
+  ],
+  "why": "推測: 形式手法をReactの実用的なバグ探しに応用する珍しい試みだと考えられる。",
+  "whoFor": "Reactのライブラリ作者や、状態管理・並行レンダリングの正しさを厳密に検証したい上級開発者。",
+  "tech": [
+    "TypeScriptとnpmパッケージ（@0no-co/react-tla）として提供される。",
+    "READMEはReact 19.3.1などのバージョン固定を前提にしている。",
+    "検証は有界（範囲を区切った）モデルなので、READMEでも範囲と限界の確認が促されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "npmから開発依存としてインストールする。",
+      "react-tla find や explain でモデルを調べる。"
+    ],
+    "commands": [
+      "pnpm add -D @0no-co/react-tla react@19.3.1 react-dom@19.3.1 \"typescript@^6.0.3\"",
+      "react-tla find",
+      "react-tla explain useState --walk"
+    ]
+  }
+}

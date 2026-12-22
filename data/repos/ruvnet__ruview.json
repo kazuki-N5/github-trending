@@ -1,0 +1,27 @@
+{
+  "repo": "ruvnet/RuView",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "WiFi電波だけで人の在室・呼吸・心拍・姿勢を検知するセンシング基盤",
+  "features": [
+    "ESP32センサーのWiFi CSI（チャネル状態情報）から、人の在室や人数、出入りを壁越しでも検知する。",
+    "呼吸数・心拍数・睡眠の質など、カメラやウェアラブル無しで生体信号を推定する。",
+    "WiFi CSIから17点の身体キーポイントによるカメラ不要の姿勢推定ができる。",
+    "Home Assistant（MQTT）、Apple Home、Google Home、Alexa（Matter経由）と連携できる。",
+    "CSIの記録・モデル学習・LoRAプロファイル切替といったモデル運用の流れを備える。"
+  ],
+  "why": "推測: 「WiFiで壁越しに見える」「カメラ不要」というインパクトと、スマートホーム連携の手軽さが注目を集めたと考えられる。",
+  "whoFor": "スマートホームでプライバシーに配慮した在室検知や見守りをしたい人、無線センシングの研究者・ホビイスト。",
+  "tech": [
+    "CSIは、WiFi電波が人体で乱される様子を示す物理層の情報で、低価格なESP32で取得している。",
+    "実装はRustが中心で、MQTT公開やMatterブリッジなど複数の連携口を持つ。",
+    "READMEは、統合RFモデルの精度が実データ検証前で合成データ段階だと明記している。"
+  ],
+  "tryIt": {
+    "steps": [
+      "README冒頭のStart here（docs/user-guide.md）から導入手順を読む。",
+      "Home Assistantでは--mqttフラグを付けて起動すると連携できる（READMEの説明）。"
+    ],
+    "commands": []
+  }
+}

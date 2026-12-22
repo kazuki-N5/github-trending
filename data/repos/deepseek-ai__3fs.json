@@ -1,0 +1,31 @@
+{
+  "repo": "deepseek-ai/3FS",
+  "language": "C++",
+  "readme": true,
+  "oneLiner": "AI学習・推論向けの高性能分散ファイルシステム Fire-Flyer File System",
+  "features": [
+    "多数のSSDとRDMAネットワークを使い、共有ストレージとして高スループットを実現する。",
+    "CRAQ（連鎖複製）により強い一貫性を保つ。",
+    "FUSEとUSRBIO（ユーザー空間リングI/O）など複数のI/Oインターフェースを提供する。",
+    "データ準備、データローダー、チェックポイント、推論時のKVCache保存を想定している。",
+    "vnextブランチには消失訂正符号(EC)と専用のKVCacheクライアントが追加されている。"
+  ],
+  "why": "推測: DeepSeekが本番運用する大規模クラスタの実績（READMEの帯域幅の数値）と、LLM推論のKVCache保存という関心の高い用途が注目につながったと考えられる。",
+  "whoFor": "大規模なAI学習・推論基盤、分散ストレージやHPCに関心がある研究者・インフラエンジニア。",
+  "tech": [
+    "メタデータサービスはステートレスで、FoundationDBなどのトランザクション対応KVストアを使う。",
+    "ビルドにはClang 18、CMake、Rustが必要で、Dockerのビルド環境が推奨されている。",
+    "対象ホストにはx86_64でSSE4.2とAVX2、またはARMv8-A(LSE)が必要。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリをクローンしてサブモジュールを取得する。",
+      "推奨のDockerビルド環境を作ってその中でビルドする。"
+    ],
+    "commands": [
+      "git submodule update --init --recursive",
+      "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker",
+      "docker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash"
+    ]
+  }
+}

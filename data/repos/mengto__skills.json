@@ -1,0 +1,25 @@
+{
+  "repo": "MengTo/Skills",
+  "language": "HTML",
+  "readme": true,
+  "oneLiner": "AIコーディングエージェントに渡せる、Web・3D・ゲーム制作用スキル集",
+  "features": [
+    "ランディングページ、3Dシーン、ゲームの制作手順をまとめたSKILL.mdを多数公開している。",
+    "Three.jsによる3D部屋、ゲームのボス、ダンジョン生成、VFX、キャラクターリグなどの題材を含む。",
+    "プロジェクト履歴の記録や、YouTubeチュートリアルの構成を作るワークフロー用スキルもある。",
+    "各スキルは実際に作った作品（threeui.comなど）と対応している。"
+  ],
+  "why": "推測: 実在の作品とセットで公開され、CodexやClaude Codeにそのまま渡せる点が支持されたと考えられる。",
+  "whoFor": "AIエージェントでWebデザインやThree.jsゲームを作りたいデザイナー・開発者。",
+  "tech": [
+    "SKILL.mdは、エージェントに作業手順を教えるMarkdown形式の指示書。",
+    "3D表現はThree.jsを前提にしている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "作りたいページや場面に近いSKILL.mdのリンクを選ぶ。",
+      "そのSKILL.mdをCodex、Claude Code、Cursorなどに渡して指示する。"
+    ],
+    "commands": []
+  }
+}

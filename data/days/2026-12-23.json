@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-23",
+  "collectedAt": "2026-12-23T07:09:25+09:00",
+  "entries": [
+    {
+      "repo": "21ar/open-ui",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "",
+      "language": "Swift",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "NVIDIA/NOCA",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "google/GNM",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Moh4696/300-free-resource-websites",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "300 hand-picked free websites across 19 categories, each with an honest one-line review.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "the-shop/mitnc",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HuhDept/WinRust",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "the LLM vulnerability scanner",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "MengTo/Skills",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "kitten/react-tla",
+        "source": "hatena",
+        "desc": "Find bugs in your React code with bounded TLA+ models, consumer contracts, and a conformance harness of React",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 1
+      }
+    ]
+  }
+}
