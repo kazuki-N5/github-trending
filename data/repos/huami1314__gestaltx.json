@@ -1,0 +1,24 @@
+{
+  "repo": "huami1314/GestaltX",
+  "language": "Swift",
+  "oneLiner": "iOS 27向けのMobileGestaltエディタ",
+  "features": [
+    "MobileGestalt の CacheExtra フィールドを読み取り・検索・追加・編集・削除できる。",
+    "地域コードやデバイスのプリセットを適用できる。",
+    "書き込み前に自動でバックアップを取り、復元・書き出しができる。",
+    "変更前後を確認してから書き込み、プリセットごとに元に戻せる。",
+    "exploit 段階のログ表示と手動の respring ができる。"
+  ],
+  "why": "推測: iOS 27 beta 向けにデバイス機能フラグを編集できる点が、カスタマイズ愛好家の関心を集めたとみられる。",
+  "whoFor": "iOS の内部設定に詳しい上級者。システム設定を書き換えるためデバイスの不具合のリスクがあり、自己責任で使う必要がある。",
+  "tech": [
+    "SwiftUI 製のiPhone/iPadアプリ（GPLv3）。",
+    "MobileGestalt はデバイスの機能情報を保持する iOS の内部データで、その plist を編集する。",
+    "書き込みを検証しバックアップと組み合わせて安全性を高める設計。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  },
+  "readme": true
+}

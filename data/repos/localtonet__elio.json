@@ -1,0 +1,26 @@
+{
+  "repo": "localtonet/elio",
+  "language": "C#",
+  "oneLiner": "全プラットフォーム対応の高速・無料・OSSのターミナル/SSHクライアント",
+  "features": [
+    "Windows・macOS・Linux・iOS・Android で動く単一のネイティブアプリとして使える。",
+    "SSH接続、ローカルシェル、スニペット、複数サーバー同時操作ができる。",
+    "Windows・Linux・Mac のリモートデスクトップも表示できる。",
+    "サーバー情報や鍵をエンドツーエンド暗号化で端末間同期できる。",
+    "ターミナル共有やプラグインにも対応する。"
+  ],
+  "why": "推測: Electron を使わずGPU描画で軽快に動く点と、同期サーバーも含めて無料のOSSである点が評価されているとみられる。",
+  "whoFor": "複数サーバーをSSHで管理するエンジニアや、PCとスマホで同じ接続設定を使いたい人。",
+  "tech": [
+    "ターミナルエンジンに libghostty-vt を使い、Skia と HarfBuzz で描画する。",
+    "WebView を使わないネイティブUIで、出力を画面の処理速度に合わせて引き取るため大量出力でも固まりにくい。",
+    "同期サーバーは暗号文のみを保存し、Docker で自前運用できる。"
+  ],
+  "tryIt": {
+    "steps": [
+      "公式サイト elio.sh からダウンロードするか、Android は Google Play から入手する。"
+    ],
+    "commands": []
+  },
+  "readme": true
+}

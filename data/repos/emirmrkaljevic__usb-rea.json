@@ -1,0 +1,29 @@
+{
+  "repo": "emirmrkaljevic/usb-rea",
+  "language": "Python",
+  "oneLiner": "USB通信キャプチャからプロトコルを推定しドライバを生成",
+  "features": [
+    "usbmon や USBPcap の pcap/pcapng キャプチャを読み込む。",
+    "ラベル付けした操作からコマンドとプロトコル構造を推定する。",
+    "根拠のフレーム番号を付けた Markdown レポートを出力する。",
+    "独立して動く pyusb ドライバを生成する。",
+    "CLI と MCP サーバーの両方で使える。"
+  ],
+  "why": "推測: Windows 専用アプリしかないガジェットの解析という面倒な作業を自動化する点が注目されたとみられる。",
+  "whoFor": "RGBコントローラやケースLCDなど、ベンダー専用アプリしかないUSB機器をLinux等から扱いたい人。ハードウェア無しでデモを試せる。",
+  "tech": [
+    "キャプチャ中のバイト列から、カウンタ・ルックアップ・CRC16 などの規則を推定する。",
+    "NZXT Kraken X のファン制御コマンドを実機ドライバと同じバイト列で復元できると述べている。",
+    "生成ドライバは libusb 経由の pyusb を使う。"
+  ],
+  "tryIt": {
+    "steps": [
+      "pip でインストールし、同梱のデモを実行する。"
+    ],
+    "commands": [
+      "pip install usb-rea",
+      "usb-rea demo --device fan"
+    ]
+  },
+  "readme": true
+}

@@ -1,0 +1,28 @@
+{
+  "repo": "uumit-ai/dsh-uumit-remote",
+  "language": "JavaScript",
+  "oneLiner": "DeepSeek HarnessをUUMit経由で遠隔利用するプラグイン",
+  "features": [
+    "UUMit クライアント無しで、スマホや別PCから手元のPCの DSH を開ける。",
+    "会話・ターミナル・ファイル・設定を本機と同様に使える。",
+    "DSH サイドバーの「リモートアクセス」から接続する。",
+    "アクセス可能な相手の設定や招待・認可を管理できる。"
+  ],
+  "why": "推測: DeepSeek Harness を外出先から手軽に使えるようにする点が注目されたとみられる。",
+  "whoFor": "DeepSeek Harness を使っていて、スマホや他のPCからも同じ環境に入りたい人。UUMit アカウントと Node.js 22.19 以上が必要。",
+  "tech": [
+    "プラグインは DSH 自身のプロセス内で動き、UUMit のトンネルに直接接続する。",
+    "他のプログラムをダウンロード・起動せず、ローカルでポートも開かない。",
+    "Web 版・デスクトップ版の両方に対応する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "DSH のプラグインを追加して dsh web を再起動する。",
+      "サイドバーの「リモートアクセス」から UUMit に接続する。"
+    ],
+    "commands": [
+      "dsh plugin --profile web add dsh-uumit-remote"
+    ]
+  },
+  "readme": true
+}

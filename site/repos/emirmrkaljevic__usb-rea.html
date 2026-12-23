@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>emirmrkaljevic/usb-rea | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🔍</div><div>
+<h1>emirmrkaljevic/usb-rea</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-24（Trendshift 14位）</span>
+<a class="gh" href="https://github.com/emirmrkaljevic/usb-rea" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="emirmrkaljevic__usb-rea" data-repo="emirmrkaljevic/usb-rea" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">USB通信キャプチャからプロトコルを推定しドライバを生成</p>
+<h3>何ができるか</h3><ul><li>usbmon や USBPcap の pcap/pcapng キャプチャを読み込む。</li><li>ラベル付けした操作からコマンドとプロトコル構造を推定する。</li><li>根拠のフレーム番号を付けた Markdown レポートを出力する。</li><li>独立して動く pyusb ドライバを生成する。</li><li>CLI と MCP サーバーの両方で使える。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Windows 専用アプリしかないガジェットの解析という面倒な作業を自動化する点が注目されたとみられる。</p>
+<h3>どんな人に役立つか</h3><p>RGBコントローラやケースLCDなど、ベンダー専用アプリしかないUSB機器をLinux等から扱いたい人。ハードウェア無しでデモを試せる。</p>
+<h3>技術的なポイント</h3><ul><li>キャプチャ中のバイト列から、カウンタ・ルックアップ・CRC16 などの規則を推定する。</li><li>NZXT Kraken X のファン制御コマンドを実機ドライバと同じバイト列で復元できると述べている。</li><li>生成ドライバは libusb 経由の pyusb を使う。</li></ul>
+<h3>試し方</h3>
+<ol><li>pip でインストールし、同梱のデモを実行する。</li></ol>
+<pre><code>pip install usb-rea
+usb-rea demo --device fan</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-24.html#d-emirmrkaljevic__usb-rea">2026-12-24</a>
+<span class="src trendshift">Trendshift 14位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

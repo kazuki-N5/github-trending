@@ -1,0 +1,25 @@
+{
+  "repo": "PycKamil/skyfall",
+  "language": "Swift",
+  "oneLiner": "画面を読んで操作を提案する、ローカル完結のMac操作エージェント",
+  "features": [
+    "画面を読み取り、ユーザーの依頼に沿った次の操作を計画して提示する。",
+    "音声またはテキストで依頼でき、実行前に提案内容を確認できる（「Just Show Me」モードあり）。",
+    "アクセシビリティツリーで取れない部品は視覚的グラウンディング（画面上の位置特定）で補う。",
+    "画面データやプロンプトをクラウドへ送らない。"
+  ],
+  "why": "推測: 画面操作エージェントを外部送信なしのオンデバイスで動かす点と、Gemma 4 E2B と Apple Core AI を使う新しさが注目されたとみられる。",
+  "whoFor": "プライバシーを保ったままMacを自然言語で操作したい人や、オンデバイスLLMエージェントの実装例を知りたい人。Apple silicon・macOS 27以上が必要。",
+  "tech": [
+    "LiteRT-LM と Gemma 4 E2B を Apple Neural Engine 上で動かして計画と画面理解を行う。",
+    "音声認識は Parakeet TDT と Silero VAD（発話区間検出）、または Apple の SpeechAnalyzer を使う。",
+    "Swift 6 製で、LiteRT-LM のナイトリービルドに依存するアルファ版（バージョンは config/runtime.lock で固定）。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Releases から macOS 版をダウンロードする（セットアップ時に約3.2GBのモデルを取得）。"
+    ],
+    "commands": []
+  },
+  "readme": true
+}

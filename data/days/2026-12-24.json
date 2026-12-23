@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-24",
+  "collectedAt": "2026-12-24T07:09:26+09:00",
+  "entries": [
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HuhDept/WinRust",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "PycKamil/skyfall",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "NVIDIA/NOCA",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "localtonet/elio",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and Android.",
+      "language": "C#",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anthropics/crypto-notes",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "",
+      "language": "Lean",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "RxinnotRstar/Rxinns-video-museum",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "收录某些奇怪的视频。",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "LewisOrton/tailremote",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "sai2fast/zword",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cloudspannerecosystem/spannercg",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Moh4696/300-free-resource-websites",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "300 hand-picked free websites across 19 categories, each with an honest one-line review.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "emirmrkaljevic/usb-rea",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "21ar/open-ui",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "",
+      "language": "Swift",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "language": "Swift",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "uumit-ai/dsh-uumit-remote",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": []
+  }
+}
