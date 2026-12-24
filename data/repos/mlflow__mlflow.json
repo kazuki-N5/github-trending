@@ -1,0 +1,32 @@
+{
+  "repo": "mlflow/mlflow",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "AIエージェント・LLM・MLモデルの開発と運用を支えるオープンソース基盤",
+  "features": [
+    "LLMアプリの実行をトレースして、デバッグや監視に使える。",
+    "評価、プロンプトの管理と最適化ができる。",
+    "モデルやコストを管理するAI Gatewayを備える。",
+    "Docker、Kubernetes、各クラウドで自己ホストできる。",
+    "OpenAIなどのクライアントを autolog() で自動的に計装できる。"
+  ],
+  "why": "推測: 従来の機械学習の実験管理から、LLMやエージェントの運用管理まで機能を広げたことが注目されていると考えられる。READMEでは月間ダウンロード数が6000万を超えるとしている。",
+  "whoFor": "機械学習やLLMアプリを開発する学生・エンジニア。実験の記録や評価を整理したい人。",
+  "tech": [
+    "MLflowサーバーを起動し、set_tracking_uri で接続する。",
+    "mlflow.openai.autolog() で呼び出しを自動的に記録する。",
+    "記録はMLflowのUIで確認できる。"
+  ],
+  "tryIt": {
+    "steps": [
+      "MLflowサーバーを起動する。",
+      "コードでトラッキング先を設定してautologを有効にし、通常通りLLMを呼ぶ。",
+      "http://localhost:5000 でトレースを確認する。"
+    ],
+    "commands": [
+      "uvx mlflow server",
+      "mlflow.set_tracking_uri(\"http://localhost:5000\")",
+      "mlflow.openai.autolog()"
+    ]
+  }
+}

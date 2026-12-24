@@ -1,0 +1,29 @@
+{
+  "repo": "Cosmo/pectin",
+  "language": "C",
+  "readme": true,
+  "oneLiner": "Raspberry Pi 5上でmacOSを直接動かす実験的プロジェクト",
+  "features": [
+    "仮想マシンなしで、Raspberry Pi 5、Compute Module 5、Raspberry Pi 500+上でmacOSを起動する。",
+    "Metalによるハードウェアアクセラレーションの描画と、2台のディスプレイ表示（例: 4K 60Hz と 1440p 144Hz）に対応する。",
+    "USB、GPIO、Wi-Fi、Bluetooth、ギガビットEthernet、NVMe/USB/microSDからの起動が動作する。",
+    "macOSは専用のドライブから起動するので、ドライブを抜けば元の環境に戻せる。"
+  ],
+  "why": "推測: 本来Apple製品でしか動かないmacOSをRaspberry Piで、GPU描画つきで動かすという意外性が注目されていると考えられる。",
+  "whoFor": "OSの低レベル部分、ブートやデバイスドライバに興味がある人。Apple siliconのMac、対応するPi、32GB以上の予備ドライブが必要で、実験的なため自己責任で試す。",
+  "tech": [
+    "READMEによると、macOSのUSBドライバにはAppleの純正ドライバを使っている。",
+    "描画はVideoCore VII GPU向けにMetalを動かしている。",
+    "インストーラ pectin-prepare がAppleからmacOSをダウンロードして検証し、ドライブに書き込む。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Apple siliconのMacで、予備のドライブ（32GB以上）を接続する。",
+      "インストーラで準備する。ドライブ全体が消去される。",
+      "ドライブをPiに接続して電源を入れる。初回起動は15分ほどかかる。"
+    ],
+    "commands": [
+      "./pectin-prepare"
+    ]
+  }
+}

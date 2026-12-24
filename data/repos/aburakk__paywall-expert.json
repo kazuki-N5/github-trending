@@ -1,0 +1,31 @@
+{
+  "repo": "ABurakk/paywall-expert",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "アプリのペイウォールと価格の判断を支援するClaude Codeスキル",
+  "features": [
+    "ABテストの結果から、採用、保留、ロールバックのいずれかを判定する。",
+    "価格を上げたとき、購入者がどれだけ減ると損になるかを計算する。",
+    "ペイウォール画面のスクリーンショットを採点し、問題点と文案の改善案を出す。",
+    "市場の平均との比較、App Reviewの却下リスク、新しいペイウォールの設計も行う。",
+    "過去の判断を記録して、同じ施策を繰り返さないようにする。"
+  ],
+  "why": "推測: 計算を言語モデルに任せず付属のスクリプトで行う設計と、変換率でなくユーザー当たりの純収益を重視する方針が注目されていると考えられる。",
+  "whoFor": "サブスクリプション型アプリを運営する個人開発者やプロダクト担当者。",
+  "tech": [
+    "損益分岐点、必要サンプル数、有意性の計算は scripts/pw.py で行い、Python 3.8以上だけで動く。",
+    "小さなサンプルでは、結果が良く見えても保留と判定する。",
+    "ベンチマークはAdaptyのState of Paywalls 2026レポートに基づく。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Claude Codeでマーケットプレイスを追加してプラグインをインストールする。",
+      "新しいセッションを開始して、コマンドを実行する。"
+    ],
+    "commands": [
+      "/plugin marketplace add adaptyteam/paywall-expert",
+      "/plugin install paywall-expert@paywall-expert",
+      "/paywall-expert audit"
+    ]
+  }
+}

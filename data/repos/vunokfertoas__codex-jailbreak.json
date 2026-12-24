@@ -1,0 +1,29 @@
+{
+  "repo": "vunokfertoas/codex-jailbreak",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "Codex CLIの承認・サンドボックス設定を切り替えるローカルCLI（宣伝色が強い）",
+  "features": [
+    "Codex CLIの4つの設定（approval_policy、sandbox_mode、model_instructions、exec_override）をスイッチとして扱う。",
+    "enable で全項目を有効にし、disable で元に戻し、status で状態を表示する。",
+    "状態はローカルの codex-jailbreak.state.json に書き込む。",
+    "Claude Code、Codex、DeepSeek Harness、Antigravityなど複数のホストに対応するとしている。"
+  ],
+  "why": "推測: 中国語圏のAIコーディングツール利用者の関心が高いキーワードを前面に出した宣伝的な README で、注目を集めていると考えられる。テスト結果は作者の自己申告で、第三者の検証ではない。",
+  "whoFor": "AIコーディングエージェントの承認やサンドボックスの仕組みを学びたい人。ただし安全機能を無効化する用途なので、使う場合は自己責任で、自分の環境だけにとどめるべき。",
+  "tech": [
+    "Python 3.10以上で動くCLIで、設定をJSONの状態ファイルとして管理する。",
+    "READMEによると、ネットワークには接続せずローカルのJSONだけを書き換える。",
+    "READMEの『301以上のテスト』『全項目合格』は自己測定で、README自身が非第三者評価と断っている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "状態を確認してから、有効化・無効化を試す。"
+    ],
+    "commands": [
+      "python -m codex_jailbreak status",
+      "python -m codex_jailbreak enable",
+      "python -m codex_jailbreak disable"
+    ]
+  }
+}

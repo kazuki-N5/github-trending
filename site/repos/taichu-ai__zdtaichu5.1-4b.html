@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taichu-AI/ZDTaichu5.1-4B | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧬</div><div>
+<h1>Taichu-AI/ZDTaichu5.1-4B</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-25（Trendshift 3位）</span>
+<a class="gh" href="https://github.com/Taichu-AI/ZDTaichu5.1-4B" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="taichu-ai__zdtaichu5.1-4b" data-repo="Taichu-AI/ZDTaichu5.1-4B" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">物理世界の理解と長い作業手順のロボット操作を行う4B規模のマルチモーダルモデル</p>
+<h3>何ができるか</h3><ul><li>テキスト・複数視点の画像・動画を入力として、自然言語の推論、行動計画、ロボット制御用Pythonプログラムを出力する。</li><li>複数視点の画像から物体の3D姿勢を推定し、動画上で状態の変化を追跡する。</li><li>複雑な指示をサブゴールに分解し、各ステップ後に結果を確認して、失敗時は計画を立て直す。</li><li>LIBERO-PRO・RoboTwin 2.0・RoboCasa365・RoboDojoの4つのシミュレーションと実機の双腕ロボットを1つのモデルで扱う。</li><li>モデルの重み、SFT/強化学習の学習パイプライン、評価環境、学習データを公開している。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 4Bという小さなモデルでロボット操作のベンチマークにおいて大きなモデルに迫る、または上回る結果を示し、重みや学習用データまで公開している点が注目されていると考えられる。README には2026年12月の公開と記載がある。</p>
+<h3>どんな人に役立つか</h3><p>ロボット学習やVLM（画像と言語を扱うモデル）に興味がある学生・研究者。小規模モデルで身体性AI（ロボットなど実世界で動くAI）を試したい人に向く。</p>
+<h3>技術的なポイント</h3><ul><li>言語デコーダにQwen3.5-4B、視覚エンコーダに動的解像度対応のC-RADIOv4-Hを組み合わせている。</li><li>PyRUAという実行基盤で、VLA（視覚・言語・行動モデル）ツールの呼び出しとEEF（エンドエフェクタ＝手先）の直接制御を切り替える。</li><li>全パラメータのSFT（教師あり微調整）と非同期オンライン強化学習の学習パイプラインを備える。</li></ul>
+<h3>試し方</h3>
+<ol><li>リポジトリをクローンする。</li><li>Hugging Face または ModelScope からモデルの重みをダウンロードする。</li></ol>
+<pre><code>git clone https://github.com/Taichu-AI/ZDTaichu5.1-4B.git
+cd ZDTaichu5.1-4B
+pip install -U huggingface_hub
+hf download TaichuAI/ZDTaichu5.1-4B --local-dir ./ZDTaichu5.1-4B-Model</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-25.html#d-taichu-ai__zdtaichu5.1-4b">2026-12-25</a>
+<span class="src trendshift">Trendshift 3位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

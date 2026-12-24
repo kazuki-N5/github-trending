@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABurakk/paywall-expert | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🛠️</div><div>
+<h1>ABurakk/paywall-expert</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2026-12-25（Trendshift 20位）</span>
+<a class="gh" href="https://github.com/ABurakk/paywall-expert" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="aburakk__paywall-expert" data-repo="ABurakk/paywall-expert" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">アプリのペイウォールと価格の判断を支援するClaude Codeスキル</p>
+<h3>何ができるか</h3><ul><li>ABテストの結果から、採用、保留、ロールバックのいずれかを判定する。</li><li>価格を上げたとき、購入者がどれだけ減ると損になるかを計算する。</li><li>ペイウォール画面のスクリーンショットを採点し、問題点と文案の改善案を出す。</li><li>市場の平均との比較、App Reviewの却下リスク、新しいペイウォールの設計も行う。</li><li>過去の判断を記録して、同じ施策を繰り返さないようにする。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 計算を言語モデルに任せず付属のスクリプトで行う設計と、変換率でなくユーザー当たりの純収益を重視する方針が注目されていると考えられる。</p>
+<h3>どんな人に役立つか</h3><p>サブスクリプション型アプリを運営する個人開発者やプロダクト担当者。</p>
+<h3>技術的なポイント</h3><ul><li>損益分岐点、必要サンプル数、有意性の計算は scripts/pw.py で行い、Python 3.8以上だけで動く。</li><li>小さなサンプルでは、結果が良く見えても保留と判定する。</li><li>ベンチマークはAdaptyのState of Paywalls 2026レポートに基づく。</li></ul>
+<h3>試し方</h3>
+<ol><li>Claude Codeでマーケットプレイスを追加してプラグインをインストールする。</li><li>新しいセッションを開始して、コマンドを実行する。</li></ol>
+<pre><code>/plugin marketplace add adaptyteam/paywall-expert
+/plugin install paywall-expert@paywall-expert
+/paywall-expert audit</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-25.html#d-aburakk__paywall-expert">2026-12-25</a>
+<span class="src trendshift">Trendshift 20位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
