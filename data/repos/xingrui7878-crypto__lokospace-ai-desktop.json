@@ -1,0 +1,22 @@
+{
+  "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "language": "TypeScript",
+  "readme": false,
+  "oneLiner": "複数のAIエージェントをグループチャットで協働させるデスクトップ（README 未確認）",
+  "features": [
+    "説明文によると、マルチエージェントのワークスペースとAIプラグインの枠組みを提供する。",
+    "Claude Code、Codex、DeepSeekのハーネスをグループチャットに持ち込める。",
+    "ネイティブUIやSOPオーケストレーションを備えたAIプラグインを開発・収益化できる。",
+    "企業向けのFDEソリューションを掲げている。"
+  ],
+  "why": "推測: Claude CodeやCodexなど複数のエージェントを一つのチャットで扱える点が、現在の関心と合致している。",
+  "whoFor": "複数のAIエージェントを協働させるツールやプラグインの開発に関心がある開発者に向く。",
+  "tech": [
+    "説明文によればTypeScriptで書かれている。",
+    "READMEが取得できず、詳細な仕組みは確認できていない。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

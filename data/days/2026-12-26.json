@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-26",
+  "collectedAt": "2026-12-26T07:09:29+09:00",
+  "entries": [
+    {
+      "repo": "yetone/alma",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "fursonek/smooth",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "RxinnotRstar/Rxinns-video-museum",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "收录某些奇怪的视频。",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "future-agi/omega",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "farmerjiang/Cyber-Museum-Zihan-Meng",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "赛博博物馆展品——孟子涵",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "future-agi/future-agi",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "h4ckf0r0day/obscura",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "The headless browser for AI agents and web scraping",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HuhDept/WinRust",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cheng8214/LenoMusic",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
+      "language": "PowerShell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "VUILabsAI/Luna-Translator",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thesysdev/openui",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "NVlabs/nanolize",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": []
+  }
+}

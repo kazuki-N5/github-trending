@@ -1,0 +1,31 @@
+{
+  "repo": "yetone/alma",
+  "language": "Go",
+  "readme": true,
+  "oneLiner": "Claude CodeやCodexのエージェントをチャットで束ねるAIエージェント用GUI",
+  "features": [
+    "Claude Code・Codex・piの各エージェントをチャット形式で一覧表示する。",
+    "どのエージェントが人の対応待ちかを知らせ、PCやスマホから返答できる。",
+    "主要なモデルプロバイダ、スキル、MCP、内蔵ブラウザ、ローカルメモリを備えた独自エージェントを持つ。",
+    "macOS・Windows・Linux・iPhone・Androidに対応する。"
+  ],
+  "why": "推測: 複数のAIコーディングエージェントを同時に動かす場面が増え、その状況を一画面で管理し、スマホからも操作できる点が関心を集めている。",
+  "whoFor": "Claude CodeやCodexを複数並行で使い、離席中も進捗確認や返答をしたい開発者に向く。",
+  "tech": [
+    "デスクトップ版はGoとMygoで作られ、各OSのネイティブウィンドウを使う。",
+    "バックエンドのalma-serverはNode.js製で、REST+WebSocket API、SQLite(Drizzle)を使う。",
+    "iOSはSwift/SwiftUI、AndroidはKotlin/Jetpack Composeで実装されている。",
+    "スマホとデスクトップはエンドツーエンド暗号化のリレーサーバで接続される。"
+  ],
+  "tryIt": {
+    "steps": [
+      "alma.nowのダウンロードページから各OS用インストーラを入手する。",
+      "ソースから動かす場合は依存をインストールしてサーバをビルドし、デスクトップアプリを起動する。"
+    ],
+    "commands": [
+      "pnpm install",
+      "pnpm build:server",
+      "cd desktop-native && go run ."
+    ]
+  }
+}
