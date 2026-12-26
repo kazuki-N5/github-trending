@@ -1,0 +1,28 @@
+{
+  "repo": "thisnick/agent-wechat",
+  "language": "Rust",
+  "readme": true,
+  "oneLiner": "公式アプリ不要のオープンソース微信クライアント代替",
+  "features": [
+    "デスクトップアプリ、wx CLI、HTTP/WebSocket API、OpenClawプラグインから微信を使える。",
+    "DM・グループ・写真/動画・音声・Moments・Favoritesなど日常機能を網羅する。",
+    "JSON出力CLIやイベントストリーム、スコープ付きAPIトークンなど自動化向け機能がある。",
+    "Rust・WebAssembly・Node.jsに組み込めるwechat-protocolクレートを提供する。"
+  ],
+  "why": "推測: 微信をAIエージェントやスクリプトから正式アプリなしで操作できる点が注目されたと思われる。",
+  "whoFor": "微信の自動化やAIエージェント連携を試したい開発者。",
+  "tech": [
+    "GUI操作やメモリフックに頼らず、Rustでプロトコルを直接扱う。",
+    "公式のLinux版プロファイルを読み書きできる。",
+    "デスクトップ・CLI・APIが同じバックエンドを共有する。",
+    "wasm32対応の純Rustクレートを使える。"
+  ],
+  "tryIt": {
+    "steps": [
+      "GitHub Releasesからインストーラをダウンロードする。",
+      "『Use this device』またはほかのhubへの接続を選ぶ。",
+      "微信プロファイルを追加し、スマホでサインインを承認する。"
+    ],
+    "commands": []
+  }
+}

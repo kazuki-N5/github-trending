@@ -1,0 +1,27 @@
+{
+  "repo": "openai/openai-live-esp32",
+  "language": "C",
+  "readme": true,
+  "oneLiner": "ESP32向けOpenAI Live API(音声)実験用SDK",
+  "features": [
+    "ESP32ボードで音声アシスタントを作るC言語のコアSDKを提供する。",
+    "ESP-IDF向けのWebRTC/Opusアダプタを含む。",
+    "Waveshare・M5Stack CoreS3・Sonatinoなどのデバイス例がある。",
+    "StackChanやESP-Mosaicoのカメラ/センサー付き例もある。"
+  ],
+  "why": "推測: OpenAI公式組織のリポジトリで、安価なマイコンから音声モデルを直接使える点が注目されたと思われる。",
+  "whoFor": "組み込みデバイスで音声AIを試したいハード寄りの開発者。公式サポート外の実験的プロジェクトである。",
+  "tech": [
+    "移植しやすいC製プロトコルライブラリとESP-IDFアダプタの2層構成になっている。",
+    "libpeer由来のWebRTC転送を別パッケージとして持つ。",
+    "音声は24kHzで入出力する。",
+    "QEMU上で動くハードウェア非依存のテストがある。"
+  ],
+  "tryIt": {
+    "steps": [
+      "docs/core.md の統合ガイドを読む。",
+      "Wi-Fi接続後にlive_esp32_start()を呼ぶ構成を理解する。"
+    ],
+    "commands": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "repo": "jordanful/supergif",
+  "language": "",
+  "readme": true,
+  "oneLiner": "同画質で26〜32%小さくなるRust製GIFエンコーダ",
+  "features": [
+    "動画をGIFに変換するCLIである。",
+    "標準のGIF89a形式のままファイルサイズを減らす。",
+    "--rateで画質とサイズを調整できる。",
+    "macOS(Apple silicon/Intel)とLinux向けを配布している。"
+  ],
+  "why": "推測: 古い形式のGIFで他ツールより約3割小さくできるという性能比較が注目されたと思われる。",
+  "whoFor": "サイズの小さいGIFを作りたい人や、画像圧縮に興味のある人。",
+  "tech": [
+    "シーンごとにパレットを作り、前フレームの変化しない部分を再利用する。",
+    "圧縮コストを色選択の指針にする。",
+    "FFmpegとPython 3.11以上が必要。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Homebrewでインストールする。",
+      "短い動画でまず試す。"
+    ],
+    "commands": [
+      "brew install jordanful/tap/supergif",
+      "supergif --fps 20 --width 640 input.mp4 output.gif",
+      "supergif --fps 20 --width 640 --rate 2.5 input.mp4 smaller.gif"
+    ]
+  }
+}

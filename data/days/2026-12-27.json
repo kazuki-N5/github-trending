@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-27",
+  "collectedAt": "2026-12-27T07:09:23+09:00",
+  "entries": [
+    {
+      "repo": "fursonek/smooth",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/bloodshot",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "A code-first film studio written in Blood",
+      "language": "Objective-C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "context-dot-dev/blood-browser",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "yetone/alma",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thesysdev/openui",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "jualatikah/rob",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "",
+      "language": "CSS",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "pingdotgg/t3os",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "openai/openai-live-esp32",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "xirtus/Mapsynth",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "mathematically better textures",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HuhDept/WinRust",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "GoogleCloudPlatform/knowledge-compiler",
+        "source": "hatena",
+        "desc": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 56,
+        "sourceRank": 1
+      },
+      {
+        "repo": "1c3d1v3r/C-Portify",
+        "source": "hatena",
+        "desc": "USB-B to USB-C conversion kit",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 2
+      },
+      {
+        "repo": "jordanful/supergif",
+        "source": "hatena",
+        "desc": "A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      }
+    ]
+  }
+}

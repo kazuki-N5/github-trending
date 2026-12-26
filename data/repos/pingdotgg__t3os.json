@@ -1,0 +1,29 @@
+{
+  "repo": "pingdotgg/t3os",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "AIエージェント専用に作られたヘッドレスOS（早期アルファ）",
+  "features": [
+    "予備PCをエージェント実行用の専用マシンにするOSイメージを作る。",
+    "エージェントがsudoパスワードや権限エラーなしで作業できるようにする。",
+    "スクリーンショット取得など、エージェントが必要とする道具を最初から備える。",
+    "セットアップはコーディングエージェントに任せられる。"
+  ],
+  "why": "推測: 著名な開発者による率直なREADMEと、エージェント向けOSという発想が注目されたと思われる。",
+  "whoFor": "空いているPCでAIエージェントを並列稼働させたい人。作者自身が一般向けではないと述べており、対象PCは消去される。",
+  "tech": [
+    "Ubuntu 26.04の上にかけたカスタマイズ集である。",
+    "作者によれば、自身のMacと比べエージェントのマシン起因エラーを約70%減らしたという。",
+    "早期アルファで、注意して使うよう警告されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "ホームにあるコーディングエージェントにREADMEの指示文を貼る。",
+      "エージェントが提示する計画を確認し、問題なければ進める。",
+      "手動でもdocs/setup-by-hand.mdで設定できる。"
+    ],
+    "commands": [
+      "curl -fsSL -o ~/t3os.tar.gz https://github.com/pingdotgg/t3os/releases/latest/download/t3os.tar.gz && mkdir ~/t3os && tar xzf ~/t3os.tar.gz -C ~ && rm ~/t3os.tar.gz"
+    ]
+  }
+}

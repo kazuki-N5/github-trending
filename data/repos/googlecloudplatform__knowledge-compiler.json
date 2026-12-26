@@ -1,0 +1,30 @@
+{
+  "repo": "GoogleCloudPlatform/knowledge-compiler",
+  "language": "",
+  "readme": true,
+  "oneLiner": "AIコーディングエージェントに永続メモリを与えるツール",
+  "features": [
+    "スライド・PDF・Office文書・会話をMarkdown知識ライブラリ(OKF v0.3)へまとめる。",
+    "3D WebGLグラフビューアで知識のつながりを見られる。",
+    "/ingest や /vault-query などの10個のスキルを備える。",
+    "Gemini CLI・Claude Code・Cursor・Codexなど多くのエージェントに対応する。"
+  ],
+  "why": "推測: セッションをまたいで記憶を保てる点と、Google Cloud名義の公開が注目されたと思われる。",
+  "whoFor": "AIエージェントに長期的な文脈を持たせたい開発者。",
+  "tech": [
+    "ローカルファースト設計で、クラウドアカウントやAPIキーは不要とされている。",
+    "Python 3.10以上で動く。",
+    "スキルは標準的なSKILL.md形式で配布される。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Python 3.10以上とGitを用意する。",
+      "お使いのエージェントに合わせたインストールコマンドを実行する。"
+    ],
+    "commands": [
+      "agy plugin install https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "gemini extensions install https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "npx skills add GoogleCloudPlatform/knowledge-compiler -g -a claude-code"
+    ]
+  }
+}

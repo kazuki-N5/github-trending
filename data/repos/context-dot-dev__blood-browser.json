@@ -1,0 +1,29 @@
+{
+  "repo": "context-dot-dev/blood-browser",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "Chromium不使用、26MB単一ファイルのスクレイピング用ブラウザ",
+  "features": [
+    "HTMLやMarkdownの取得、スクリーンショット撮影ができる。",
+    "Playwright・Puppeteer・Seleniumといった自動化ツールから使える。",
+    "MCP(AIエージェント向けの接続規格)にも対応する。",
+    "Linux・macOS・Windows x64に対応する。"
+  ],
+  "why": "推測: Chromiumを含まず軽量な単一ファイルでブラウザ自動化ができる点と、新しいBlood言語での実装が話題になったと思われる。",
+  "whoFor": "スクレイピングやブラウザ自動化、AIエージェントのWeb取得を軽量に行いたい開発者。",
+  "tech": [
+    "Blood言語でゼロから実装されており、Chromiumを内包しない。",
+    "1ファイル約26MBの配布形態になっている。",
+    "WindowsのCLIはAVX2(CPUのベクトル命令)が必要。"
+  ],
+  "tryIt": {
+    "steps": [
+      "READMEのQuickstartに従ってインストールする。",
+      "blood-browser html example.com のようにコマンドを実行する。"
+    ],
+    "commands": [
+      "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
+      "blood-browser html example.com"
+    ]
+  }
+}

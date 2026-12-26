@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anomalyco/bloodshot | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎬</div><div>
+<h1>anomalyco/bloodshot</h1>
+<div class="meta"><span>Objective-C</span>
+<span>初掲載 2026-12-27（Trendshift 2位）</span>
+<a class="gh" href="https://github.com/anomalyco/bloodshot" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="anomalyco__bloodshot" data-repo="anomalyco/bloodshot" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">コードで映画を作る、Blood言語製のフィルムスタジオ</p>
+<h3>何ができるか</h3><ul><li>3Dモデリングとプロシージャルなテクスチャをコードで生成できる。</li><li>パストレーシング(光線を追跡して写実的に描く手法)によるレンダリングに対応する。</li><li>流体・炎・煙・破壊などのシミュレーションを扱える。</li><li>2Dモーショングラフィックスやコンポジット(映像合成)ができる。</li><li>マルチトラック編集とH.264/HEVC/ProRes/EXRへの書き出しに対応する。</li><li>音の合成とラウドネスのマスタリングまで同じコードベースで行える。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 3D・編集・サウンドなど複数のアプリで行う作業を1つのコードに集約し、各フレームを決定論的に描画できる点が目新しく、AIエージェントによる制作とも相性が良いため注目されたと思われる。</p>
+<h3>どんな人に役立つか</h3><p>映像制作をコードで自動化・再現可能にしたい人や、Blood言語に関心のある人。早期版(0.1.0)なので実験的に触る用途向け。</p>
+<h3>技術的なポイント</h3><ul><li>各作品は約5MBの単一ネイティブバイナリにコンパイルされ、外部ランタイムライブラリに依存しない。</li><li>各フレームが独立して決定論的に描画されるため、フレームを別マシンに分散できる。</li><li>Apple Silicon上ではMetalRT、LinuxではCPU/WGSLでレンダリングする。</li><li>0.1.0で1.0までは後方互換性がなく、Blood 0.0.23を対象にしている。</li></ul>
+<h3>試し方</h3>
+<ol><li>macOS arm64またはLinux x86_64向けのCLIをインストールスクリプトで導入する。</li><li>READMEの『Make a film』ガイドに沿って最初の作品を作る。</li></ol>
+<pre><code>curl -fsSL https://anoma.ly/release/bloodshot/cli/stable/install | sh</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-27.html#d-anomalyco__bloodshot">2026-12-27</a>
+<span class="src trendshift">Trendshift 2位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
