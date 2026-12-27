@@ -1,0 +1,25 @@
+{
+  "repo": "LiteLoaderCC/LiteloaderCC",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "Claude Desktop にプラグインを足す非公式フレームワーク",
+  "features": [
+    "Claude Desktop にプラグインを読み込ませる仕組みを提供する。",
+    "インストーラーで注入と復元をワンクリックで行え、実行ログも確認できる。",
+    "付属プラグイン Anti Check は、端末の検査項目とその値を一覧表示する。",
+    "Windows と Apple シリコンの macOS に対応している。"
+  ],
+  "why": "推測: アカウント停止への不満という作者の動機と、アプリへの介入という話題性で注目を集めたと思われる。",
+  "whoFor": "Electron アプリの拡張の仕組みに興味がある人。ただし利用規約違反でアカウント停止の可能性があり、README のリスク欄を読んでから判断すること。",
+  "tech": [
+    "Electron 製アプリにコードを注入してプラグインを読み込む方式とみられる。",
+    "インストーラーは Tauri で作られている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リリースページからインストーラーをダウンロードする。",
+      "インストーラーで注入を実行し、Claude 内の「LiteLoaderCC」面板を開く。"
+    ],
+    "commands": []
+  }
+}

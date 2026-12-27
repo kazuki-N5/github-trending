@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-28",
+  "collectedAt": "2026-12-28T07:09:27+09:00",
+  "entries": [
+    {
+      "repo": "HeyPuter/everything",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "fursonek/smooth",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/bloodshot",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "A code-first film studio written in Blood",
+      "language": "Objective-C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "jualatikah/rob",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "",
+      "language": "CSS",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Excellencedicanyon/External-Rob-Run-Renz",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ThornMinister31/Lossless-Scaling-Desktop",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "context-dot-dev/blood-browser",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Violetvasolve52/lossless-scaling",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Lossless Scaling 2026 automated deployment pipeline for seamless local workstation environment adaptation and optimization.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "LiteLoaderCC/LiteloaderCC",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "rysana-os/ftlc",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "chaonengluo1999-prog/mmrt",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "weekly": {
+    "label": "Star History 週間（Dec 20, 2026 – Dec 26, 2026）",
+    "entries": [
+      {
+        "repo": "stablyai/orca",
+        "source": "starhistory",
+        "sourceRank": 1,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+18,811（週）"
+      },
+      {
+        "repo": "ccch1mneyyy/dsh-go",
+        "source": "starhistory",
+        "sourceRank": 2,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+15,031（週）"
+      },
+      {
+        "repo": "nvidia/noca",
+        "source": "starhistory",
+        "sourceRank": 3,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+12,216（週）"
+      },
+      {
+        "repo": "ray-lea/argus",
+        "source": "starhistory",
+        "sourceRank": 4,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+11,106（週）"
+      },
+      {
+        "repo": "walidboulanouar/freefall",
+        "source": "starhistory",
+        "sourceRank": 5,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+10,398（週）"
+      },
+      {
+        "repo": "leonxlnx/cinetic",
+        "source": "starhistory",
+        "sourceRank": 6,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+8,227（週）"
+      },
+      {
+        "repo": "koimsurai/arke",
+        "source": "starhistory",
+        "sourceRank": 7,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,930（週）"
+      },
+      {
+        "repo": "pingdotgg/t3code",
+        "source": "starhistory",
+        "sourceRank": 8,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,794（週）"
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "source": "starhistory",
+        "sourceRank": 9,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,726（週）"
+      },
+      {
+        "repo": "gelenmedya/rustyfiles",
+        "source": "starhistory",
+        "sourceRank": 10,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,705（週）"
+      },
+      {
+        "repo": "morluto/rea",
+        "source": "starhistory",
+        "sourceRank": 11,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,384（週）"
+      },
+      {
+        "repo": "baarai/artex",
+        "source": "starhistory",
+        "sourceRank": 12,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,246（週）"
+      },
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "source": "starhistory",
+        "sourceRank": 13,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+7,134（週）"
+      },
+      {
+        "repo": "google/gnm",
+        "source": "starhistory",
+        "sourceRank": 14,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,995（週）"
+      },
+      {
+        "repo": "fursonek/smooth",
+        "source": "starhistory",
+        "sourceRank": 15,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,963（週）"
+      },
+      {
+        "repo": "rxinnotrstar/rxinns-video-museum",
+        "source": "starhistory",
+        "sourceRank": 16,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+6,454（週）"
+      },
+      {
+        "repo": "lewisorton/tailremote",
+        "source": "starhistory",
+        "sourceRank": 17,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,913（週）"
+      },
+      {
+        "repo": "debpalash/voicestudio",
+        "source": "starhistory",
+        "sourceRank": 18,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,764（週）"
+      },
+      {
+        "repo": "mattpocock/skills",
+        "source": "starhistory",
+        "sourceRank": 19,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,208（週）"
+      },
+      {
+        "repo": "twobirdsfly/hentai-park",
+        "source": "starhistory",
+        "sourceRank": 20,
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "+5,082（週）"
+      }
+    ]
+  },
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "satoru-net/kome-tts",
+        "source": "hatena",
+        "desc": "音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン（試作版）",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 10,
+        "sourceRank": 1
+      },
+      {
+        "repo": "dbcodeio/public",
+        "source": "hatena",
+        "desc": "The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER diagrams, SQL notebooks.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 2
+      },
+      {
+        "repo": "ErikHellman/kiri",
+        "source": "hatena",
+        "desc": "A fast and beautiful looking text editor for macOS",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      }
+    ]
+  }
+}

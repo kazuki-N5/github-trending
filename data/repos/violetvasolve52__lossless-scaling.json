@@ -1,0 +1,21 @@
+{
+  "repo": "Violetvasolve52/lossless-scaling",
+  "language": "HTML",
+  "readme": true,
+  "oneLiner": "Lossless Scaling の「自動デプロイ」をうたう配布疑いリポジトリ",
+  "features": [
+    "README は低解像度ゲームをきれいに拡大表示する Windows 向けユーティリティとして紹介している。",
+    "動作要件（Windows 10/11、64bit、DirectX 11 対応GPU）が表にまとめられている。",
+    "PowerShell のセットアップボタンから GitHub Pages へ誘導している。"
+  ],
+  "why": "推測: 人気ソフト名に便乗した配布ページが検索で目立ち、トレンドに入ったと思われる。",
+  "whoFor": "推奨しない。PowerShell スクリプトを実行させる誘導は危険なので、正規版は公式の配布元から入手すること。偽配布の手口を知る教材にはなる。",
+  "tech": [
+    "説明文が長く一般的な内容で、実際のソースコードの説明は見当たらない。",
+    "PowerShell を実行させる導線がある。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

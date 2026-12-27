@@ -1,0 +1,27 @@
+{
+  "repo": "opendatalab/MinerU",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "PDFやOffice文書をLLM向けのMarkdown/JSONに変換するツール",
+  "features": [
+    "PDF や Office ファイルを Markdown や構造化 JSON に変換する。",
+    "スキャン文書や画像に OCR をかけ、文字を取り出す。",
+    "本文のほか表・数式・図を抽出できる。",
+    "元のページやブロックを引用できる形で読み取れる。"
+  ],
+  "why": "推測: RAG やエージェントで PDF を正確に読ませる需要が大きく、トレンド入りの常連になっていると思われる。",
+  "whoFor": "論文や資料を LLM に読ませたい学生・開発者。PDFからのテキスト抽出でレイアウト崩れに困っている人。",
+  "tech": [
+    "Python 製で PyPI の mineru パッケージとして配布されている。",
+    "レイアウト解析・OCR・数式認識などを組み合わせて構造を復元している。",
+    "エージェント向けのスキル記述（SKILL形式）も含まれている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "README の Quick Start を参照してインストールする。"
+    ],
+    "commands": [
+      "pip install mineru"
+    ]
+  }
+}

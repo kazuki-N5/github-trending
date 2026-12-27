@@ -1,0 +1,24 @@
+{
+  "repo": "dbcodeio/public",
+  "language": "",
+  "readme": true,
+  "oneLiner": "VS Code系エディタ上で使える100以上のDBに対応したクライアント",
+  "features": [
+    "Postgres、MySQL、SQL Server、MongoDB、Snowflake など多数のDBに接続できる。",
+    "IntelliSense付きでSQLを書き、テーブルのデータをその場で編集できる。",
+    "SQLノートブックとER図の自動生成、グラフ表示ができる。",
+    "MCP や Copilot のツールを通じ、AIエージェントにDBを操作させられる。"
+  ],
+  "why": "推測: エディタを離れずDB操作とAI連携ができる点が評価されたと思われる。",
+  "whoFor": "VS Code、Cursor、Windsurf などでDBを扱う開発者や学生。",
+  "tech": [
+    "VS Code 拡張として VS Code Marketplace と OpenVSX で配布されている。",
+    "MCP（AIにツールを接続する規格）に対応している。"
+  ],
+  "tryIt": {
+    "steps": [
+      "エディタの拡張機能検索で DBCode を探してインストールする。"
+    ],
+    "commands": []
+  }
+}
