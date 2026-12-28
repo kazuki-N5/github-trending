@@ -1,0 +1,29 @@
+{
+  "repo": "lusor-ai/lusor",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "実機のiPhone/Androidアプリをエージェントから操作する基盤",
+  "features": [
+    "Claude、ChatGPT、Cursor、Codexなどのエージェントから、実際のiOS・Androidアプリを操作できる。",
+    "アプリのデータをスクレイピング（取得）・クロール（巡回）・操作できる。",
+    "手元の端末またはクラウド上のLusor Phoneで実行できる。",
+    "手順が決まっている流れはphone.*スクリプトで決定的に実行し、画面が変わったらAIエージェントに切り替える。",
+    "@lusor/sdkのコード、またはnpx lusor-aiから利用できる。"
+  ],
+  "why": "推測: Webの自動化は進んでいる一方、モバイルアプリのデータは取りにくいため、「スマホ版Firecrawl」という位置づけがAIエージェント開発者の関心を集めたと考えられる。",
+  "whoFor": "モバイルアプリ上の情報をAIエージェントに扱わせたい開発者や、実機でのアプリ自動操作・検証を行いたい人に向く。",
+  "tech": [
+    "TypeScript製で、SDKはnpmパッケージ（@lusor/sdk、lusor-ai）として配布されている。",
+    "READMEによればPlaywrightを接続して使うこともできる。",
+    "MITライセンスで公開されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "READMEのドキュメント（docs.lusor.ai）で手順を確認する。",
+      "npxでCLIを実行するか、SDKをプロジェクトに入れて使う。"
+    ],
+    "commands": [
+      "npx lusor-ai"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "repo": "beautifulrem/forge-neo-remi",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "Forge Neo派生のReact製画像生成WebUI",
+  "features": [
+    "GradioをやめてFastAPIサーバーとReactアプリに置き換えたWebインターフェースを提供する。",
+    "ライトとダークのテーマ、スマホ向けレイアウト、コマンドパレット、英語と簡体字中国語の切り替えに対応する。",
+    "ディスクに保存されるジョブキューで、再起動後も履歴や待機中の作業が残る。",
+    "保存して再利用できるRecipesと、生成から仕上げまでをつなぐLinear Pipelinesがある。",
+    "読み込んだモデルに合った設定を提案するWorkflow Adviceがある。"
+  ],
+  "why": "推測: 画像生成WebUIの定番であるForge系の生成エンジンを保ちつつ、最新のDiTモデル対応と使いやすいUIを備えた点が注目されたと考えられる。",
+  "whoFor": "Stable Diffusion系のWebUIで画像生成をしていて、キュー管理や新しいモデルへの対応を求める人に向く。",
+  "tech": [
+    "Forge Neoの生成エンジン、モデルフォルダ、設定、/sdapi/v1 APIを引き継いでいる。",
+    "FastAPIとReactで構成され、Python 3.13を使う。",
+    "GradioのUIを作る外部拡張は移植するまで読み込めない。",
+    "AGPL-3.0ライセンスである。"
+  ],
+  "tryIt": {
+    "steps": [
+      "READMEのインストール手順とリリースページを確認する。"
+    ],
+    "commands": []
+  }
+}

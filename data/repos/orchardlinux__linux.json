@@ -1,0 +1,21 @@
+{
+  "repo": "OrchardLinux/linux",
+  "language": "",
+  "readme": false,
+  "oneLiner": "iPhone/iPad向けのLinuxカーネル（README 未確認）",
+  "features": [
+    "説明文によると、iPhoneとiPad向けのLinuxカーネルである。",
+    "アップストリームのLinuxにAppleのAシリーズ向けの作業を載せている。",
+    "カーネル向けのプルリクエストはこのリポジトリに送る運用とされている。"
+  ],
+  "why": "推測: iPhoneやiPadの上でLinuxを動かすという話題性が、注目を集めたと考えられる。",
+  "whoFor": "Apple製チップ向けのカーネル移植に興味があるOS開発者や研究者に向く。",
+  "tech": [
+    "本家Linuxカーネルを土台に、Apple Aシリーズ向けの変更を重ねた構成と説明されている。",
+    "READMEを取得できなかったため、詳細な仕組みは確認できていない。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

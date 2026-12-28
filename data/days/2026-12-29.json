@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-29",
+  "collectedAt": "2026-12-29T07:09:38+09:00",
+  "entries": [
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "dkaraush/tinyasr",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "A stupidly fast language for building anything.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "LiteLoaderCC/LiteloaderCC",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "KrisWuli006/k-graph-saas",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "canaone-ca/canada-one",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "fursonek/smooth",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "lusor-ai/lusor",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Turn mobile apps into agent-ready data. Scrape, crawl and interact with mobile app data on iOS and Android devices. The Firecrawl for phones.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/bloodshot",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "A code-first film studio written in Blood",
+      "language": "Objective-C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BondCooperCatalog/Rob-Run-Cheats",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Rob Run Rob Run Rob Run Rob Run RobRun RobRun RobRun RobRun RobRun",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "beautifulrem/forge-neo-remi",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "OrchardLinux/linux",
+        "source": "hatena",
+        "desc": "Orchard's Linux kernel for iPhones and iPads: upstream Linux with the Apple A-series work on top. Kernel pull requests go here.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 9,
+        "sourceRank": 1
+      }
+    ]
+  }
+}

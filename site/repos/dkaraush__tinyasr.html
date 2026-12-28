@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dkaraush/tinyasr | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🎙️</div><div>
+<h1>dkaraush/tinyasr</h1>
+<div class="meta"><span>HTML</span>
+<span>初掲載 2026-12-29（Trendshift 2位）</span>
+<a class="gh" href="https://github.com/dkaraush/tinyasr" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="dkaraush__tinyasr" data-repo="dkaraush/tinyasr" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">30〜38MiBで75言語に対応する超軽量の音声認識</p>
+<h3>何ができるか</h3><ul><li>INT4（4ビット整数）に量子化したモデルで、1モデル約30〜38MiBと小さく75言語の音声認識ができる。</li><li>ストリーミング認識と、録音後に精度を上げる全文脈の第2パス認識の両方に対応する。</li><li>句読点・大文字化・単語タイムスタンプ・長文の段落分割を出力できる。</li><li>Silero VADによる音声区間検出と、発話終了の検出を内蔵している。</li><li>音声言語識別（tinylid、78言語）をライブラリの一部として使える。</li><li>モバイル・デスクトップ・ブラウザ（WebAssembly）で動作する。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 数十MiBの小型モデルで多言語の音声認識を端末内で実行でき、実時間の数十倍の速度が出ると示されているため、オンデバイス音声認識の実用性が注目されたと考えられる。HuggingFaceの組織名がTelegramMessengerである点も関心を集めた可能性がある。</p>
+<h3>どんな人に役立つか</h3><p>クラウドに音声を送らずアプリやブラウザ上で音声認識を組み込みたい開発者に向く。組み込み機器やWebアプリでの文字起こしの用途で役立つ。</p>
+<h3>技術的なポイント</h3><ul><li>Rust製のマルチスレッドライブラリで、C APIのヘッダ（tinyasr.h、tinylid.h）も用意されている。</li><li>ARM（NEON、dotprod、i8mm）、x86_64（AVX2、AVX-512 VNNIなど）、WebAssembly（SIMD128）向けのSIMD（1命令で複数データを処理する仕組み）カーネルを持つ。</li><li>INT4重みをメモリ上でも量子化したまま保持し、ストリーミングで読み込む。</li><li>言語識別には4ビット化したWhisper-tinyのエンコーダを使っている。</li></ul>
+<h3>試し方</h3>
+<ol><li>READMEのライブWebデモをブラウザで開いて試す。</li><li>ネイティブ向けにはcargoでC API付きのライブラリをビルドする。</li></ol>
+<pre><code>cargo build --release --features c-api</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-29.html#d-dkaraush__tinyasr">2026-12-29</a>
+<span class="src trendshift">Trendshift 2位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "repo": "sergebulaev/linkedin-skills",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "LinkedIn投稿作成を支援する12個のClaudeスキル集",
+  "features": [
+    "LinkedInの投稿・コメント・返信を、自分の文体で下書きできる。",
+    "AIっぽさが出る表現を取り除く。",
+    "公開前に必ず利用者の承認を待つ流れになっている。",
+    "フィード分析や投稿頻度の計画づくりにも使える。",
+    "Claude CodeとCodexの両方で使える。"
+  ],
+  "why": "推測: SNS運用をAIで効率化したい需要があり、承認なしに投稿しない設計とClaude Code・Codex両対応が評価されたと考えられる。",
+  "whoFor": "LinkedInで発信する個人や企業の担当者に向く。コードを書けなくても使えると説明されている。",
+  "tech": [
+    "Claudeスキル（指示とスクリプトをまとめた拡張）の形式で、プラグインマーケットプレイス経由で導入する。",
+    "Codex CLIとclaude.aiの両方に導入手順がある。",
+    "MITライセンスで公開されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Codex CLIの場合はマーケットプレイスを追加してプラグインを入れる。",
+      "claude.aiの場合は、Customize、Plugins、Add、Add marketplaceの順でリポジトリを追加する。"
+    ],
+    "commands": [
+      "codex plugin marketplace add sergebulaev/linkedin-skills",
+      "codex plugin add linkedin-skills@linkedin-skills"
+    ]
+  }
+}
