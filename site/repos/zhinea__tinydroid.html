@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zhinea/tinydroid | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>zhinea/tinydroid</h1>
+<div class="meta"><span>C</span>
+<span>初掲載 2026-12-30（Trendshift 5位）</span>
+<a class="gh" href="https://github.com/zhinea/tinydroid" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="zhinea__tinydroid" data-repo="zhinea/tinydroid" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">仮想マシン無しでAndroid 11アプリを動かす超軽量互換レイヤー</p>
+<h3>何ができるか</h3><ul><li>APKをウィンドウにドラッグするだけでAndroid 11アプリを実行できる。</li><li>エミュレータではなく、Wineと同様にAndroidアプリ向けの互換レイヤーとして動く。</li><li>Windows、Linux、WebAssembly経由のブラウザで動作する。</li><li>adbで接続でき、Android Studio・Gradle・Flutter・React Nativeから通常のデバイスのように扱える。</li><li>READMEでは同じアプリのメモリ使用量がAndroid Studioのエミュレータで2,962MB、Tinydroidで6MBと比較されている。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 仮想化なしで極小メモリでAndroidアプリが動くという点が目を引いたと考えられる。READMEは実験的で、動かないアプリもあると明記している。個人利用は無料、業務利用は有償ライセンスが必要。</p>
+<h3>どんな人に役立つか</h3><p>Androidアプリの動作確認を軽い環境で行いたい開発者や、仮想マシンを使えない環境でAPKを試したい人。</p>
+<h3>技術的なポイント</h3><ul><li>カーネルを起動せず、システムコールをTinydroid自身が処理する（ゲストカーネル無し）。</li><li>AOSP 11のフレームワークをDEXコード用の独自仮想機械（JIT付き）で1プロセス内で動かす。</li><li>ARM64のネイティブライブラリを実行時にx86-64へ変換する。</li><li>システムサービス・ウィンドウ・OpenGL ES・動画デコーダなどをRustとJavaで書き直している。</li><li>誰も触っていないメモリは圧縮し、必要時に展開する。</li></ul>
+<h3>試し方</h3>
+<ol><li>Windows: ReleasesからZIPを取得して展開し、exeを起動してAPKをドラッグする。</li><li>Linux: .tar.xzを展開して --serve で起動し、ブラウザで開く。</li><li>開発者は adb connect で接続してAPKをインストールできる。</li></ol>
+<pre><code>./tinydroid --serve 8080 --net
+adb connect localhost:5555
+adb install app-debug.apk</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-30.html#d-zhinea__tinydroid">2026-12-30</a>
+<span class="src trendshift">Trendshift 5位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

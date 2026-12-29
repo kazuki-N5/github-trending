@@ -1,0 +1,28 @@
+{
+  "repo": "andrew-babo/gflow4ai",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "AIエージェントがGoogle Flowで画像・動画を作れるWindowsアプリ",
+  "features": [
+    "自分のGoogle Flowアカウントを使う、プロンプト欄・キュー・ローカルライブラリ付きのスタジオアプリ。",
+    "Claude、ChatGPT、CursorなどのMCP/RESTエージェントから画像・動画生成を依頼できる。",
+    "MCP(14ツール)とREST(/v1、OpenAPI 3.1)の2つの入口がある。",
+    "再起動しても残るジョブキューを持ち、同じキーで再試行すると同じジョブが返りクレジットの二重消費を防ぐ。",
+    "クラウドのエージェントにはOAuthで接続できる。"
+  ],
+  "why": "推測: AIエージェントから動画生成を自動化できる点が注目されたと考えられる。READMEはGoogle非公式で、自動化によりGoogleがアカウントを制限する可能性があると注意している。公開ベータ版。",
+  "whoFor": "エージェントで画像・動画生成を自動化したいWindowsユーザー。Googleの規約順守は自己責任。",
+  "tech": [
+    "インストールされたGoogle Chromeを使い、フィンガープリント偽装や改造Chromiumは使わないと説明されている。",
+    "MCPのエンドポイントはローカルの http://127.0.0.1:47831/mcp。",
+    "プロキシのパスワードはWindowsのDPAPIで暗号化する。",
+    "ライセンスはMIT。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Windows 10/11 x64とChromeを用意し、ダウンロードページのインストーラを実行する（未署名のため警告が出る。SHA-256を確認）。",
+      "設定のAPI & agentでサーバを有効にしてキーを作り、エージェントを接続する（任意）。"
+    ],
+    "commands": []
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-30",
+  "collectedAt": "2026-12-30T07:09:38+09:00",
+  "entries": [
+    {
+      "repo": "dkaraush/tinyasr",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cursor/plugins",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "zhinea/tinydroid",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "sharemarinehallway/Val-Menu",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "NarYuki/Droidmony",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "language": "Kotlin",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "fournarin/claymation",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "andrew-babo/gflow4ai",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mattpocock/skills",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "A stupidly fast language for building anything.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "LIST OF ALL MY JAILBREAKS",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "OpenBMB/VoxCPM",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "ManagerCrater/Coinglass-Style-OI-Funding-Feed",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Automated open interest, long/short ratio, and liquidation spike scanner for crypto derivatives",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "constantterm/gln",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "",
+      "language": "Lean",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "dream-num/openworkspace",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, Projects, and automation in one place.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "aigamedev916/anime-body",
+        "source": "hatena",
+        "desc": "",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 20,
+        "sourceRank": 1
+      },
+      {
+        "repo": "sin1n24/electronic-parts-3d",
+        "source": "hatena",
+        "desc": "電子部品 合計435種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (vendor folders have their own licenses)",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 10,
+        "sourceRank": 2
+      },
+      {
+        "repo": "LayoutXML/Umber-Finch-check",
+        "source": "hatena",
+        "desc": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      }
+    ]
+  }
+}

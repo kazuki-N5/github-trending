@@ -1,0 +1,30 @@
+{
+  "repo": "NarYuki/Droidmony",
+  "language": "Kotlin",
+  "readme": true,
+  "oneLiner": "Androidスマホ上でHarmonyOSをVM・root無しで動かすアプリ",
+  "features": [
+    "HUAWEIのHarmonyOS 7をAndroidスマホ上で起動する（Pura 70 Pro+版とMateBook Pro版デスクトップ版に対応）。",
+    "複数のコンテナを作り、スマホ版とデスクトップ版を別々のアプリ・データで並べて持てる。",
+    "GPU描画、音、カメラ、ネットワーク、バッテリー状態などをAndroidと連動させる。",
+    ".hapアプリをインストールでき、署名なしのものも端末上で署名する。",
+    "モデル名・シリアルの編集、rootシェア、ログ閲覧、HUAWEI純正リカバリの起動ができる。"
+  ],
+  "why": "推測: 仮想マシンもrootも使わず、別OSを普通のAndroidアプリとして動かす発想が注目されたと考えられる。READMEは作業中（WIP）で、Snapdragon対応、Mali/Immortalisは試験段階としている。",
+  "whoFor": "HarmonyOSの挙動を手元のAndroid端末で試したい開発者や、OS互換技術に興味がある人。",
+  "tech": [
+    "HarmonyOSのプログラムをスマホのCPUで直接実行し、Droidmonyのランタイムがカーネルの代わりを務める。",
+    "GPU対応はAdrenoとMaliで、MaliはMesaのPanVKなどをベースにしている。",
+    "Android 12とLinux 4.19以降が必要。",
+    "ファームはHUAWEIのサーバから取得する（7GB、デスクトップ版は12GB）。リポジトリにHUAWEIのファームは含まれない。"
+  ],
+  "tryIt": {
+    "steps": [
+      "ReleasesからAPKをダウンロードしてインストールする（ビルドも可）。",
+      "セットアップで電池とプロセスの制限を解除する。",
+      "コンテナを作成し、ファームのダウンロードまたは手元の更新パッケージを使う。",
+      "起動してセットアップガイドに従う。"
+    ],
+    "commands": []
+  }
+}

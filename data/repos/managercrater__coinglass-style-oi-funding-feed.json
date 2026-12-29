@@ -1,0 +1,19 @@
+{
+  "repo": "ManagerCrater/Coinglass-Style-OI-Funding-Feed",
+  "language": "",
+  "readme": false,
+  "oneLiner": "暗号資産デリバティブの建玉・清算を監視するスキャナ（README 未確認）",
+  "features": [
+    "説明文によると、建玉(OI)、ロング/ショート比率、清算の急増を自動で検出するスキャナ。",
+    "対象は暗号資産のデリバティブ。"
+  ],
+  "why": "推測: READMEが取得できず、注目された理由は不明。名前からCoinglass風のデータフィードを目指すものと思われる。",
+  "whoFor": "推測: 暗号資産デリバティブの市場データを見たい人向けと考えられるが、詳細は不明。",
+  "tech": [
+    "READMEが取得できず、技術的な詳細は確認できていない。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

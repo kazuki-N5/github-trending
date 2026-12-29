@@ -1,0 +1,33 @@
+{
+  "repo": "fournarin/claymation",
+  "language": "JavaScript",
+  "readme": true,
+  "oneLiner": "絵を描くと粘土アニメになるthree.js用キット（コーディングエージェント用スキル付き）",
+  "features": [
+    "ブラウザ上で絵を描くと粘土の生き物として動き出し、動画やリンクで保存・共有できる。",
+    "目や帽子などの付け足し、粘土の池や浮島などの背景を選べる。",
+    "コーディングエージェント用スキルを入れ、場面の説明からストップモーション風の映像を作らせられる。",
+    "npmパッケージとしても使え、CLIでmp4・webp・gif・静止画・Blender向けglbを出力できる。",
+    "Webページ上でもthree.jsと組み合わせて使える。"
+  ],
+  "why": "推測: 絵が粘土で動き出すデモの見栄えと、READMEにあるHacker News 1位やThree.js公式での紹介が追い風になったと考えられる。",
+  "whoFor": "three.jsでかわいい3D表現を作りたい開発者、エージェントに映像を作らせたい人、子どもと遊べる教材を探す人。",
+  "tech": [
+    "three.jsで粘土らしい質感を表現するキットとして提供されている。",
+    "エージェントが自分の出力の静止画を見て直す仕組みが紹介されている（M1 Maxで1枚約0.5秒）。",
+    "npmパッケージ claymation と three@0.162.0 を組み合わせて使う。",
+    "CLIの出力に mp4・webp・gif・glb などがある。"
+  ],
+  "tryIt": {
+    "steps": [
+      "ブラウザのデモで絵を描いて試す。",
+      "エージェント向けにはスキルを追加する。",
+      "コードから使う場合はnpmでインストールする。"
+    ],
+    "commands": [
+      "npx skills add fournarin/claymation",
+      "npm install claymation three@0.162.0",
+      "npx claymation bunny.js --mp4"
+    ]
+  }
+}

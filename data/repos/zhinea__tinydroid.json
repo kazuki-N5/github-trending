@@ -1,0 +1,34 @@
+{
+  "repo": "zhinea/tinydroid",
+  "language": "C",
+  "readme": true,
+  "oneLiner": "仮想マシン無しでAndroid 11アプリを動かす超軽量互換レイヤー",
+  "features": [
+    "APKをウィンドウにドラッグするだけでAndroid 11アプリを実行できる。",
+    "エミュレータではなく、Wineと同様にAndroidアプリ向けの互換レイヤーとして動く。",
+    "Windows、Linux、WebAssembly経由のブラウザで動作する。",
+    "adbで接続でき、Android Studio・Gradle・Flutter・React Nativeから通常のデバイスのように扱える。",
+    "READMEでは同じアプリのメモリ使用量がAndroid Studioのエミュレータで2,962MB、Tinydroidで6MBと比較されている。"
+  ],
+  "why": "推測: 仮想化なしで極小メモリでAndroidアプリが動くという点が目を引いたと考えられる。READMEは実験的で、動かないアプリもあると明記している。個人利用は無料、業務利用は有償ライセンスが必要。",
+  "whoFor": "Androidアプリの動作確認を軽い環境で行いたい開発者や、仮想マシンを使えない環境でAPKを試したい人。",
+  "tech": [
+    "カーネルを起動せず、システムコールをTinydroid自身が処理する（ゲストカーネル無し）。",
+    "AOSP 11のフレームワークをDEXコード用の独自仮想機械（JIT付き）で1プロセス内で動かす。",
+    "ARM64のネイティブライブラリを実行時にx86-64へ変換する。",
+    "システムサービス・ウィンドウ・OpenGL ES・動画デコーダなどをRustとJavaで書き直している。",
+    "誰も触っていないメモリは圧縮し、必要時に展開する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Windows: ReleasesからZIPを取得して展開し、exeを起動してAPKをドラッグする。",
+      "Linux: .tar.xzを展開して --serve で起動し、ブラウザで開く。",
+      "開発者は adb connect で接続してAPKをインストールできる。"
+    ],
+    "commands": [
+      "./tinydroid --serve 8080 --net",
+      "adb connect localhost:5555",
+      "adb install app-debug.apk"
+    ]
+  }
+}

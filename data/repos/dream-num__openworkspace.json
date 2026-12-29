@@ -1,0 +1,30 @@
+{
+  "repo": "dream-num/openworkspace",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "組織向けのAIエージェント対応オフィス・チャット・会議の統合基盤",
+  "features": [
+    "Office、ドライブ、チャット、会議、メール、カレンダー、プロジェクト、自動化を1か所にまとめる。",
+    "人とAIエージェントが共有コンテキストと権限で一緒に働ける。",
+    "自前のインフラ上で運用できる。",
+    "MCPとCLI(ows)でアクセスできる。",
+    "データベースはSQLiteとPostgreSQLに対応。"
+  ],
+  "why": "推測: AIエージェントを組み込んだオープンソースの業務ワークスペースという点が注目されたと考えられる。",
+  "whoFor": "社内向けにセルフホストできる業務基盤を探しているチームや、エージェント連携の実装を学びたい人。",
+  "tech": [
+    "MCP、A2A、AG-UIといったエージェント用プロトコルに対応している。",
+    "Node.js 24.7以上が必要。",
+    "ライセンスはApache 2.0。"
+  ],
+  "tryIt": {
+    "steps": [
+      "npxでローカルワークスペースを起動する。",
+      "初回はターミナルに表示される「Set up the workspace」のリンクから組織と管理者を作る。",
+      "以降は http://localhost:3010 でサインインする。"
+    ],
+    "commands": [
+      "npx openworkspace.io start"
+    ]
+  }
+}

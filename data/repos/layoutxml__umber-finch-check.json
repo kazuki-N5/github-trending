@@ -1,0 +1,28 @@
+{
+  "repo": "LayoutXML/Umber-Finch-check",
+  "language": "",
+  "readme": true,
+  "oneLiner": "Claude Desktopの隠しデバイスチェックの痕跡を調べるスクリプト",
+  "features": [
+    "READMEによると、2026年12月にClaude Desktopに「Umber Finch」という暗号化モジュールが見つかり、LiteLoaderCCが報告した。",
+    "ローカルの記録とログを調べ、痕跡なし・開始・有効化・サーバが報告を受理、のどの段階かを判定する。",
+    "ログに現れた対象バージョンと時期も一覧する。",
+    "ネットワークは使わず、ファイルを読むだけ。"
+  ],
+  "why": "READMEは、Anthropicの技術者がアカウント農場や転売業者を見つけるための一部アカウント向けのテストで、チャットは読まず、現在は停止済みと述べたと紹介している。話題性から注目されたと推測される。",
+  "whoFor": "Claude Desktopを使っていて、自分の環境でチェックが動いたか確かめたい人。ターミナルのClaude Codeだけを使う場合は対象外。",
+  "tech": [
+    "macOS、Windows、LinuxのClaudeデータフォルダにある umber-finch.json などの記録と、ログの worker forked の行を調べる。",
+    "対象は19.28495.x、19.39161.0〜.7、19.56994.x、20.3155.0/.1で、19.39161.8と20.3155.2で削除された。",
+    "Python 3.9以上が必要。"
+  ],
+  "tryIt": {
+    "steps": [
+      "umber_finch_check.py をダウンロードして内容を読む。",
+      "Python 3で実行する。"
+    ],
+    "commands": [
+      "python3 umber_finch_check.py"
+    ]
+  }
+}

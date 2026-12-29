@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NarYuki/Droidmony | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">📦</div><div>
+<h1>NarYuki/Droidmony</h1>
+<div class="meta"><span>Kotlin</span>
+<span>初掲載 2026-12-30（Trendshift 8位）</span>
+<a class="gh" href="https://github.com/NarYuki/Droidmony" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="naryuki__droidmony" data-repo="NarYuki/Droidmony" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Androidスマホ上でHarmonyOSをVM・root無しで動かすアプリ</p>
+<h3>何ができるか</h3><ul><li>HUAWEIのHarmonyOS 7をAndroidスマホ上で起動する（Pura 70 Pro+版とMateBook Pro版デスクトップ版に対応）。</li><li>複数のコンテナを作り、スマホ版とデスクトップ版を別々のアプリ・データで並べて持てる。</li><li>GPU描画、音、カメラ、ネットワーク、バッテリー状態などをAndroidと連動させる。</li><li>.hapアプリをインストールでき、署名なしのものも端末上で署名する。</li><li>モデル名・シリアルの編集、rootシェア、ログ閲覧、HUAWEI純正リカバリの起動ができる。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 仮想マシンもrootも使わず、別OSを普通のAndroidアプリとして動かす発想が注目されたと考えられる。READMEは作業中（WIP）で、Snapdragon対応、Mali/Immortalisは試験段階としている。</p>
+<h3>どんな人に役立つか</h3><p>HarmonyOSの挙動を手元のAndroid端末で試したい開発者や、OS互換技術に興味がある人。</p>
+<h3>技術的なポイント</h3><ul><li>HarmonyOSのプログラムをスマホのCPUで直接実行し、Droidmonyのランタイムがカーネルの代わりを務める。</li><li>GPU対応はAdrenoとMaliで、MaliはMesaのPanVKなどをベースにしている。</li><li>Android 12とLinux 4.19以降が必要。</li><li>ファームはHUAWEIのサーバから取得する（7GB、デスクトップ版は12GB）。リポジトリにHUAWEIのファームは含まれない。</li></ul>
+<h3>試し方</h3>
+<ol><li>ReleasesからAPKをダウンロードしてインストールする（ビルドも可）。</li><li>セットアップで電池とプロセスの制限を解除する。</li><li>コンテナを作成し、ファームのダウンロードまたは手元の更新パッケージを使う。</li><li>起動してセットアップガイドに従う。</li></ol></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-30.html#d-naryuki__droidmony">2026-12-30</a>
+<span class="src trendshift">Trendshift 8位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>
