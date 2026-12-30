@@ -1,0 +1,32 @@
+{
+  "repo": "Cloto-dev/CPersona",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "AIエージェント用の長期記憶をSQLite一つで持つMCPサーバー",
+  "features": [
+    "Claude CodeやCodex、Cursorなど任意のMCPクライアントに、セッションをまたぐ記憶を与える。",
+    "記憶は手元の単一SQLiteファイルに保存し、アカウントやクラウドは不要。",
+    "保存や想起に生成モデルを呼ばず、要約はエージェント側が書く。",
+    "reconstructが各回答の根拠となる保存レコードを引用する。",
+    "ベクトル検索に全文検索・キーワード検索を併用し、日本語など空白のない言語にも対応する。",
+    "読み取り専用のダッシュボードで記憶を確認できる。"
+  ],
+  "why": "推測: 毎回ゼロから始まるコーディングエージェントに、ローカルで追跡可能な記憶を与える点が評価されたと思われる。",
+  "whoFor": "コーディングエージェントに過去の決定や経緯を覚えさせたい人。",
+  "tech": [
+    "MCP(エージェントと外部ツールをつなぐ共通規格)のサーバーとして動く。",
+    "SQLiteに保存し、埋め込みサーバーが無くてもキーワード検索で動いて劣化を通知する。",
+    "Python 3.11以上、MITライセンス。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Claude Codeでプラグインを入れ、「Set up CPersona.」と伝える。",
+      "Codexはマーケットプレイスを追加してからプラグインを追加する。"
+    ],
+    "commands": [
+      "/plugin install cpersona --marketplace Cloto-dev/cpersona",
+      "codex plugin marketplace add Cloto-dev/cpersona",
+      "codex plugin add cpersona@cpersona"
+    ]
+  }
+}

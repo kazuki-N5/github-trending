@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zuhairhalawa/AdvisoryGuard | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🛡️</div><div>
+<h1>zuhairhalawa/AdvisoryGuard</h1>
+<div class="meta"><span>TypeScript</span>
+<span>初掲載 2026-12-31（Trendshift 13位）</span>
+<a class="gh" href="https://github.com/zuhairhalawa/AdvisoryGuard" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="zuhairhalawa__advisoryguard" data-repo="zuhairhalawa/AdvisoryGuard" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">セキュリティ勧告の編集前後を比べ、データ消失を検出するCLI</p>
+<h3>何ができるか</h3><ul><li>GitHub Security Advisory/OSV形式のJSONを編集前後で比較し、消えた項目や変わった項目を報告する。</li><li>パッケージ名を直したときにCVSS深刻度が消えるといった事故を検出できる。</li><li>公式のOpenSSF OSV JSONスキーマで検証する。</li><li>オフライン動作で、ファイルを書き換えず、勧告内の内容も実行しない。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 勧告の修正時にCVSSが勝手に消える実際の問題に対する、決定的で再現性のある補助ツールだから注目されたと思われる。</p>
+<h3>どんな人に役立つか</h3><p>セキュリティ勧告やOSVレコードを編集・レビューするメンテナやセキュリティ担当者。</p>
+<h3>技術的なポイント</h3><ul><li>Node.js 20以上の純JavaScript/TypeScriptで、ネイティブコードは不要。</li><li>スキーマ検証にajv、YAML入力にyamlを使う。</li><li>CVSS(脆弱性の深刻度を表す共通指標)の削除などを検出して終了コード1で知らせる。</li></ul>
+<h3>試し方</h3>
+<ol><li>npmでグローバルインストールするか、npxで直接実行する。</li><li>diffコマンドに編集前後のJSONを渡す。</li></ol>
+<pre><code>npm install -g advisoryguard
+npx advisoryguard --version
+advisoryguard diff test/fixtures/regression-before.json test/fixtures/regression-after-bug.json</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2026-12-31.html#d-zuhairhalawa__advisoryguard">2026-12-31</a>
+<span class="src trendshift">Trendshift 13位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

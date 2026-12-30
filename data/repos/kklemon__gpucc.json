@@ -1,0 +1,30 @@
+{
+  "repo": "kklemon/gpucc",
+  "language": "CUDA",
+  "readme": true,
+  "oneLiner": "コンパイル全工程をNVIDIA GPU上で行う実験的なCコンパイラ",
+  "features": [
+    "前処理から字句解析、構文解析、最適化、レジスタ割り当て、x86-64コード生成、ELFオブジェクト出力までをGPUで実行する。",
+    "SQLiteやFFmpeg、Linuxカーネルを短時間でコンパイルし、gcc -j32より数十倍速いと報告している。",
+    "コンパイルしたLinuxカーネルがQEMUで起動したと記載されている。",
+    "常駐デーモンで起動の待ち時間を省ける。"
+  ],
+  "why": "推測: コンパイラをGPUで動かし、巨大なCプロジェクトを1秒未満で処理する大胆な試みが話題になったと思われる。",
+  "whoFor": "コンパイラやGPUプログラミングに興味がある人。READMEは本番ビルドでの使用を勧めていない。",
+  "tech": [
+    "CUDAで書かれている。",
+    "9状態DFAのモノイドを使った字句解析で、GPU上の並列処理を可能にしている。",
+    "基数ソートで波括弧の構造を索引化する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Linux(x86_64)、NVIDIA GPU、CUDA Toolkit、ホストCコンパイラを用意する。",
+      "makeでビルドし、テストやコンパイルを試す。"
+    ],
+    "commands": [
+      "make -j$(nproc)",
+      "make test",
+      "./build/gpucc hello.c -o hello && ./hello"
+    ]
+  }
+}

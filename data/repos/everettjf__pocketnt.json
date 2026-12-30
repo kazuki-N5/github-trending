@@ -1,0 +1,26 @@
+{
+  "repo": "everettjf/PocketNT",
+  "language": "C++",
+  "readme": true,
+  "oneLiner": "AndroidでWindowsプログラムを仮想機械なしで動かすNTカーネル",
+  "features": [
+    "ユーザーモードのNTカーネルとして、改変されていないWindowsプログラムとMicrosoft製DLLを読み込んで動かす。",
+    "ARM64のコードはスマホのCPUで直接実行され、仮想マシンを使わない。",
+    "x64や32ビットx86のプログラムもWindows 11 for ArmのPrismで動かせる。",
+    "Android向けに加え、LinuxとmacOSでもベータ版がある。"
+  ],
+  "why": "推測: 仮想マシンや変換なしでスマホ上にWindowsデスクトップやLibreOfficeなどを動かせる点が驚きを呼んだと思われる。",
+  "whoFor": "OSの仕組みに興味がある人や、スマホでWindowsアプリを試したい人。まだ起動しないプログラムも多い若いプロジェクト。",
+  "tech": [
+    "ユーザーモードでシステムコールに応答してNTカーネルを再現する。",
+    "OpenGL 3.3をスマホのGPUで動かし、ゲームにも対応する。",
+    "x64の変換にWindows 11 for ArmのPrismを利用する。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Androidの場合はリリースページからAPKをダウンロードする。",
+      "LinuxやmacOSはdocsの手順に従う。"
+    ],
+    "commands": []
+  }
+}

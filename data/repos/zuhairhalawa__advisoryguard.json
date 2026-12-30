@@ -1,0 +1,30 @@
+{
+  "repo": "zuhairhalawa/AdvisoryGuard",
+  "language": "TypeScript",
+  "readme": true,
+  "oneLiner": "セキュリティ勧告の編集前後を比べ、データ消失を検出するCLI",
+  "features": [
+    "GitHub Security Advisory/OSV形式のJSONを編集前後で比較し、消えた項目や変わった項目を報告する。",
+    "パッケージ名を直したときにCVSS深刻度が消えるといった事故を検出できる。",
+    "公式のOpenSSF OSV JSONスキーマで検証する。",
+    "オフライン動作で、ファイルを書き換えず、勧告内の内容も実行しない。"
+  ],
+  "why": "推測: 勧告の修正時にCVSSが勝手に消える実際の問題に対する、決定的で再現性のある補助ツールだから注目されたと思われる。",
+  "whoFor": "セキュリティ勧告やOSVレコードを編集・レビューするメンテナやセキュリティ担当者。",
+  "tech": [
+    "Node.js 20以上の純JavaScript/TypeScriptで、ネイティブコードは不要。",
+    "スキーマ検証にajv、YAML入力にyamlを使う。",
+    "CVSS(脆弱性の深刻度を表す共通指標)の削除などを検出して終了コード1で知らせる。"
+  ],
+  "tryIt": {
+    "steps": [
+      "npmでグローバルインストールするか、npxで直接実行する。",
+      "diffコマンドに編集前後のJSONを渡す。"
+    ],
+    "commands": [
+      "npm install -g advisoryguard",
+      "npx advisoryguard --version",
+      "advisoryguard diff test/fixtures/regression-before.json test/fixtures/regression-after-bug.json"
+    ]
+  }
+}

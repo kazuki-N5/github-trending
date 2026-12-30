@@ -1,0 +1,30 @@
+{
+  "repo": "google/meridian",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "広告主が自社で回せるベイズ型マーケティングミックスモデル",
+  "features": [
+    "各広告チャネルが売上などのKPIにどう貢献したかを推定する。",
+    "マーケティング投資収益率(ROI)を算出する。",
+    "将来の予算配分の最適化を支援する。",
+    "実験結果などでモデルを補正し、リーチ・フリークエンシーデータで最適な露出頻度を求める。",
+    "Cookieやユーザー単位の情報を使わない集計データで動く。"
+  ],
+  "why": "推測: Google製でプライバシーに配慮したMMMの公式実装であり、LightweightMMMの後継として注目されたと思われる。",
+  "whoFor": "広告効果を自社で分析したいマーケターやデータサイエンティスト。",
+  "tech": [
+    "ベイズ因果推論に基づく。",
+    "NUTSというMCMC(確率分布からのサンプリング)手法を使い、計算負荷が高いためGPUに対応する。",
+    "Python 3.11〜3.13が必要。"
+  ],
+  "tryIt": {
+    "steps": [
+      "仮想環境を作ってpipでインストールする。",
+      "Getting Started Colabのサンプルデータで試す。"
+    ],
+    "commands": [
+      "pip install --upgrade google-meridian[and-cuda]",
+      "pip install --upgrade google-meridian"
+    ]
+  }
+}
