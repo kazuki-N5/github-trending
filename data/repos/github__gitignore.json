@@ -1,0 +1,19 @@
+{
+  "repo": "github/gitignore",
+  "language": "",
+  "readme": false,
+  "oneLiner": "GitHub公式の.gitignoreテンプレート集（README 未確認）",
+  "features": [
+    "各言語・フレームワーク向けの.gitignoreテンプレートを集めている。",
+    "新規リポジトリ作成時のテンプレートの元になる定番リポジトリである。"
+  ],
+  "why": "推測: 定番のリポジトリで、継続的に参照・更新されているため。",
+  "whoFor": "Gitでバージョン管理を始める全ての開発者。",
+  "tech": [
+    "Gitが無視するファイルのパターンを記述したテキストファイルの集合である。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

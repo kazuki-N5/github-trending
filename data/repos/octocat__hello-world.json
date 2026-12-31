@@ -1,0 +1,18 @@
+{
+  "repo": "octocat/Hello-World",
+  "language": "",
+  "readme": false,
+  "oneLiner": "GitHub公式マスコットが作った最初の練習用リポジトリ（README 未確認）",
+  "features": [
+    "GitHubの入門説明で使われる最小のサンプルリポジトリである。"
+  ],
+  "why": "推測: GitHubの定番サンプルで、多くの人に参照されているため。",
+  "whoFor": "GitHubの基本操作を学びたい初学者。",
+  "tech": [
+    "特別な技術要素はない。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

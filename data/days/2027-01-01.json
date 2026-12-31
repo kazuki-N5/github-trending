@@ -1,0 +1,231 @@
+{
+  "date": "2027-01-01",
+  "collectedAt": "2027-01-01T07:09:41+09:00",
+  "entries": [
+    {
+      "repo": "DeadInternetStudios/wet-pixels",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "poteto/noodle",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "Orchestrate agents using skills",
+      "language": "Go",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "dkaraush/tinyasr",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "Agent skills",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "A stupidly fast language for building anything.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cursor/plugins",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "poteto/brainmaxxing",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "stupid simple persistent memory and skill improvement",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "github/gitignore",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "A collection of useful .gitignore templates",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mino-minomushi/NatuPy",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "octocat/Hello-World",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "My first repository on GitHub!",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "everettjf/PocketNT",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "language": "C++",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mattpocock/skills",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "WharfBearDiscover/solara-executor",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "Solara Executor 2026 automated deployment pipeline for enterprise desktop software catalog, ensuring seamless pre-configured environment setup.",
+      "language": "HTML",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "xraymemory/shrooms.md",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "turn on, tune in, clock out. SOUL.md for after work",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "34306/jinsb",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "",
+      "language": "Assembly",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "wzc520pyfm/open-intelligent-ui",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "artrayrayray/tornadocash-withdraw",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "TornadoCash withdrawal client — Rust CLI for Tornado Cash Classic over Tor",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "cleverlang/cleverlang",
+        "source": "hatena",
+        "desc": "The fast systems programming language with formal verification built-in",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 12,
+        "sourceRank": 1
+      },
+      {
+        "repo": "tanin47/programmable-tooltip",
+        "source": "hatena",
+        "desc": "Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 5,
+        "sourceRank": 2
+      },
+      {
+        "repo": "OWASP/CVE-Lite-CLI",
+        "source": "hatena",
+        "desc": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 3
+      },
+      {
+        "repo": "wyzowl/sfx-kit",
+        "source": "hatena",
+        "desc": "320 original sound effects for videos, animations and interfaces, with the data AI tools need to choose, place and mix each one. CC0.",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 3,
+        "sourceRank": 4
+      }
+    ]
+  }
+}

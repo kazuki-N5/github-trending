@@ -1,0 +1,19 @@
+{
+  "repo": "WharfBearDiscover/solara-executor",
+  "language": "HTML",
+  "readme": false,
+  "oneLiner": "「Solara Executor」を名乗るデスクトップソフト配布を装ったリポジトリ（README 未確認）",
+  "features": [
+    "説明文では企業向けデスクトップソフトの自動デプロイを謳っている。",
+    "言語はHTMLである。"
+  ],
+  "why": "推測: Solara Executorは一般にゲームチート系ツールとして知られ、偽の配布リポジトリがマルウェア拡散に使われることがあるため、注目の理由は不審な拡散の可能性もある。",
+  "whoFor": "基本的に利用は推奨しない。入手元が不明なツールは実行しないこと。",
+  "tech": [
+    "HTMLのみで構成されているとされ、ソフト本体の実体は不明である。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

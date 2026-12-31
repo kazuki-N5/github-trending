@@ -1,0 +1,19 @@
+{
+  "repo": "xraymemory/shrooms.md",
+  "language": "",
+  "readme": false,
+  "oneLiner": "仕事終わりのための「SOUL.md」という遊び心あるプロンプト文書（README 未確認）",
+  "features": [
+    "AIエージェントの人格・指示を書くSOUL.md形式の、仕事後向けバージョンである。",
+    "「turn on, tune in, clock out」という説明がついている。"
+  ],
+  "why": "推測: AIエージェントの性格設定ファイルの流行を題材にしたユーモアで注目されたため。",
+  "whoFor": "AIエージェントの人格設定ファイルの書き方に興味がある人。",
+  "tech": [
+    "Markdown文書による指示ファイルである。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

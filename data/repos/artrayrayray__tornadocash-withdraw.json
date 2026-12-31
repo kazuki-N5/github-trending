@@ -1,0 +1,20 @@
+{
+  "repo": "artrayrayray/tornadocash-withdraw",
+  "language": "Rust",
+  "readme": false,
+  "oneLiner": "Tor経由でTornado Cashから出金するRust製CLIクライアント（README 未確認）",
+  "features": [
+    "Tornado Cash Classic（暗号資産のミキサー）の出金用クライアントである。",
+    "Tor（匿名通信網）経由で動作する。"
+  ],
+  "why": "推測: Tornado Cashは制裁対象となった経緯があり、関連ツールとして注目された可能性がある。",
+  "whoFor": "暗号資産の匿名性の仕組みを学びたい人。ただし法規制に注意が必要で、利用は慎重にすべき。",
+  "tech": [
+    "Rust製のコマンドラインツールである。",
+    "Torを通して通信する。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}

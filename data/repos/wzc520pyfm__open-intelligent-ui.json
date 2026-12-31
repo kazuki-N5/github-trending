@@ -1,0 +1,20 @@
+{
+  "repo": "wzc520pyfm/open-intelligent-ui",
+  "language": "TypeScript",
+  "readme": false,
+  "oneLiner": "コンポーネントカタログ不要で、モデルがUIを生成するGenerative UI（README 未確認）",
+  "features": [
+    "モデルがUI SDKとDESIGN.mdを基にページを組み立てる。",
+    "事前に用意したコンポーネント一覧を必要としない点を特徴とする。"
+  ],
+  "why": "推測: AIがUIを動的に生成するGenerative UIへの関心が高まっているため。",
+  "whoFor": "AIでUIを動的に生成するアプリを作りたいフロントエンド開発者。",
+  "tech": [
+    "TypeScriptで実装されている。",
+    "デザイン指針をDESIGN.mdという文書で与える方式である。"
+  ],
+  "tryIt": {
+    "steps": [],
+    "commands": []
+  }
+}
