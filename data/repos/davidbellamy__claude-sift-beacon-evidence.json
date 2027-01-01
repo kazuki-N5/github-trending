@@ -1,0 +1,31 @@
+{
+  "repo": "DavidBellamy/claude-sift-beacon-evidence",
+  "language": "",
+  "readme": true,
+  "oneLiner": "Claude Desktop のキャッシュに残る Sift Science 通信の生ファイルを示す証拠リポジトリ",
+  "features": [
+    "macOS 版 Claude Desktop のキャッシュから取り出した、未編集の Chromium キャッシュファイル2件を収録している。",
+    "s-cdn.anthropic.com が b-0.hexagon-cdn.com への CNAME(別名設定)になっていると主張している。",
+    "不正対策サービス Sift Science に、チャットのタイトルやアカウントID、端末の指紋情報が送られたと主張している。",
+    "メッセージ本文は送信されていないと README は明記している。",
+    "SHA-256 の照合と自分のキャッシュの確認手順を載せている。"
+  ],
+  "why": "推測: 利用者のチャット情報が第三者サービスに送られていたという主張が、プライバシーへの関心から注目されていると思われる。内容は作者の主張で、README の範囲では第三者による検証は確認できない。",
+  "whoFor": "自分の Claude Desktop の通信やキャッシュを点検したい人、プライバシーやトラッキングの技術的な調べ方に関心のある人。",
+  "tech": [
+    "Chromium の Simple Cache 形式のファイルを strings などで調べる手順を示している。",
+    "fingerprintjs2 と Sift のスクリプトが含まれていると説明している。",
+    "README では Anthropic が Sift を不正・悪用検知のサブプロセッサとして公開していると述べている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "ハッシュを照合する。",
+      "strings で生ファイルを調べる。",
+      "自分の Mac のキャッシュも、コマンドで確認できる。"
+    ],
+    "commands": [
+      "shasum -a 256 -c SHA256SUMS.txt",
+      "strings 198745b96454e578_0 | grep -E 's-cdn\\.anthropic\\.com|HTTP/1\\.1|Sift Science|hexagon-cdn'"
+    ]
+  }
+}

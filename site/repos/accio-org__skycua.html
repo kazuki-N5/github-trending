@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accio-org/SkyCUA | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🤖</div><div>
+<h1>Accio-org/SkyCUA</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2027-01-02（Trendshift 14位）</span>
+<a class="gh" href="https://github.com/Accio-org/SkyCUA" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="accio-org__skycua" data-repo="Accio-org/SkyCUA" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">考えずに素早く動き、必要な時だけ考える、リアルタイムのコンピュータ操作エージェント</p>
+<h3>何ができるか</h3><ul><li>画面を見てクリックなどを行うコンピュータ操作エージェント(CUA)のモデルとコード。</li><li>速い行動経路と、必要に応じて考える遅い経路を併用する。</li><li>クリックゲームやモグラ叩きなど、反射が必要な課題で高いスコアを示すデモが載っている。</li><li>デスクトップ、Web、モバイル、ゲームの各デモを実速度で見られる。</li><li>vLLM を使った推論サーバー(skycua-serve)を提供する。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 従来のエージェントは1手ごとに時間がかかるが、リアルタイム操作を目指し、論文とデモで比較結果を示している点が注目されていると思われる。</p>
+<h3>どんな人に役立つか</h3><p>AIエージェントによる画面操作の研究者や、低遅延の操作エージェントを試したい人。</p>
+<h3>技術的なポイント</h3><ul><li>共通の基盤モデルを、速い行動経路と vLLM の生成で共有する。</li><li>ターン間で画像特徴を再利用し、遅い経路の計画を速い経路へ渡す。</li><li>Linux x86-64、CUDA のビルド環境、uv が必要。</li><li>モデルは SkyCUA-27B などが Hugging Face で公開されている。</li></ul>
+<h3>試し方</h3>
+<ol><li>Linux x86-64 と CUDA のビルド環境、uv を用意する。</li><li>仮想環境を作って依存関係を入れる。</li><li>MODEL に SkyCUA-27B のディレクトリを指定してサーバーを起動する。</li></ol>
+<pre><code>uv venv --python 3.12
+source .venv/bin/activate
+uv pip install -r requirements-vllm.txt
+export MODEL=/path/to/SkyCUA-27B
+skycua-serve --model &quot;$MODEL&quot; --backend vllm</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2027-01-02.html#d-accio-org__skycua">2027-01-02</a>
+<span class="src trendshift">Trendshift 14位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

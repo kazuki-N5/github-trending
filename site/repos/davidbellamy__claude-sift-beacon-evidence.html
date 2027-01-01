@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DavidBellamy/claude-sift-beacon-evidence | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🧪</div><div>
+<h1>DavidBellamy/claude-sift-beacon-evidence</h1>
+<div class="meta">
+<span>初掲載 2027-01-02（はてなブックマーク 1位）</span>
+<a class="gh" href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="davidbellamy__claude-sift-beacon-evidence" data-repo="DavidBellamy/claude-sift-beacon-evidence" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">Claude Desktop のキャッシュに残る Sift Science 通信の生ファイルを示す証拠リポジトリ</p>
+<h3>何ができるか</h3><ul><li>macOS 版 Claude Desktop のキャッシュから取り出した、未編集の Chromium キャッシュファイル2件を収録している。</li><li>s-cdn.anthropic.com が b-0.hexagon-cdn.com への CNAME(別名設定)になっていると主張している。</li><li>不正対策サービス Sift Science に、チャットのタイトルやアカウントID、端末の指紋情報が送られたと主張している。</li><li>メッセージ本文は送信されていないと README は明記している。</li><li>SHA-256 の照合と自分のキャッシュの確認手順を載せている。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> 利用者のチャット情報が第三者サービスに送られていたという主張が、プライバシーへの関心から注目されていると思われる。内容は作者の主張で、README の範囲では第三者による検証は確認できない。</p>
+<h3>どんな人に役立つか</h3><p>自分の Claude Desktop の通信やキャッシュを点検したい人、プライバシーやトラッキングの技術的な調べ方に関心のある人。</p>
+<h3>技術的なポイント</h3><ul><li>Chromium の Simple Cache 形式のファイルを strings などで調べる手順を示している。</li><li>fingerprintjs2 と Sift のスクリプトが含まれていると説明している。</li><li>README では Anthropic が Sift を不正・悪用検知のサブプロセッサとして公開していると述べている。</li></ul>
+<h3>試し方</h3>
+<ol><li>ハッシュを照合する。</li><li>strings で生ファイルを調べる。</li><li>自分の Mac のキャッシュも、コマンドで確認できる。</li></ol>
+<pre><code>shasum -a 256 -c SHA256SUMS.txt
+strings 198745b96454e578_0 | grep -E &#x27;s-cdn\.anthropic\.com|HTTP/1\.1|Sift Science|hexagon-cdn&#x27;</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2027-01-02.html#h-davidbellamy__claude-sift-beacon-evidence">2027-01-02 はてブ</a>
+<span class="src hatena">はてなブックマーク 1位</span><span>4 users</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

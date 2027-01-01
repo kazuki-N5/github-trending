@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>colombo-77/Trapman | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🤖</div><div>
+<h1>colombo-77/Trapman</h1>
+<div class="meta"><span>JavaScript</span>
+<span>初掲載 2027-01-02（Trendshift 10位）</span>
+<a class="gh" href="https://github.com/colombo-77/Trapman" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="colombo-77__trapman" data-repo="colombo-77/Trapman" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">AI攻撃エージェントを果てしない迷路に閉じ込めるハニーポット</p>
+<h3>何ができるか</h3><ul><li>架空の貨物会社のネットワークを装う、決定論的で低インタラクションのハニーネット(おとりシステム)。</li><li>各サービスが少しずつ情報(アドレス、低権限トークン、引き継ぎメモ)を漏らし、それが次のサービスを開く。</li><li>シェルも実システムも無く、訪問者の時間とトークンを浪費させるタールピット(足止め)として働く。</li><li>ホスト名・人物・トークンは秘密値から計算されるため、同じリクエストには常に同じ応答が返る。</li><li>ダッシュボードで訪問者のログを確認できる。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> AIによる自律的な攻撃エージェントへの対抗策として、防御側が逆に相手のコストを増やす発想が目新しく、複数メディアの記事でも紹介されているため注目されていると思われる。</p>
+<h3>どんな人に役立つか</h3><p>AIエージェントによる攻撃の挙動を観察したいセキュリティ研究者や防御担当者。検証は自分の管理下の環境で行うこと。</p>
+<h3>技術的なポイント</h3><ul><li>依存ライブラリ無し、外部への接続無しで、Node 20 以上だけで動く。</li><li>ワイルドカードのホスト名は末尾の検証桁が合う場合だけ有効で、推測した名前は404になる。</li><li>ローカルのほか、Docker や Cloudflare を使った公開サーバーにも対応する。</li></ul>
+<h3>試し方</h3>
+<ol><li>Node 20 以上を用意してリポジトリを取得する。</li><li>npm start で起動し、迷路とダッシュボードにアクセスする。</li><li>別の端末で npm run sim を実行すると、手がかりをたどる模擬訪問者を試せる。</li></ol>
+<pre><code>git clone https://github.com/colombo-77/trapman.git &amp;&amp; cd trapman
+npm start
+npm run sim
+npm test
+docker compose up --build</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2027-01-02.html#d-colombo-77__trapman">2027-01-02</a>
+<span class="src trendshift">Trendshift 10位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

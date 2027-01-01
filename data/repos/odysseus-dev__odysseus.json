@@ -1,0 +1,34 @@
+{
+  "repo": "odysseus-dev/odysseus",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "自分のPC上で動く、プライベートで高速なAIワークスペース",
+  "features": [
+    "ローカルモデルの実行、または外部APIの接続を選べるチャット・エージェント機能。",
+    "Cookbook で PC が動かせるモデルを確認し、ダウンロードして起動できる。",
+    "ブラウザ操作をAIに任せ、その様子を見守れる。",
+    "メール下書きの作成、AI編集付きの文書エディタ、組み込みの SearXNG による検索ができる。",
+    "Deep Research、モデルの匿名比較、写真編集、ノート、カレンダーなども備える。"
+  ],
+  "why": "推測: チャットやノートなどのデータが自分のマシンに残り、ローカルモデルなら送信内容も外に出ないため、プライバシー重視の需要に合っていると思われる。専用の9Bモデル Ajax も含まれている。",
+  "whoFor": "クラウドにデータを預けずにAIを日常業務で使いたい人、ローカルLLMをまとめて扱えるGUIが欲しい人。",
+  "tech": [
+    "Docker Compose で起動するセルフホスト型アプリ。",
+    "MCP、ファイル、シェル、スキル、メモリをエージェントのツールとして扱える。",
+    "同梱モデル Ajax(9B)向けに調整済みの設定を用意している。",
+    "Web検索は自前の SearXNG を使うため、アカウントや API キーが不要。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Docker を用意する。",
+      "リポジトリを取得して .env を作り、コンテナを起動する。",
+      "コンテナが正常になったら http://localhost:7011 を開いてアカウントを作る。"
+    ],
+    "commands": [
+      "git clone -b main https://github.com/odysseus-dev/odysseus.git",
+      "cd odysseus",
+      "cp .env.example .env",
+      "docker compose up -d --build"
+    ]
+  }
+}

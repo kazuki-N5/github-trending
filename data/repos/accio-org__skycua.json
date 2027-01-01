@@ -1,0 +1,35 @@
+{
+  "repo": "Accio-org/SkyCUA",
+  "language": "Python",
+  "readme": true,
+  "oneLiner": "考えずに素早く動き、必要な時だけ考える、リアルタイムのコンピュータ操作エージェント",
+  "features": [
+    "画面を見てクリックなどを行うコンピュータ操作エージェント(CUA)のモデルとコード。",
+    "速い行動経路と、必要に応じて考える遅い経路を併用する。",
+    "クリックゲームやモグラ叩きなど、反射が必要な課題で高いスコアを示すデモが載っている。",
+    "デスクトップ、Web、モバイル、ゲームの各デモを実速度で見られる。",
+    "vLLM を使った推論サーバー(skycua-serve)を提供する。"
+  ],
+  "why": "推測: 従来のエージェントは1手ごとに時間がかかるが、リアルタイム操作を目指し、論文とデモで比較結果を示している点が注目されていると思われる。",
+  "whoFor": "AIエージェントによる画面操作の研究者や、低遅延の操作エージェントを試したい人。",
+  "tech": [
+    "共通の基盤モデルを、速い行動経路と vLLM の生成で共有する。",
+    "ターン間で画像特徴を再利用し、遅い経路の計画を速い経路へ渡す。",
+    "Linux x86-64、CUDA のビルド環境、uv が必要。",
+    "モデルは SkyCUA-27B などが Hugging Face で公開されている。"
+  ],
+  "tryIt": {
+    "steps": [
+      "Linux x86-64 と CUDA のビルド環境、uv を用意する。",
+      "仮想環境を作って依存関係を入れる。",
+      "MODEL に SkyCUA-27B のディレクトリを指定してサーバーを起動する。"
+    ],
+    "commands": [
+      "uv venv --python 3.12",
+      "source .venv/bin/activate",
+      "uv pip install -r requirements-vllm.txt",
+      "export MODEL=/path/to/SkyCUA-27B",
+      "skycua-serve --model \"$MODEL\" --backend vllm"
+    ]
+  }
+}

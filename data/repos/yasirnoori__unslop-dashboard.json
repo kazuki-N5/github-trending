@@ -1,0 +1,31 @@
+{
+  "repo": "yasirnoori/unslop-dashboard",
+  "language": "CSS",
+  "readme": true,
+  "oneLiner": "AI任せで作ったダッシュボードを、デザインされた見た目に直す Claude スキル",
+  "features": [
+    "余白、色、アイコン、文字、チャートの順に1層ずつ整える。",
+    "余白は1つの尺度に統一し、カード1枚に1つの要点にする。",
+    "色は白い面、細い線、青いボタン1つを基本にし、意味のある所にだけ色を使う。",
+    "アイコンは1セット・同じ線幅にそろえ、大きな数字と控えめなラベルで文字を整える。",
+    "最初に内容を一覧化し最後に確認するため、名前・数値・日付は変わらない。"
+  ],
+  "why": "推測: いわゆる「AIが作った、どれも同じ見た目」のUIを減らしたいという需要に、Figma で作った実デザインの規則を載せた点が合っていると思われる。",
+  "whoFor": "AIで作ったダッシュボードや管理画面の見た目を手早く整えたい開発者やデザイナー。マーケティング用ページには向かないと README にある。",
+  "tech": [
+    "SKILL.md に手順、references/components.md に各部品の理由を書いている。",
+    "assets に unslop.css(色・文字・余白・部品)と、依存なしの charts.js(小さなチャート3種)を含む。",
+    "フォントは Geist と Inter、アイコンは Hugeicons の無料セットを使う。"
+  ],
+  "tryIt": {
+    "steps": [
+      "リポジトリを取得して、スキルのフォルダを ~/.claude/skills に置く。",
+      "コードやスクリーンショットを渡して「Unslop this dashboard.」と依頼する。"
+    ],
+    "commands": [
+      "git clone https://github.com/yasirnoori/unslop-dashboard.git",
+      "mkdir -p ~/.claude/skills",
+      "cp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/"
+    ]
+  }
+}

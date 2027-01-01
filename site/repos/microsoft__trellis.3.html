@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>microsoft/TRELLIS.3 | GitHub トレンド日報</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../index.html"><span class="mark">GT</span><span class="txt">GitHub トレンド日報</span></a>
+  <form class="search" action="../index.html" method="get">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" type="search" placeholder="リポジトリ名・説明で検索" autocomplete="off">
+  </form>
+  <a class="likes-link" href="../index.html#likes">♥<span class="txt">いいね</span><span class="likes-count"></span></a>
+</div></header>
+<div class="area"><main class="wrap narrow">
+<article class="card repo-page">
+<div class="rhead"><div class="emoji big">🖼️</div><div>
+<h1>microsoft/TRELLIS.3</h1>
+<div class="meta"><span>Python</span>
+<span>初掲載 2027-01-02（Trendshift 19位）</span>
+<a class="gh" href="https://github.com/microsoft/TRELLIS.3" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="like" data-key="microsoft__trellis.3" data-repo="microsoft/TRELLIS.3" aria-pressed="false">♡ いいね</button></div></div></div>
+<div class="content"><p class="lead">複数の参照画像と文章から3D形状を生成する、Microsoft の統合3D生成モデル</p>
+<h3>何ができるか</h3><ul><li>最大8枚の同じ物体の参照画像(写真、クレイレンダー、細部のアップなど)を組み合わせて入力できる。</li><li>文章のプロンプトを追加で指定できる。</li><li>形状全体の生成、表面の洗練、選択領域の更新を同じモデルで扱える。</li><li>最大2048³ の解像度まで、3D VAE を別に使わずに生成する。</li><li>現時点で公開されているのは形状生成の推論コードで、学習コードは未公開。</li></ul>
+<h3>なぜ注目されているか</h3><p><span class="guess">推測</span> Microsoft の研究成果で、エージェントが3D操作を組み合わせて使える点や、3D VAE を使わない設計が注目されていると思われる。</p>
+<h3>どんな人に役立つか</h3><p>3D生成の研究者や、画像から3Dアセットを作る仕組みを試したい開発者。</p>
+<h3>技術的なポイント</h3><ul><li>単一のモデルが形状を直接生成し、別の3D VAE を必要としない。</li><li>Qwen3-VL、DINOv3、RMBG-2.0 を補助モデルとして使う。</li><li>Linux、Python 3.12、BF16 対応の NVIDIA GPU が必要。</li><li>学習済みの重みの公開は承認待ちで、利用にはチェックポイントが別途必要。</li></ul>
+<h3>試し方</h3>
+<ol><li>Ubuntu で依存パッケージと仮想環境を準備する。</li><li>CUDA 対応の torch を入れて requirements.txt と CuMesh 拡張をインストールする。</li><li>チェックポイントのディレクトリを環境変数で指定し、サンプルコードを実行する。</li></ol>
+<pre><code>git clone -b main --single-branch https://github.com/microsoft/TRELLIS.3.git
+cd TRELLIS.3
+sudo apt-get install build-essential libegl-mesa0 libgl1-mesa-dri
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install --no-build-isolation ./extensions/CuMesh
+export TRELLIS3_CHECKPOINT=/path/to/your/checkpoint</code></pre></div>
+<h3 class="hist-title">掲載履歴</h3><ul class="history"><li><a href="../days/2027-01-02.html#d-microsoft__trellis.3">2027-01-02</a>
+<span class="src trendshift">Trendshift 19位</span></li></ul>
+</article>
+</main></div>
+<script src="../assets/likes.js"></script>
+
+</body>
+</html>

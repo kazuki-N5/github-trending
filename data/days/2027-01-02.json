@@ -1,0 +1,201 @@
+{
+  "date": "2027-01-02",
+  "collectedAt": "2027-01-02T07:09:28+09:00",
+  "entries": [
+    {
+      "repo": "hindsightai/flywheel",
+      "source": "trendshift",
+      "sourceRank": 1,
+      "desc": "Hindsight Flywheel: A memory-first agentic operating system.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "poteto/brainmaxxing",
+      "source": "trendshift",
+      "sourceRank": 2,
+      "desc": "stupid simple persistent memory and skill improvement",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "odysseus-dev/odysseus",
+      "source": "trendshift",
+      "sourceRank": 3,
+      "desc": "Self-hosted AI workspace. ",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "source": "trendshift",
+      "sourceRank": 4,
+      "desc": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "source": "trendshift",
+      "sourceRank": 5,
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "mino-minomushi/NatuPy",
+      "source": "trendshift",
+      "sourceRank": 6,
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "DeadInternetStudios/wet-pixels",
+      "source": "trendshift",
+      "sourceRank": 7,
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "usemoss/moss",
+      "source": "trendshift",
+      "sourceRank": 8,
+      "desc": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/bleed",
+      "source": "trendshift",
+      "sourceRank": 9,
+      "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "colombo-77/Trapman",
+      "source": "trendshift",
+      "sourceRank": 10,
+      "desc": "Endless honeypot maze for AI attack agents",
+      "language": "JavaScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "iagoesteevezz/toysRust",
+      "source": "trendshift",
+      "sourceRank": 11,
+      "desc": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "language": "Rust",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cloudflare/computer",
+      "source": "trendshift",
+      "sourceRank": 12,
+      "desc": "Give your agent a computer 👾",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "soxoj/maigret",
+      "source": "trendshift",
+      "sourceRank": 13,
+      "desc": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "Accio-org/SkyCUA",
+      "source": "trendshift",
+      "sourceRank": 14,
+      "desc": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "yasirnoori/unslop-dashboard",
+      "source": "trendshift",
+      "sourceRank": 15,
+      "desc": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "language": "CSS",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "anomalyco/blood",
+      "source": "trendshift",
+      "sourceRank": 16,
+      "desc": "A stupidly fast language for building anything.",
+      "language": "C",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "source": "trendshift",
+      "sourceRank": 17,
+      "desc": "Agent skills",
+      "language": "",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "source": "trendshift",
+      "sourceRank": 18,
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "microsoft/TRELLIS.3",
+      "source": "trendshift",
+      "sourceRank": 19,
+      "desc": "",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    },
+    {
+      "repo": "cheng8214/LenoMusic",
+      "source": "trendshift",
+      "sourceRank": 20,
+      "desc": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
+      "language": "Python",
+      "starsTotal": "",
+      "stars": ""
+    }
+  ],
+  "hatena": {
+    "label": "日本で話題（はてなブックマーク）",
+    "entries": [
+      {
+        "repo": "DavidBellamy/claude-sift-beacon-evidence",
+        "source": "hatena",
+        "desc": "· GitHub",
+        "language": "",
+        "starsTotal": "",
+        "stars": "",
+        "users": 4,
+        "sourceRank": 1
+      }
+    ]
+  }
+}
